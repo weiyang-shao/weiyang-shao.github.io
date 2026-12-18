@@ -5,9 +5,6 @@ const PaperSearch=(()=>{
  ['condition monitoring','health monitoring','状态监测','健康监测'],
  ['physics informed','physics-based','物理信息','机理融合','物理引导'],
  ['model updating','updating a model','adaptive modeling','自适应建模','模型更新'],
- ['virtual sensing','virtual sensor','soft sensor','虚拟感知','虚拟传感器','软测量'],
- ['sensor fusion','data fusion','information fusion','多传感器融合','传感器融合','信息融合','数据融合'],
- ['kalman filter','kalman filtering','卡尔曼滤波','akf'],
  ['parameter identification','parameter estimation','参数反演','参数估计','参数辨识'],
  ['inverse problem','inverse modeling','逆问题','反演'],
  ['surrogate model','surrogate modeling','metamodel','代理模型','代理建模'],
@@ -21,7 +18,7 @@ const PaperSearch=(()=>{
  ['sensitivity analysis','敏感性分析'],
  ['missing sensor','sensor loss','sensor availability','signal loss','传感器缺失','传感器可用性'],
  ['multi objective','multiobjective','多目标'],
- ['particle swarm','pso','粒子群'],['genetic algorithm','遗传算法'],
+ ['genetic algorithm','遗传算法'],
  ['spray impingement','wall impingement','spray wall','spray impact','喷雾碰壁','油束碰壁'],
  ['two stroke','二冲程'],['four stroke','四冲程'],['dual fuel','双燃料'],
  ['cylinder pressure','缸内压力','缸压'],['fuel mass','fuel delivery','循环喷油量'],
@@ -97,4 +94,3 @@ const PaperSearch=(()=>{
  return {build};
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=PaperSearch;
-

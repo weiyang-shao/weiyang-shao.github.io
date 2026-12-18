@@ -4,11 +4,11 @@
     "en": "Real-time simulation",
     "zh": "实时仿真"
   },
-  "count": 3,
+  "count": 2,
   "record": "topics/realtime.json",
   "description": {
-    "en": "The reported timings cover different tasks. An inverse estimate, one combustion calculation and a full simulated cycle have different time bases.",
-    "zh": "三项研究的计时对象分别为一次反演、一次燃烧计算和一个仿真循环，时间不能直接横比。"
+    "en": "The reported times cover different tasks. STRIDE measures one inverse calculation. The dual-fuel model measures a combustion task during optimization.",
+    "zh": "两项研究的计时对象不同。STRIDE 测量一次反演的计算耗时，双燃料模型测量优化期间的燃烧任务耗时。"
   },
   "papers": [
     {
@@ -49,26 +49,6 @@
         "record": "api/v1/papers/dual-injection.json",
         "bibtex": "bib/dual-injection.bib",
         "ris": "bib/dual-injection.ris"
-      }
-    },
-    {
-      "id": "sensing",
-      "title": "Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method",
-      "doi": "10.3390/app162412489",
-      "doi_url": "https://doi.org/10.3390/app162412489",
-      "doi_status": "registered",
-      "year": 2026,
-      "journal": "Applied Sciences",
-      "summary": {
-        "en": "Across 15 simulated conditions, sensor fusion reduced mean squared pressure error by 76% relative to the combustion model and 61% relative to torque-based reconstruction.",
-        "zh": "在 15 个仿真工况下，融合两种估计后，缸压均方误差较单独采用燃烧模型和扭矩反演分别降低 76% 和 61%。"
-      },
-      "site_paths": {
-        "en": "papers/sensing.html",
-        "zh": "papers/sensing.zh.html",
-        "record": "api/v1/papers/sensing.json",
-        "bibtex": "bib/sensing.bib",
-        "ris": "bib/sensing.ris"
       }
     }
   ]

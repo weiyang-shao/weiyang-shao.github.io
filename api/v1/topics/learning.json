@@ -4,11 +4,11 @@
     "en": "Neural networks",
     "zh": "神经网络"
   },
-  "count": 2,
+  "count": 1,
   "record": "topics/learning.json",
   "description": {
-    "en": "One neural network corrects a polynomial surrogate. The other estimates combustion parameters for a thermodynamic model.",
-    "zh": "一项研究用神经网络修正多项式模型的残差，另一项将神经网络用于辨识热力学模型的燃烧参数。"
+    "en": "A radial basis function neural network corrects the residuals of a polynomial surrogate for a marine diesel engine.",
+    "zh": "研究利用径向基函数神经网络修正船用柴油机多项式代理模型的残差。"
   },
   "papers": [
     {
@@ -29,26 +29,6 @@
         "record": "api/v1/papers/stride.json",
         "bibtex": "bib/stride.bib",
         "ris": "bib/stride.ris"
-      }
-    },
-    {
-      "id": "sensing",
-      "title": "Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method",
-      "doi": "10.3390/app162412489",
-      "doi_url": "https://doi.org/10.3390/app162412489",
-      "doi_status": "registered",
-      "year": 2026,
-      "journal": "Applied Sciences",
-      "summary": {
-        "en": "Across 15 simulated conditions, sensor fusion reduced mean squared pressure error by 76% relative to the combustion model and 61% relative to torque-based reconstruction.",
-        "zh": "在 15 个仿真工况下，融合两种估计后，缸压均方误差较单独采用燃烧模型和扭矩反演分别降低 76% 和 61%。"
-      },
-      "site_paths": {
-        "en": "papers/sensing.html",
-        "zh": "papers/sensing.zh.html",
-        "record": "api/v1/papers/sensing.json",
-        "bibtex": "bib/sensing.bib",
-        "ris": "bib/sensing.ris"
       }
     }
   ]

@@ -4,11 +4,11 @@
     "en": "Physics-informed modeling",
     "zh": "物理信息建模"
   },
-  "count": 2,
+  "count": 1,
   "record": "topics/physics.json",
   "description": {
-    "en": "Compare a model that uses engine physics to separate coupled parameters with one that fuses a combustion model and a torque signal.",
-    "zh": "两种方法用到了不同的物理约束。前者利用发动机运行机理分离耦合参数，后者把燃烧模型与扭矩信号融合。"
+    "en": "The STRIDE model uses engine physics to separate changes in gas exchange and fuel injection. A brief interruption of injection makes the two effects easier to distinguish.",
+    "zh": "STRIDE 利用发动机运行机理分离换气与喷油参数的偏移。目标缸短时断油有助于区分两者对传感器信号的影响。"
   },
   "papers": [
     {
@@ -29,26 +29,6 @@
         "record": "api/v1/papers/stride.json",
         "bibtex": "bib/stride.bib",
         "ris": "bib/stride.ris"
-      }
-    },
-    {
-      "id": "sensing",
-      "title": "Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method",
-      "doi": "10.3390/app162412489",
-      "doi_url": "https://doi.org/10.3390/app162412489",
-      "doi_status": "registered",
-      "year": 2026,
-      "journal": "Applied Sciences",
-      "summary": {
-        "en": "Across 15 simulated conditions, sensor fusion reduced mean squared pressure error by 76% relative to the combustion model and 61% relative to torque-based reconstruction.",
-        "zh": "在 15 个仿真工况下，融合两种估计后，缸压均方误差较单独采用燃烧模型和扭矩反演分别降低 76% 和 61%。"
-      },
-      "site_paths": {
-        "en": "papers/sensing.html",
-        "zh": "papers/sensing.zh.html",
-        "record": "api/v1/papers/sensing.json",
-        "bibtex": "bib/sensing.bib",
-        "ris": "bib/sensing.ris"
       }
     }
   ]

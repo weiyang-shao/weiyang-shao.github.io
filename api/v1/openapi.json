@@ -3,7 +3,7 @@
   "info": {
     "title": "Weiyang Shao | Journal articles",
     "version": "1.0.0",
-    "description": "Five journal papers co-authored by Weiyang Shao. One record per journal DOI. Technical notes are related resources. Site paths are relative to the root of this collection, two levels above this specification."
+    "description": "Four journal papers co-authored by Weiyang Shao. One record per journal DOI. Technical notes are related resources. Site paths are relative to the root of this collection, two levels above this specification."
   },
   "servers": [
     {
@@ -14,7 +14,7 @@
     "/papers.json": {
       "get": {
         "operationId": "listPapers",
-        "summary": "Read the complete five-paper bibliography, including evidence and verification status.",
+        "summary": "Read the complete four-paper bibliography, including evidence and verification status.",
         "responses": {
           "200": {
             "description": "Successful retrieval",
@@ -58,8 +58,7 @@
                 "adaptive-twin",
                 "stride",
                 "swirl",
-                "dual-injection",
-                "sensing"
+                "dual-injection"
               ]
             },
             "in": "path"
@@ -120,8 +119,6 @@
                 "inverse",
                 "calibration",
                 "learning",
-                "sensing",
-                "fusion",
                 "realtime",
                 "hil",
                 "spray",

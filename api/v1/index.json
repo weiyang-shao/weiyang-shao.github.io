@@ -28,15 +28,11 @@
     "10.1016/j.ijhydene.2026.159181": {
       "id": "dual-injection",
       "record": "papers/dual-injection.json"
-    },
-    "10.3390/app162412489": {
-      "id": "sensing",
-      "record": "papers/sensing.json"
     }
   },
   "counts": {
-    "journal_articles": 5,
-    "research_topics": 16,
-    "evidence_entries": 11
+    "journal_articles": 4,
+    "research_topics": 14,
+    "evidence_entries": 9
   }
 }

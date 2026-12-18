@@ -14,9 +14,5 @@
   "10.1016/j.ijhydene.2026.159181": {
     "id": "dual-injection",
     "record": "papers/dual-injection.json"
-  },
-  "10.3390/app162412489": {
-    "id": "sensing",
-    "record": "papers/sensing.json"
   }
 }

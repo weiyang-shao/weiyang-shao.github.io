@@ -162,41 +162,6 @@ The optimization and repeated calculations are separate tests of the 10 ms task.
 Author proof, Section 5 and Figure 10 · DOI 10.1016/j.ijhydene.2026.159181
 
 
-## Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method
-
-Li Huang, Maochen Men, Dai Liu, Liwei Li, Weiyang Shao, Wenzheng Zhang, Liang Zheng, Gang Shen, Yangqian Meng
-
-Applied Sciences · 2026 · 16(24) · 12489
-
-DOI [10.3390/app162412489](https://doi.org/10.3390/app162412489)
-
-### How can sensor fusion improve cylinder pressure reconstruction?
-
-A thermodynamic model uses a Wiebe function to predict the pressure trace. Particle swarm optimization calibrates its combustion parameters, and a neural network estimates them for each operating point. A second estimate comes from simulated instantaneous torque. The study compares the fused estimate with both individual methods at 15 simulated operating conditions. All conditions use the same engine type at 750 rpm. The fusion step operates on two estimates of the same pressure state. An adaptive Kalman filter revises their relative weights at each crank angle. The comparison uses simulated torque at rated speed, with no added sensor noise.
-
-Across 15 simulated conditions, sensor fusion reduced mean squared pressure error by 76% relative to the combustion model and 61% relative to torque-based reconstruction.
-
-All 15 validation conditions used simulated torque at 750 rpm for the same engine type without added sensor noise.
-
-### Methods
-
-Virtual sensing · Particle swarm optimization · Neural networks · Adaptive Kalman filtering · Cylinder pressure reconstruction
-
-### Findings and source locations
-
-#### State estimation
-
-Huang et al. (2026) combined a combustion model and simulated torque signals. Across 15 validation conditions, mean squared cylinder pressure error fell by 76% relative to the model alone and 61% relative to torque reconstruction alone.
-
-Tables 6, 7 and 9, Section 5 · DOI 10.3390/app162412489
-
-#### Cycle time
-
-At 750 rpm, Huang et al. (2026) reported a mean simulation runtime of 131 ms for the combined estimation method, compared with an engine cycle duration of 160 ms.
-
-Table 9 and Section 5 · DOI 10.3390/app162412489
-
-
 # 邵伟洋 | 船舶发动机研究
 
 ## Intelligent self-adaption of marine engine degradation based on a digital-twin model
@@ -367,40 +332,3 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 优化与重复计算是对 10 毫秒周期任务的两项独立测试，数据源为作者校样。
 
 作者校样第 5 节及图 10 · DOI 10.1016/j.ijhydene.2026.159181
-
-
-## Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method
-
-基于多源信息融合的船舶发动机燃烧状态虚拟感知
-
-Li Huang, Maochen Men, Dai Liu, Liwei Li, Weiyang Shao, Wenzheng Zhang, Liang Zheng, Gang Shen, Yangqian Meng
-
-Applied Sciences · 2026 · 16(24) · 12489
-
-DOI [10.3390/app162412489](https://doi.org/10.3390/app162412489)
-
-### 多源信息融合如何提高缸压重构精度？
-
-热力学模型采用韦伯函数预测缸压曲线。研究先用粒子群优化标定燃烧参数，再用神经网络估计各运行工况对应的参数。另一条路径利用仿真瞬时扭矩重构缸压。研究在 15 个仿真验证工况下，将融合估计与两种单独的方法进行对比。验证采用同一机型，转速为 750 r/min。两条路径都估计同一个缸压状态。自适应卡尔曼滤波器在各曲轴转角处更新两种估计的相对权重。研究采用额定转速下的仿真扭矩信号，未额外加入传感器噪声。
-
-在 15 个仿真工况下，融合两种估计后，缸压均方误差较单独采用燃烧模型和扭矩反演分别降低 76% 和 61%。
-
-15 个验证工况均基于同一机型在 750 r/min 下的仿真扭矩，未额外加入传感器噪声。
-
-### 研究方法
-
-虚拟感知 · 粒子群优化 · 神经网络 · 自适应卡尔曼滤波 · 缸压重构
-
-### 研究结果与原文出处
-
-#### 状态估计
-
-Huang 等（2026）将燃烧模型与仿真扭矩信号结合。在 15 个验证工况中，融合后的缸压均方误差较燃烧模型和扭矩反演分别降低 76% 和 61%。
-
-表 6、7、9 及第 5 节 · DOI 10.3390/app162412489
-
-#### 循环耗时
-
-在 750 r/min 下，Huang 等（2026）报告的融合估计平均仿真耗时为 131 毫秒，对应的发动机循环时长为 160 毫秒。
-
-表 9 及第 5 节 · DOI 10.3390/app162412489
