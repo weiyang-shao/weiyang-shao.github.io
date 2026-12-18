@@ -1,0 +1,20 @@
+# Weiyang Shao | Digital twins and optimization
+> Bilingual summaries of journal articles on marine engines, with sources and validation conditions.
+## Bibliography
+- [Full paper catalog](https://weiyang-shao.github.io/api/v1/papers.json)
+- [CSL-JSON references](https://weiyang-shao.github.io/api/v1/citations.json)
+- [Evidence records](https://weiyang-shao.github.io/api/v1/evidence.jsonl)
+- [Static API specification](https://weiyang-shao.github.io/api/v1/openapi.json)
+- [Research methods](https://weiyang-shao.github.io/api/v1/topics.json)
+## Journal articles
+- [Intelligent self-adaption of marine engine degradation based on a digital-twin model](https://weiyang-shao.github.io/papers/adaptive-twin.md)
+- [Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems](https://weiyang-shao.github.io/papers/stride.md)
+- [Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins](https://weiyang-shao.github.io/papers/swirl.md)
+- [Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol](https://weiyang-shao.github.io/papers/dual-injection.md)
+- [Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method](https://weiyang-shao.github.io/papers/sensing.md)
+## 中文论文概述
+- [基于数字孪生模型的船舶发动机退化智能自适应](https://weiyang-shao.github.io/papers/adaptive-twin.zh.md)
+- [融合物理信息的混合数字孪生与船舶推进系统多源退化解耦](https://weiyang-shao.github.io/papers/stride.zh.md)
+- [面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模](https://weiyang-shao.github.io/papers/swirl.zh.md)
+- [船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定](https://weiyang-shao.github.io/papers/dual-injection.zh.md)
+- [基于多源信息融合的船舶发动机燃烧状态虚拟感知](https://weiyang-shao.github.io/papers/sensing.zh.md)

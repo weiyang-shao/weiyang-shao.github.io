@@ -1,0 +1,193 @@
+{
+  "id": "adaptive-twin",
+  "type": "journal_article",
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "metadata_checked": "2026-12-18",
+  "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "title_zh_translation": "基于数字孪生模型的船舶发动机退化智能自适应",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Long Liu",
+      "position": 1
+    },
+    {
+      "name": "Weiyang Shao",
+      "position": 2,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Yusheng Yan",
+      "position": 3
+    },
+    {
+      "name": "Dai Liu",
+      "position": 4
+    },
+    {
+      "name": "Jian Zhang",
+      "position": 5
+    }
+  ],
+  "author_position": 2,
+  "year": 2025,
+  "journal": "Energy Conversion and Management",
+  "volume": "341",
+  "issue": null,
+  "pages": null,
+  "article_number": "119995",
+  "citation_key": "Liu2025Adaptive",
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "en": "Digital twins",
+      "zh": "数字孪生"
+    },
+    {
+      "slug": "condition",
+      "en": "Condition monitoring",
+      "zh": "状态监测"
+    },
+    {
+      "slug": "optimization",
+      "en": "Intelligent optimization",
+      "zh": "智能优化"
+    },
+    {
+      "slug": "surrogate",
+      "en": "Surrogate modeling",
+      "zh": "代理建模"
+    },
+    {
+      "slug": "inverse",
+      "en": "Inverse problems",
+      "zh": "逆问题与参数辨识"
+    }
+  ],
+  "methods": [
+    {
+      "en": "Multi-objective optimization",
+      "zh": "多目标优化"
+    },
+    {
+      "en": "Parameter identification",
+      "zh": "参数辨识"
+    },
+    {
+      "en": "Response surface modeling",
+      "zh": "响应面建模"
+    },
+    {
+      "en": "Radial basis functions",
+      "zh": "径向基函数"
+    },
+    {
+      "en": "NSGA-III",
+      "zh": "NSGA-III"
+    }
+  ],
+  "acronyms": [
+    "DTM-NSGA",
+    "RSM",
+    "RBF",
+    "NSGA-III",
+    "MIL",
+    "ECM"
+  ],
+  "question": {
+    "en": "How can a digital twin distinguish fuel injection changes from valve timing changes?",
+    "zh": "数字孪生如何区分燃油喷射与配气正时的变化？"
+  },
+  "summary": {
+    "en": "In 21 simulated degradation cases, a digital twin with NSGA-III estimated actuator offsets with errors below 4%. Errors in the predicted output deviations were below 0.9%.",
+    "zh": "在 21 个模拟退化工况中，数字孪生与 NSGA-III 结合，执行器偏移量的预测误差低于 4%，输出偏差的预测误差低于 0.9%。"
+  },
+  "overview": {
+    "en": "For condition monitoring, a loss of engine power alone tells us little about which setting has changed. We built a digital twin of a four-stroke marine diesel engine from a calibrated thermodynamic model. A response surface model and a radial basis function network form a fast surrogate for the healthy engine. The search varies injection timing, fuel delivery per cycle and intake valve opening time. Researchers imposed the offsets in a high-fidelity engine model and tested how well the twin could reconstruct them. When several parameter changes produce similar outputs, a surrogate model can make repeated evaluations affordable. This study uses five output deviations as separate objectives in an NSGA-III search.",
+    "zh": "跟踪船用柴油机的运行状态时，仅从功率下降很难判断哪个参数发生了偏移。研究以标定后的四冲程柴油机热力学模型为基础，将响应面模型与径向基函数网络结合，建立健康状态下的代理模型。搜索变量包括喷油正时、循环喷油量和进气阀开启时刻。研究在高保真发动机模型中施加偏移，检验数字孪生重构这些偏移的能力。不同参数变化可能引起相似的输出。研究利用代理模型降低重复计算成本，将五项输出偏差分别作为优化目标，通过 NSGA-III 搜索参数组合。"
+  },
+  "content_type": "Bilingual research summaries and paraphrased findings prepared for this site.",
+  "scope": {
+    "en": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+    "zh": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。"
+  },
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "label": {
+        "en": "Model updating",
+        "zh": "模型更新"
+      },
+      "finding": {
+        "en": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+        "zh": "Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。"
+      },
+      "scope": {
+        "en": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+        "zh": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。"
+      },
+      "locator": {
+        "en": "Table 5, Section 4.3 and Section 5 (3)",
+        "zh": "表 5、第 4.3 节、第 5 节第 3 点"
+      },
+      "source_doi": "10.1016/j.enconman.2025.119995",
+      "source_type": "journal_article",
+      "section_paths": {
+        "en": "papers/adaptive-twin.html#adaptive-twin-1",
+        "zh": "papers/adaptive-twin.zh.html#adaptive-twin-1"
+      }
+    },
+    {
+      "id": "adaptive-twin-2",
+      "label": {
+        "en": "Output reconstruction",
+        "zh": "输出偏差重构"
+      },
+      "finding": {
+        "en": "In the same 21 simulated cases, Liu et al. (2025) reported prediction errors below 0.9% for the deviations in engine outputs.",
+        "zh": "在 21 个模拟退化工况中，Liu 等（2025）报告的发动机输出偏差预测误差低于 0.9%。"
+      },
+      "scope": {
+        "en": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+        "zh": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。"
+      },
+      "locator": {
+        "en": "Section 4.4 and Section 5 (3)",
+        "zh": "第 4.4 节、第 5 节第 3 点"
+      },
+      "source_doi": "10.1016/j.enconman.2025.119995",
+      "source_type": "journal_article",
+      "section_paths": {
+        "en": "papers/adaptive-twin.html#adaptive-twin-2",
+        "zh": "papers/adaptive-twin.zh.html#adaptive-twin-2"
+      }
+    }
+  ],
+  "site_paths": {
+    "en": "papers/adaptive-twin.html",
+    "zh": "papers/adaptive-twin.zh.html",
+    "record": "api/v1/papers/adaptive-twin.json",
+    "bibtex": "bib/adaptive-twin.bib",
+    "ris": "bib/adaptive-twin.ris"
+  },
+  "references": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2025.119995",
+    "openalex": "https://openalex.org/W4411260473",
+    "semantic_scholar": "https://www.semanticscholar.org/paper/b4b6b55053a03a740beb3a5339894d93ef225dcf"
+  },
+  "related_resources": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "url": "https://zenodo.org/records/24922925",
+      "resource_doi": "10.5281/zenodo.24922925"
+    }
+  ],
+  "related_ids": [
+    "stride",
+    "sensing"
+  ]
+}

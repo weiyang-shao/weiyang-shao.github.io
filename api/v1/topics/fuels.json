@@ -1,0 +1,35 @@
+{
+  "slug": "fuels",
+  "name": {
+    "en": "Alternative fuels",
+    "zh": "替代燃料"
+  },
+  "count": 1,
+  "record": "topics/fuels.json",
+  "description": {
+    "en": "The dual-fuel model represents pilot diesel ignition, methanol vaporization cooling and oxygen-dependent combustion.",
+    "zh": "双燃料模型描述柴油引燃、甲醇蒸发冷却和受氧量影响的燃烧过程。"
+  },
+  "papers": [
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "doi": "10.1016/j.ijhydene.2026.159181",
+      "doi_url": null,
+      "doi_status": "unverified_author_proof",
+      "year": 2026,
+      "journal": "International Journal of Hydrogen Energy",
+      "summary": {
+        "en": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+        "zh": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。"
+      },
+      "site_paths": {
+        "en": "papers/dual-injection.html",
+        "zh": "papers/dual-injection.zh.html",
+        "record": "api/v1/papers/dual-injection.json",
+        "bibtex": "bib/dual-injection.bib",
+        "ris": "bib/dual-injection.ris"
+      }
+    }
+  ]
+}

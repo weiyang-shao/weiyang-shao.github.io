@@ -1,0 +1,42 @@
+{
+  "name": "Weiyang Shao | Marine engine research",
+  "schema_version": "1.0",
+  "updated": "2026-12-18",
+  "catalog": "papers.json",
+  "formats": [
+    "papers.json",
+    "citations.json",
+    "evidence.jsonl",
+    "openapi.json",
+    "library.md"
+  ],
+  "by_doi": "by-doi.json",
+  "topics": "topics.json",
+  "papers": {
+    "10.1016/j.enconman.2025.119995": {
+      "id": "adaptive-twin",
+      "record": "papers/adaptive-twin.json"
+    },
+    "10.1016/j.enconman.2026.121589": {
+      "id": "stride",
+      "record": "papers/stride.json"
+    },
+    "10.1177/14680874251364576": {
+      "id": "swirl",
+      "record": "papers/swirl.json"
+    },
+    "10.1016/j.ijhydene.2026.159181": {
+      "id": "dual-injection",
+      "record": "papers/dual-injection.json"
+    },
+    "10.3390/app162412489": {
+      "id": "sensing",
+      "record": "papers/sensing.json"
+    }
+  },
+  "counts": {
+    "journal_articles": 5,
+    "research_topics": 16,
+    "evidence_entries": 11
+  }
+}

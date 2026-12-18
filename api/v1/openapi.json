@@ -1,0 +1,602 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Weiyang Shao | Journal articles",
+    "version": "1.0.0",
+    "description": "Five journal papers co-authored by Weiyang Shao. One record per journal DOI. Technical notes are related resources. Site paths are relative to the root of this collection, two levels above this specification."
+  },
+  "servers": [
+    {
+      "url": "https://weiyang-shao.github.io/api/v1"
+    }
+  ],
+  "paths": {
+    "/papers.json": {
+      "get": {
+        "operationId": "listPapers",
+        "summary": "Read the complete five-paper bibliography, including evidence and verification status.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{id}.json": {
+      "get": {
+        "operationId": "getPaper",
+        "summary": "Read one journal article by stable site ID.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Article"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection",
+                "sensing"
+              ]
+            },
+            "in": "path"
+          }
+        ]
+      }
+    },
+    "/topics.json": {
+      "get": {
+        "operationId": "listTopics",
+        "summary": "Discover the bilingual research topics.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TopicList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/topics/{slug}.json": {
+      "get": {
+        "operationId": "getTopic",
+        "summary": "Get the articles linked to a research topic.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Topic"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found"
+          }
+        },
+        "parameters": [
+          {
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "digital-twin",
+                "physics",
+                "condition",
+                "optimization",
+                "combustion",
+                "surrogate",
+                "inverse",
+                "calibration",
+                "learning",
+                "sensing",
+                "fusion",
+                "realtime",
+                "hil",
+                "spray",
+                "fuels",
+                "sensitivity"
+              ]
+            },
+            "in": "path"
+          }
+        ]
+      }
+    },
+    "/by-doi.json": {
+      "get": {
+        "operationId": "doiIndex",
+        "summary": "Look up the article ID and record path by normalized journal DOI.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "record": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/citations.json": {
+      "get": {
+        "operationId": "listCslCitations",
+        "summary": "Read references in CSL-JSON format.",
+        "responses": {
+          "200": {
+            "description": "Successful retrieval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Article": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "doi",
+          "year",
+          "journal",
+          "doi_status",
+          "summary",
+          "authors",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "title_zh_translation": {
+            "type": "string"
+          },
+          "citation_key": {
+            "type": "string"
+          },
+          "doi_status": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "doi_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "site_paths": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer"
+                },
+                "orcid": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "en",
+                "zh"
+              ],
+              "properties": {
+                "en": {
+                  "type": "string"
+                },
+                "zh": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "methods": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "en",
+                "zh"
+              ],
+              "properties": {
+                "en": {
+                  "type": "string"
+                },
+                "zh": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "question": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "overview": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "scope": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "related_resources": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "finding",
+                "source_doi",
+                "locator",
+                "scope"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "object",
+                  "required": [
+                    "en",
+                    "zh"
+                  ],
+                  "properties": {
+                    "en": {
+                      "type": "string"
+                    },
+                    "zh": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "source_doi": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "object",
+                  "required": [
+                    "en",
+                    "zh"
+                  ],
+                  "properties": {
+                    "en": {
+                      "type": "string"
+                    },
+                    "zh": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "scope": {
+                  "type": "object",
+                  "required": [
+                    "en",
+                    "zh"
+                  ],
+                  "properties": {
+                    "en": {
+                      "type": "string"
+                    },
+                    "zh": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "section_paths": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Summary": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "doi",
+          "year",
+          "journal",
+          "doi_status",
+          "summary"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "title_zh_translation": {
+            "type": "string"
+          },
+          "citation_key": {
+            "type": "string"
+          },
+          "doi_status": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "doi_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "site_paths": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "PaperList": {
+        "type": "object",
+        "required": [
+          "count",
+          "papers"
+        ],
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Article"
+            }
+          }
+        }
+      },
+      "TopicList": {
+        "type": "object",
+        "required": [
+          "topics"
+        ],
+        "properties": {
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "object",
+                  "required": [
+                    "en",
+                    "zh"
+                  ],
+                  "properties": {
+                    "en": {
+                      "type": "string"
+                    },
+                    "zh": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "count": {
+                  "type": "integer"
+                },
+                "record": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Topic": {
+        "type": "object",
+        "required": [
+          "count",
+          "papers"
+        ],
+        "properties": {
+          "name": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "description": {
+            "type": "object",
+            "required": [
+              "en",
+              "zh"
+            ],
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "zh": {
+                "type": "string"
+              }
+            }
+          },
+          "count": {
+            "type": "integer"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            }
+          }
+        }
+      }
+    }
+  }
+}

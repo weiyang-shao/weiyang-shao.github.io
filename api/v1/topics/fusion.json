@@ -1,0 +1,35 @@
+{
+  "slug": "fusion",
+  "name": {
+    "en": "Sensor fusion",
+    "zh": "传感器融合"
+  },
+  "count": 1,
+  "record": "topics/fusion.json",
+  "description": {
+    "en": "The two pressure estimates are combined at each crank angle using an adaptive Kalman filter.",
+    "zh": "自适应卡尔曼滤波器在各曲轴转角处融合两组缸压估计。"
+  },
+  "papers": [
+    {
+      "id": "sensing",
+      "title": "Virtual Sensing of Combustion States in a Marine Engine via Multi-Source Fusion Method",
+      "doi": "10.3390/app162412489",
+      "doi_url": "https://doi.org/10.3390/app162412489",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "Applied Sciences",
+      "summary": {
+        "en": "Across 15 simulated conditions, sensor fusion reduced mean squared pressure error by 76% relative to the combustion model and 61% relative to torque-based reconstruction.",
+        "zh": "在 15 个仿真工况下，融合两种估计后，缸压均方误差较单独采用燃烧模型和扭矩反演分别降低 76% 和 61%。"
+      },
+      "site_paths": {
+        "en": "papers/sensing.html",
+        "zh": "papers/sensing.zh.html",
+        "record": "api/v1/papers/sensing.json",
+        "bibtex": "bib/sensing.bib",
+        "ris": "bib/sensing.ris"
+      }
+    }
+  ]
+}

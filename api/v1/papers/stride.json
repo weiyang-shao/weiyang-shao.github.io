@@ -1,0 +1,240 @@
+{
+  "id": "stride",
+  "type": "journal_article",
+  "doi": "10.1016/j.enconman.2026.121589",
+  "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+  "doi_status": "registered",
+  "metadata_checked": "2026-12-18",
+  "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+  "title_zh_translation": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Weiyang Shao",
+      "position": 1,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Long Liu",
+      "position": 2
+    },
+    {
+      "name": "Xiaodong Qu",
+      "position": 3
+    },
+    {
+      "name": "Gang Shen",
+      "position": 4
+    },
+    {
+      "name": "Yangqian Meng",
+      "position": 5
+    },
+    {
+      "name": "Dai Liu",
+      "position": 6
+    }
+  ],
+  "author_position": 1,
+  "year": 2026,
+  "journal": "Energy Conversion and Management",
+  "volume": "363",
+  "issue": null,
+  "pages": null,
+  "article_number": "121589",
+  "citation_key": "Shao2026STRIDE",
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "en": "Digital twins",
+      "zh": "数字孪生"
+    },
+    {
+      "slug": "physics",
+      "en": "Physics-informed modeling",
+      "zh": "物理信息建模"
+    },
+    {
+      "slug": "condition",
+      "en": "Condition monitoring",
+      "zh": "状态监测"
+    },
+    {
+      "slug": "surrogate",
+      "en": "Surrogate modeling",
+      "zh": "代理建模"
+    },
+    {
+      "slug": "inverse",
+      "en": "Inverse problems",
+      "zh": "逆问题与参数辨识"
+    },
+    {
+      "slug": "learning",
+      "en": "Neural networks",
+      "zh": "神经网络"
+    },
+    {
+      "slug": "realtime",
+      "en": "Real-time simulation",
+      "zh": "实时仿真"
+    },
+    {
+      "slug": "hil",
+      "en": "Hardware-in-the-loop",
+      "zh": "硬件在环"
+    },
+    {
+      "slug": "sensitivity",
+      "en": "Sensitivity analysis",
+      "zh": "敏感性分析"
+    }
+  ],
+  "methods": [
+    {
+      "en": "Inverse problems",
+      "zh": "逆问题"
+    },
+    {
+      "en": "Parameter identifiability",
+      "zh": "参数可辨识性"
+    },
+    {
+      "en": "RBF neural networks",
+      "zh": "径向基神经网络"
+    },
+    {
+      "en": "Tikhonov regularization",
+      "zh": "吉洪诺夫正则化"
+    },
+    {
+      "en": "Sensor sensitivity",
+      "zh": "传感器敏感性"
+    }
+  ],
+  "acronyms": [
+    "STRIDE",
+    "RBF",
+    "HIL",
+    "RMSE",
+    "ECM"
+  ],
+  "question": {
+    "en": "How can a physics-informed digital twin separate two sources of degradation?",
+    "zh": "融合物理信息的数字孪生如何区分两类退化来源？"
+  },
+  "summary": {
+    "en": "A physics-informed digital twin separates valve and fuel injection changes. The two-stage estimate took about 15 ms on a hardware-in-the-loop platform.",
+    "zh": "融合物理信息的数字孪生模型分两阶段辨识气阀与喷油参数的偏移，在硬件在环平台上完成一次估计约需 15 毫秒。"
+  },
+  "overview": {
+    "en": "Valve wear and fuel injection changes can affect the same sensor signals. A physics-informed digital twin combines a polynomial model with a radial basis function neural network to approximate the response of a 16-cylinder marine diesel engine. A brief interruption of injection in one cylinder allows the twin to estimate four gas-exchange parameters first. When injection resumes, these estimates constrain injection timing and fuel mass estimation. For inverse problems with weakly identifiable parameters, the choice of measurement conditions matters. STRIDE changes the physical operating state before inversion, then uses Tikhonov regularization to carry information from one stage into the next.",
+    "zh": "气阀磨损和喷油参数变化会影响同一组传感器信号。研究将多项式模型与径向基函数神经网络结合，构建融合物理信息的数字孪生模型，逼近 16 缸船用柴油机的响应。目标缸短时断油后，数字孪生模型先估计四个换气参数。恢复喷油时，利用这些估计结果约束喷油正时与循环喷油量的反演。当耦合参数难以辨识时，测量工况的选择会影响反演结果。STRIDE 先改变发动机运行状态，再通过吉洪诺夫正则化将第一阶段的估计信息传递到下一阶段。"
+  },
+  "content_type": "Bilingual research summaries and paraphrased findings prepared for this site.",
+  "scope": {
+    "en": "The 15 ms value measures computation on the test platform. Establishing a steady operating point and switching injection take additional time.",
+    "zh": "约 15 毫秒对应测试平台的反演计算耗时，实际建立稳态工况和切换喷油还需要时间。"
+  },
+  "evidence": [
+    {
+      "id": "stride-1",
+      "label": {
+        "en": "Parameter estimation",
+        "zh": "参数估计"
+      },
+      "finding": {
+        "en": "Across 100 validation cases, Shao et al. (2026) reported root mean square errors of 0.011° of crank angle for injection timing and 1.771 mg per cycle for injected fuel mass.",
+        "zh": "Shao 等（2026）在 100 个验证工况下得到的喷油正时均方根误差为 0.011 °CA，循环喷油量均方根误差为 1.771 mg/cyc。"
+      },
+      "scope": {
+        "en": "The root mean square errors refer to fuel injection parameters across 100 validation cases in a 16-cylinder engine model.",
+        "zh": "该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。"
+      },
+      "locator": {
+        "en": "Section 5.4 and Table A.5",
+        "zh": "第 5.4 节、表 A.5"
+      },
+      "source_doi": "10.1016/j.enconman.2026.121589",
+      "source_type": "journal_article",
+      "section_paths": {
+        "en": "papers/stride.html#stride-1",
+        "zh": "papers/stride.zh.html#stride-1"
+      }
+    },
+    {
+      "id": "stride-2",
+      "label": {
+        "en": "Sensor availability",
+        "zh": "传感器可用性"
+      },
+      "finding": {
+        "en": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+        "zh": "Shao 等（2026）在 STRIDE 单传感器缺失试验中发现，移除制动功率信号后，循环喷油量的估计均方根误差从 1.77 升至 4.30 mg/cyc。"
+      },
+      "scope": {
+        "en": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+        "zh": "六个单传感器缺失工况分别与传感器齐全的基准比较。此处报告移除制动功率信号时的循环喷油量估计误差。"
+      },
+      "locator": {
+        "en": "Section 5.5 and Table A.6",
+        "zh": "第 5.5 节、表 A.6"
+      },
+      "source_doi": "10.1016/j.enconman.2026.121589",
+      "source_type": "journal_article",
+      "section_paths": {
+        "en": "papers/stride.html#stride-2",
+        "zh": "papers/stride.zh.html#stride-2"
+      }
+    },
+    {
+      "id": "stride-3",
+      "label": {
+        "en": "Computation time",
+        "zh": "计算耗时"
+      },
+      "finding": {
+        "en": "Shao et al. (2026) measured about 15 ms for one two-stage STRIDE calculation on the real-time test platform. This timing covers computation, excluding the time needed to establish the operating conditions.",
+        "zh": "Shao 等（2026）在实时测试平台上完成一次 STRIDE 两阶段反演计算约需 15 毫秒。该数值仅指计算耗时，工况建立所需时间另计。"
+      },
+      "scope": {
+        "en": "The 15 ms value measures computation on the test platform. Establishing a steady operating point and switching injection take additional time.",
+        "zh": "约 15 毫秒对应测试平台的反演计算耗时，实际建立稳态工况和切换喷油还需要时间。"
+      },
+      "locator": {
+        "en": "Sections 4.2 and 4.4, Table 3",
+        "zh": "第 4.2、4.4 节及表 3"
+      },
+      "source_doi": "10.1016/j.enconman.2026.121589",
+      "source_type": "journal_article",
+      "section_paths": {
+        "en": "papers/stride.html#stride-3",
+        "zh": "papers/stride.zh.html#stride-3"
+      }
+    }
+  ],
+  "site_paths": {
+    "en": "papers/stride.html",
+    "zh": "papers/stride.zh.html",
+    "record": "api/v1/papers/stride.json",
+    "bibtex": "bib/stride.bib",
+    "ris": "bib/stride.ris"
+  },
+  "references": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2026.121589",
+    "openalex": "https://openalex.org/W7162023641"
+  },
+  "related_resources": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2026.121589",
+      "url": "https://zenodo.org/records/24923019",
+      "resource_doi": "10.5281/zenodo.24923019"
+    }
+  ],
+  "related_ids": [
+    "adaptive-twin",
+    "dual-injection"
+  ]
+}

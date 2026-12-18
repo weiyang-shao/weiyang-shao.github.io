@@ -1,0 +1,149 @@
+{
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": {
+        "en": "Digital twins",
+        "zh": "数字孪生"
+      },
+      "count": 3,
+      "record": "topics/digital-twin.json"
+    },
+    {
+      "slug": "physics",
+      "name": {
+        "en": "Physics-informed modeling",
+        "zh": "物理信息建模"
+      },
+      "count": 2,
+      "record": "topics/physics.json"
+    },
+    {
+      "slug": "condition",
+      "name": {
+        "en": "Condition monitoring",
+        "zh": "状态监测"
+      },
+      "count": 2,
+      "record": "topics/condition.json"
+    },
+    {
+      "slug": "optimization",
+      "name": {
+        "en": "Intelligent optimization",
+        "zh": "智能优化"
+      },
+      "count": 4,
+      "record": "topics/optimization.json"
+    },
+    {
+      "slug": "combustion",
+      "name": {
+        "en": "Combustion modeling",
+        "zh": "燃烧建模"
+      },
+      "count": 3,
+      "record": "topics/combustion.json"
+    },
+    {
+      "slug": "surrogate",
+      "name": {
+        "en": "Surrogate modeling",
+        "zh": "代理建模"
+      },
+      "count": 2,
+      "record": "topics/surrogate.json"
+    },
+    {
+      "slug": "inverse",
+      "name": {
+        "en": "Inverse problems",
+        "zh": "逆问题与参数辨识"
+      },
+      "count": 2,
+      "record": "topics/inverse.json"
+    },
+    {
+      "slug": "calibration",
+      "name": {
+        "en": "Model calibration",
+        "zh": "模型标定"
+      },
+      "count": 3,
+      "record": "topics/calibration.json"
+    },
+    {
+      "slug": "learning",
+      "name": {
+        "en": "Neural networks",
+        "zh": "神经网络"
+      },
+      "count": 2,
+      "record": "topics/learning.json"
+    },
+    {
+      "slug": "sensing",
+      "name": {
+        "en": "Virtual sensing",
+        "zh": "虚拟感知"
+      },
+      "count": 1,
+      "record": "topics/sensing.json"
+    },
+    {
+      "slug": "fusion",
+      "name": {
+        "en": "Sensor fusion",
+        "zh": "传感器融合"
+      },
+      "count": 1,
+      "record": "topics/fusion.json"
+    },
+    {
+      "slug": "realtime",
+      "name": {
+        "en": "Real-time simulation",
+        "zh": "实时仿真"
+      },
+      "count": 3,
+      "record": "topics/realtime.json"
+    },
+    {
+      "slug": "hil",
+      "name": {
+        "en": "Hardware-in-the-loop",
+        "zh": "硬件在环"
+      },
+      "count": 2,
+      "record": "topics/hil.json"
+    },
+    {
+      "slug": "spray",
+      "name": {
+        "en": "Fuel spray",
+        "zh": "燃油喷雾"
+      },
+      "count": 2,
+      "record": "topics/spray.json"
+    },
+    {
+      "slug": "fuels",
+      "name": {
+        "en": "Alternative fuels",
+        "zh": "替代燃料"
+      },
+      "count": 1,
+      "record": "topics/fuels.json"
+    },
+    {
+      "slug": "sensitivity",
+      "name": {
+        "en": "Sensitivity analysis",
+        "zh": "敏感性分析"
+      },
+      "count": 1,
+      "record": "topics/sensitivity.json"
+    }
+  ],
+  "count": 16
+}

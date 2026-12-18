@@ -1,0 +1,55 @@
+{
+  "slug": "inverse",
+  "name": {
+    "en": "Inverse problems",
+    "zh": "逆问题与参数辨识"
+  },
+  "count": 2,
+  "record": "topics/inverse.json",
+  "description": {
+    "en": "One approach searches for actuator offsets jointly. The other separates air and fuel parameters by changing the operating state before inversion.",
+    "zh": "一种方法同时搜索执行器偏移组合，另一种方法先改变运行状态，再分步反演换气与喷油参数。"
+  },
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "year": 2025,
+      "journal": "Energy Conversion and Management",
+      "summary": {
+        "en": "In 21 simulated degradation cases, a digital twin with NSGA-III estimated actuator offsets with errors below 4%. Errors in the predicted output deviations were below 0.9%.",
+        "zh": "在 21 个模拟退化工况中，数字孪生与 NSGA-III 结合，执行器偏移量的预测误差低于 4%，输出偏差的预测误差低于 0.9%。"
+      },
+      "site_paths": {
+        "en": "papers/adaptive-twin.html",
+        "zh": "papers/adaptive-twin.zh.html",
+        "record": "api/v1/papers/adaptive-twin.json",
+        "bibtex": "bib/adaptive-twin.bib",
+        "ris": "bib/adaptive-twin.ris"
+      }
+    },
+    {
+      "id": "stride",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "Energy Conversion and Management",
+      "summary": {
+        "en": "A physics-informed digital twin separates valve and fuel injection changes. The two-stage estimate took about 15 ms on a hardware-in-the-loop platform.",
+        "zh": "融合物理信息的数字孪生模型分两阶段辨识气阀与喷油参数的偏移，在硬件在环平台上完成一次估计约需 15 毫秒。"
+      },
+      "site_paths": {
+        "en": "papers/stride.html",
+        "zh": "papers/stride.zh.html",
+        "record": "api/v1/papers/stride.json",
+        "bibtex": "bib/stride.bib",
+        "ris": "bib/stride.ris"
+      }
+    }
+  ]
+}

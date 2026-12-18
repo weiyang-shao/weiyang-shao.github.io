@@ -1,0 +1,55 @@
+{
+  "slug": "spray",
+  "name": {
+    "en": "Fuel spray",
+    "zh": "燃油喷雾"
+  },
+  "count": 2,
+  "record": "topics/spray.json",
+  "description": {
+    "en": "One study tracks swirl-induced spray deflection. The other uses methanol penetration measurements to isolate spray calibration from ignition.",
+    "zh": "一篇研究涡流引起的喷雾偏转，另一篇利用甲醇喷雾贯穿距测量把喷雾标定与着火过程分开。"
+  },
+  "papers": [
+    {
+      "id": "swirl",
+      "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "International Journal of Engine Research",
+      "summary": {
+        "en": "At 75% and 100% load, a two-stroke engine model predicted spray-wall impingement timing within 0.5% of the CFD reference.",
+        "zh": "在 75% 和 100% 负荷下，二冲程发动机模型预测的喷雾碰壁时刻与三维 CFD 结果的相对差异均低于 0.5%。"
+      },
+      "site_paths": {
+        "en": "papers/swirl.html",
+        "zh": "papers/swirl.zh.html",
+        "record": "api/v1/papers/swirl.json",
+        "bibtex": "bib/swirl.bib",
+        "ris": "bib/swirl.ris"
+      }
+    },
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "doi": "10.1016/j.ijhydene.2026.159181",
+      "doi_url": null,
+      "doi_status": "unverified_author_proof",
+      "year": 2026,
+      "journal": "International Journal of Hydrogen Energy",
+      "summary": {
+        "en": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+        "zh": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。"
+      },
+      "site_paths": {
+        "en": "papers/dual-injection.html",
+        "zh": "papers/dual-injection.zh.html",
+        "record": "api/v1/papers/dual-injection.json",
+        "bibtex": "bib/dual-injection.bib",
+        "ris": "bib/dual-injection.ris"
+      }
+    }
+  ]
+}

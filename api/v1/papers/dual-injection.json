@@ -1,0 +1,194 @@
+{
+  "id": "dual-injection",
+  "type": "journal_article",
+  "doi": "10.1016/j.ijhydene.2026.159181",
+  "doi_url": null,
+  "doi_status": "unverified_author_proof",
+  "metadata_checked": "2026-12-18",
+  "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "title_zh_translation": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Long Liu",
+      "position": 1
+    },
+    {
+      "name": "Weiyang Shao",
+      "position": 2,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Yuanheng Tang",
+      "position": 3
+    },
+    {
+      "name": "Yang Wang",
+      "position": 4
+    },
+    {
+      "name": "Lingchao Meng",
+      "position": 5
+    },
+    {
+      "name": "Changzhao Jiang",
+      "position": 6
+    },
+    {
+      "name": "Dai Liu",
+      "position": 7
+    }
+  ],
+  "author_position": 2,
+  "year": 2026,
+  "journal": "International Journal of Hydrogen Energy",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "article_number": null,
+  "citation_key": "Liu2026DualInjection",
+  "topics": [
+    {
+      "slug": "optimization",
+      "en": "Intelligent optimization",
+      "zh": "智能优化"
+    },
+    {
+      "slug": "combustion",
+      "en": "Combustion modeling",
+      "zh": "燃烧建模"
+    },
+    {
+      "slug": "calibration",
+      "en": "Model calibration",
+      "zh": "模型标定"
+    },
+    {
+      "slug": "spray",
+      "en": "Fuel spray",
+      "zh": "燃油喷雾"
+    },
+    {
+      "slug": "fuels",
+      "en": "Alternative fuels",
+      "zh": "替代燃料"
+    },
+    {
+      "slug": "realtime",
+      "en": "Real-time simulation",
+      "zh": "实时仿真"
+    },
+    {
+      "slug": "hil",
+      "en": "Hardware-in-the-loop",
+      "zh": "硬件在环"
+    }
+  ],
+  "methods": [
+    {
+      "en": "Diesel–methanol dual fuel",
+      "zh": "柴油与甲醇双燃料"
+    },
+    {
+      "en": "Staged calibration",
+      "zh": "分阶段标定"
+    },
+    {
+      "en": "Injection timing optimization",
+      "zh": "喷油正时优化"
+    },
+    {
+      "en": "Hardware-in-the-loop testing",
+      "zh": "硬件在环测试"
+    }
+  ],
+  "acronyms": [
+    "ECU",
+    "HIL",
+    "SIL",
+    "CVCC",
+    "IJHE"
+  ],
+  "question": {
+    "en": "How can a real-time simulation account for both diesel ignition and methanol cooling?",
+    "zh": "实时仿真如何同时考虑柴油引燃和甲醇蒸发冷却？"
+  },
+  "summary": {
+    "en": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+    "zh": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。"
+  },
+  "overview": {
+    "en": "Diesel pilot combustion heats the cylinder charge while methanol evaporation cools it. For a marine engine with dual direct injection, we used cylinder pressure in diesel mode to calibrate the pilot fuel model. Optical measurements in a constant-volume chamber constrained methanol spray penetration. We held both parameter sets fixed during dual-fuel calibration. In hardware-in-the-loop tests, peak pressure and gross indicated work differed by less than 0.01% from software-in-the-loop results. Every combustion calculation finished within the 10 ms task period. When two physical processes have opposing thermal effects, fitting both to one pressure trace can obscure their contributions. The study first constrains each process with separate data. It then tests the coupled model during injection timing optimization.",
+    "zh": "在柴油与甲醇双直喷船用发动机中，柴油引燃为缸内混合气提供热量，甲醇蒸发则吸收热量。研究先用纯柴油模式的缸压标定柴油模型，再利用定容弹喷雾试验标定甲醇贯穿距。双燃料标定过程中保持这两组参数不变。在硬件在环测试中，最高缸压和总指示功与软件在环结果的相对差异均小于 0.01%。每次燃烧计算均在 10 毫秒的任务周期内完成。当两种物理过程的热效应相反时，仅依靠一条缸压曲线同时标定两者，容易混淆各自的影响。研究先用独立数据约束两个过程，再在喷油正时优化过程中测试耦合模型。"
+  },
+  "content_type": "Bilingual research summaries and paraphrased findings prepared for this site.",
+  "scope": {
+    "en": "The peak pressure result covers three calibration loads. The 3.14 ms maximum was recorded during optimization. Bibliographic details come from the author proof.",
+    "zh": "最高缸压结果对应三个标定负荷。3.14 毫秒是优化期间的最大任务耗时。书目信息取自作者校样。"
+  },
+  "evidence": [
+    {
+      "id": "dual-injection-1",
+      "label": {
+        "en": "Calibration accuracy",
+        "zh": "标定精度"
+      },
+      "finding": {
+        "en": "Liu et al. (2026) reported a maximum relative error of 2.65% in peak cylinder pressure at the three dual-fuel calibration loads of 25%, 50% and 75%.",
+        "zh": "Liu 等（2026）在 25%、50% 和 75% 三个双燃料标定负荷下，得到的最高缸压最大相对误差为 2.65%。"
+      },
+      "scope": {
+        "en": "The comparison used the 25%, 50% and 75% loads for calibration. Source is the author proof.",
+        "zh": "比较对象为 25%、50% 和 75% 三个标定负荷，数据源为作者校样。"
+      },
+      "locator": {
+        "en": "Author proof, Section 5",
+        "zh": "作者校样第 5 节"
+      },
+      "source_doi": "10.1016/j.ijhydene.2026.159181",
+      "source_type": "author_proof",
+      "section_paths": {
+        "en": "papers/dual-injection.html#dual-injection-1",
+        "zh": "papers/dual-injection.zh.html#dual-injection-1"
+      }
+    },
+    {
+      "id": "dual-injection-2",
+      "label": {
+        "en": "Real-time testing",
+        "zh": "实时测试"
+      },
+      "finding": {
+        "en": "In the ECU–HIL tests of Liu et al. (2026), the 10 ms task had a maximum execution time of 3.14 ms during optimization and 2.86 ms across 300 repeated model calculations.",
+        "zh": "Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的计算任务在优化期间最长耗时 3.14 毫秒，在 300 次重复模型计算中最长耗时 2.86 毫秒。"
+      },
+      "scope": {
+        "en": "The optimization and repeated calculations are separate tests of the 10 ms task. Source is the author proof.",
+        "zh": "优化与重复计算是对 10 毫秒周期任务的两项独立测试，数据源为作者校样。"
+      },
+      "locator": {
+        "en": "Author proof, Section 5 and Figure 10",
+        "zh": "作者校样第 5 节及图 10"
+      },
+      "source_doi": "10.1016/j.ijhydene.2026.159181",
+      "source_type": "author_proof",
+      "section_paths": {
+        "en": "papers/dual-injection.html#dual-injection-2",
+        "zh": "papers/dual-injection.zh.html#dual-injection-2"
+      }
+    }
+  ],
+  "site_paths": {
+    "en": "papers/dual-injection.html",
+    "zh": "papers/dual-injection.zh.html",
+    "record": "api/v1/papers/dual-injection.json",
+    "bibtex": "bib/dual-injection.bib",
+    "ris": "bib/dual-injection.ris"
+  },
+  "references": {},
+  "related_resources": [],
+  "related_ids": [
+    "swirl",
+    "stride"
+  ]
+}
