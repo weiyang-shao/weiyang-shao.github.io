@@ -1,0 +1,27 @@
+/* Publication analytics: local, bilingual controls. No banner overlay. */
+footer > .wrap { padding-bottom: .6rem }
+#visit-settings {
+  width: min(var(--w), 100% - 2 * var(--space));
+  margin: 0 auto;
+  padding: 0 0 1.55rem;
+  font-size: .9rem;
+  color: var(--muted);
+  scroll-margin-top: 6rem;
+}
+#visit-settings summary { width: fit-content; min-height: 2rem; cursor: pointer; color: var(--deep) }
+#visit-settings summary:focus-visible { outline: 3px solid #1984c7; outline-offset: 3px }
+#visit-settings p { margin: .42rem 0; max-width: 80ch; overflow-wrap: anywhere }
+#visit-settings a, #visit-about { text-decoration: underline; text-underline-offset: .17em; color: var(--deep) }
+#visit-settings a { display: inline }
+#visit-choice { font-weight: 600 }
+#visit-prompt { background: #eef6fc; border-bottom: 1px solid var(--edge); font-size: .9rem; color: var(--ink) }
+#visit-prompt .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding-block: .68rem }
+#visit-prompt p { flex: 1 1 28rem; margin: 0; max-width: 78ch }
+#visit-prompt .choices { display: flex; flex-wrap: wrap; gap: .5rem }
+#visit-prompt button, #visit-toggle {
+  min-height: 2.55rem; padding: .3rem .86rem;
+  font-size: .9rem; font-weight: 600; line-height: 1.5;
+  border-radius: .4rem; background: var(--paper); border: 1px solid #86a9c4; color: var(--deep);
+}
+#visit-prompt button:hover, #visit-toggle:hover { background: var(--tint); border-color: var(--deep) }
+@media print { #visit-settings, #visit-prompt { display: none !important } }
