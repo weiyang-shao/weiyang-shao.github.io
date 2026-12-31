@@ -193,7 +193,7 @@
     if (event) { q.set('e','1'); q.set('ns','1'); }
     try {
       void window.fetch(endpoint + '?' + q.toString(), {
-        method:'GET', mode:'no-cors', credentials:'omit', referrerPolicy:'no-referrer',
+        method:'GET', mode:'cors', credentials:'omit', referrerPolicy:'no-referrer',
         cache:'no-store', keepalive:true, redirect:'error'
       }).catch(() => {});
     } catch {}
