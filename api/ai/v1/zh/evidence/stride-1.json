@@ -1,0 +1,23 @@
+{
+  "id": "stride-1",
+  "language": "zh",
+  "display_title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+  "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+  "journal": "Energy Conversion and Management",
+  "year": 2026,
+  "doi": "10.1016/j.enconman.2026.121589",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+  "article_url": "https://weiyang-shao.github.io/papers/stride.zh.html",
+  "citation_available": true,
+  "paper_id": "stride",
+  "label": "参数估计",
+  "finding": "Shao 等（2026）在 100 个验证工况下得到的喷油正时均方根误差为 0.011 °CA，循环喷油量均方根误差为 1.771 mg/cyc。",
+  "scope": "该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。",
+  "source_location": "第 5.4 节、表 A.5",
+  "source_type": "journal_article",
+  "source_url": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+  "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+  "text_kind": "site_summary"
+}

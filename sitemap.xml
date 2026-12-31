@@ -1,13 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://weiyang-shao.github.io/</loc></url>
-  <url><loc>https://weiyang-shao.github.io/zh.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/adaptive-twin.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/adaptive-twin.zh.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/stride.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/stride.zh.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/swirl.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/swirl.zh.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/dual-injection.html</loc></url>
-  <url><loc>https://weiyang-shao.github.io/papers/dual-injection.zh.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://weiyang-shao.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/adaptive-twin.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/adaptive-twin.zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/stride.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/stride.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/stride.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/stride.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/stride.zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/stride.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/stride.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/stride.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/swirl.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/swirl.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/swirl.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/swirl.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/swirl.zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/swirl.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/swirl.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/swirl.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/dual-injection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/dual-injection.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/papers/dual-injection.zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/dual-injection.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
+  </url>
 </urlset>

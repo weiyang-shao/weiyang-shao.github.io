@@ -4,7 +4,7 @@ Long Liu, Weiyang Shao, Yuanheng Tang, Yang Wang, Lingchao Meng, Changzhao Jiang
 
 International Journal of Hydrogen Energy · 2026
 
-DOI 10.1016/j.ijhydene.2026.159181 (author proof, registration pending verification)
+The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing.
 
 ## How can a real-time simulation account for both diesel ignition and methanol cooling?
 
@@ -26,7 +26,7 @@ Liu et al. (2026) reported a maximum relative error of 2.65% in peak cylinder pr
 
 The comparison used the 25%, 50% and 75% loads for calibration. Source is the author proof.
 
-Author proof, Section 5 · DOI 10.1016/j.ijhydene.2026.159181
+Author proof, Section 5
 
 ### Real-time testing
 
@@ -34,4 +34,10 @@ In the ECU–HIL tests of Liu et al. (2026), the 10 ms task had a maximum execut
 
 The optimization and repeated calculations are separate tests of the 10 ms task. Source is the author proof.
 
-Author proof, Section 5 and Figure 10 · DOI 10.1016/j.ijhydene.2026.159181
+Author proof, Section 5 and Figure 10
+
+---
+
+[Web page](https://weiyang-shao.github.io/papers/dual-injection.html) · [中文](https://weiyang-shao.github.io/papers/dual-injection.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/dual-injection.json)
+
+[Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/dual-injection.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)

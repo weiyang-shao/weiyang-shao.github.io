@@ -1,0 +1,50 @@
+{
+  "slug": "calibration",
+  "name": "Model calibration",
+  "count": 2,
+  "record": "topics/calibration.json",
+  "description": "Compare an engine model calibrated against cylinder pressure with a dual-fuel model calibrated in stages using pressure and optical spray data.",
+  "papers": [
+    {
+      "id": "swirl",
+      "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "International Journal of Engine Research",
+      "summary": "At 75% and 100% load, a two-stroke engine model predicted spray-wall impingement timing within 0.5% of the CFD reference.",
+      "site_paths": {
+        "en": "papers/swirl.html",
+        "zh": "papers/swirl.zh.html",
+        "record": "api/v1/en/papers/swirl.json",
+        "bibtex": "bib/swirl.bib",
+        "ris": "bib/swirl.ris"
+      },
+      "display_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "display_language": "en",
+      "page": "https://weiyang-shao.github.io/papers/swirl.html"
+    },
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "doi": null,
+      "doi_url": null,
+      "doi_status": "unverified_author_proof",
+      "year": 2026,
+      "journal": "International Journal of Hydrogen Energy",
+      "summary": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+      "site_paths": {
+        "en": "papers/dual-injection.html",
+        "zh": "papers/dual-injection.zh.html",
+        "record": "api/v1/en/papers/dual-injection.json",
+        "bibtex": "bib/dual-injection.bib",
+        "ris": "bib/dual-injection.ris"
+      },
+      "display_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "display_language": "en",
+      "page": "https://weiyang-shao.github.io/papers/dual-injection.html",
+      "citation_status_note": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing."
+    }
+  ]
+}

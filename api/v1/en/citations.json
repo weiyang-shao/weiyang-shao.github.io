@@ -1,0 +1,175 @@
+[
+  {
+    "id": "Liu2025Adaptive",
+    "type": "article-journal",
+    "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+    "author": [
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Yusheng",
+        "family": "Yan"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      },
+      {
+        "given": "Jian",
+        "family": "Zhang"
+      }
+    ],
+    "container-title": "Energy Conversion and Management",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.enconman.2025.119995",
+    "language": "en",
+    "volume": "341",
+    "page": "119995",
+    "URL": "https://doi.org/10.1016/j.enconman.2025.119995"
+  },
+  {
+    "id": "Shao2026STRIDE",
+    "type": "article-journal",
+    "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+    "author": [
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Qu"
+      },
+      {
+        "given": "Gang",
+        "family": "Shen"
+      },
+      {
+        "given": "Yangqian",
+        "family": "Meng"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      }
+    ],
+    "container-title": "Energy Conversion and Management",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.enconman.2026.121589",
+    "language": "en",
+    "volume": "363",
+    "page": "121589",
+    "URL": "https://doi.org/10.1016/j.enconman.2026.121589"
+  },
+  {
+    "id": "Shao2026Swirl",
+    "type": "article-journal",
+    "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+    "author": [
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Qian",
+        "family": "Xia"
+      },
+      {
+        "given": "Yuchao",
+        "family": "Li"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      }
+    ],
+    "container-title": "International Journal of Engine Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1177/14680874251364576",
+    "language": "en",
+    "volume": "27",
+    "issue": "3",
+    "page": "323-336",
+    "URL": "https://doi.org/10.1177/14680874251364576"
+  },
+  {
+    "id": "Liu2026DualInjection",
+    "type": "article-journal",
+    "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+    "author": [
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Yuanheng",
+        "family": "Tang"
+      },
+      {
+        "given": "Yang",
+        "family": "Wang"
+      },
+      {
+        "given": "Lingchao",
+        "family": "Meng"
+      },
+      {
+        "given": "Changzhao",
+        "family": "Jiang"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      }
+    ],
+    "container-title": "International Journal of Hydrogen Energy",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing."
+  }
+]

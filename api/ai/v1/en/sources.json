@@ -1,0 +1,156 @@
+{
+  "language": "en",
+  "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.",
+  "profile_links": {
+    "orcid": "https://orcid.org/0009-0004-2660-0124",
+    "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
+    "canyam": "https://www.canyam.com/researcher/132530029",
+    "scholarmate": "https://www.scholarmate.com/P/9lkBPpGH7qS"
+  },
+  "records": [
+    {
+      "id": "adaptive-twin",
+      "language": "en",
+      "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "year": 2025,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "citation_available": true,
+      "pages": {
+        "zh": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+        "en": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
+      },
+      "metadata": {
+        "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2025.119995",
+        "openalex": "https://openalex.org/W4411260473",
+        "semantic_scholar": "https://www.semanticscholar.org/paper/b4b6b55053a03a740beb3a5339894d93ef225dcf"
+      },
+      "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/adaptive-twin.json",
+      "supporting_materials": [
+        {
+          "kind": "methodological_technical_note",
+          "relation": "supplement_to",
+          "article_doi": "10.1016/j.enconman.2025.119995",
+          "url": "https://zenodo.org/records/24922925",
+          "resource_doi": "10.5281/zenodo.24922925",
+          "display_label": "Method note"
+        }
+      ],
+      "scholarly_profiles": {
+        "scholarmate": "https://www.scholarmate.com/A/5PYPWtiuPlo?public=1",
+        "canyam": "https://www.canyam.com/article/intelligent-self-adaption-of-marine-engine-degradation-based-on-a-digital-twin-model/59423849",
+        "canyam_post": "https://www.canyam.com/dynamic/122"
+      },
+      "article_language": "en",
+      "source_kind": "journal_article",
+      "provenance": "The publisher DOI identifies the article. A technical note or accepted manuscript is a related resource. Some third-party services may require sign-in."
+    },
+    {
+      "id": "stride",
+      "language": "en",
+      "display_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "year": 2026,
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+      "citation_available": true,
+      "pages": {
+        "zh": "https://weiyang-shao.github.io/papers/stride.zh.html",
+        "en": "https://weiyang-shao.github.io/papers/stride.html"
+      },
+      "metadata": {
+        "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2026.121589",
+        "openalex": "https://openalex.org/W7162023641"
+      },
+      "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/stride.json",
+      "supporting_materials": [
+        {
+          "kind": "methodological_technical_note",
+          "relation": "supplement_to",
+          "article_doi": "10.1016/j.enconman.2026.121589",
+          "url": "https://zenodo.org/records/24923019",
+          "resource_doi": "10.5281/zenodo.24923019",
+          "display_label": "Method note"
+        }
+      ],
+      "scholarly_profiles": {
+        "scholarmate": "https://www.scholarmate.com/A/34PikM7lKtf?public=1",
+        "canyam": "https://www.canyam.com/article/physics-informed-hybrid-digital-twin-for-decoupling-multi-source-degradation-in-marine-propulsion-systems/65064080",
+        "canyam_post": "https://www.canyam.com/dynamic/123"
+      },
+      "article_language": "en",
+      "source_kind": "journal_article",
+      "provenance": "The publisher DOI identifies the article. A technical note or accepted manuscript is a related resource. Some third-party services may require sign-in."
+    },
+    {
+      "id": "swirl",
+      "language": "en",
+      "display_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "year": 2026,
+      "doi": "10.1177/14680874251364576",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576",
+      "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+      "citation_available": true,
+      "pages": {
+        "zh": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+        "en": "https://weiyang-shao.github.io/papers/swirl.html"
+      },
+      "metadata": {
+        "crossref": "https://api.crossref.org/works/10.1177/14680874251364576",
+        "openalex": "https://openalex.org/W4415341952"
+      },
+      "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/swirl.json",
+      "supporting_materials": [
+        {
+          "kind": "accepted_manuscript",
+          "relation": "version_of",
+          "article_doi": "10.1177/14680874251364576",
+          "url": "https://zenodo.org/records/24920876",
+          "display_label": "Accepted manuscript"
+        }
+      ],
+      "scholarly_profiles": {
+        "scholarmate": "https://www.scholarmate.com/A/wNgNslpmf6?public=1",
+        "canyam": "https://www.canyam.com/article/phenomenological-combustion-modeling-with-swirl-effects-of-a-two-stroke-marine-engine-for-digital-twins/62041895",
+        "canyam_post": "https://www.canyam.com/dynamic/124"
+      },
+      "article_language": "en",
+      "source_kind": "journal_article",
+      "provenance": "The publisher DOI identifies the article. A technical note or accepted manuscript is a related resource. Some third-party services may require sign-in."
+    },
+    {
+      "id": "dual-injection",
+      "language": "en",
+      "display_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "journal": "International Journal of Hydrogen Energy",
+      "year": 2026,
+      "doi": null,
+      "doi_status": "unverified_author_proof",
+      "publisher_url": null,
+      "article_url": "https://weiyang-shao.github.io/papers/dual-injection.html",
+      "citation_available": false,
+      "pages": {
+        "zh": "https://weiyang-shao.github.io/papers/dual-injection.zh.html",
+        "en": "https://weiyang-shao.github.io/papers/dual-injection.html"
+      },
+      "metadata": {},
+      "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/dual-injection.json",
+      "supporting_materials": [],
+      "scholarly_profiles": {},
+      "article_language": "en",
+      "source_kind": "author_proof",
+      "provenance": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing."
+    }
+  ]
+}

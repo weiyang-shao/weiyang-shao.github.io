@@ -1,12 +1,13 @@
-# Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol
+# 船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定
 
-船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定
+原刊题名  
+Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol
 
 Long Liu, Weiyang Shao, Yuanheng Tang, Yang Wang, Lingchao Meng, Changzhao Jiang, Dai Liu
 
 International Journal of Hydrogen Energy · 2026
 
-DOI 10.1016/j.ijhydene.2026.159181（作者校样，注册状态待核实）
+书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。
 
 ## 实时仿真如何同时考虑柴油引燃和甲醇蒸发冷却？
 
@@ -28,7 +29,7 @@ Liu 等（2026）在 25%、50% 和 75% 三个双燃料标定负荷下，得到�
 
 比较对象为 25%、50% 和 75% 三个标定负荷，数据源为作者校样。
 
-作者校样第 5 节 · DOI 10.1016/j.ijhydene.2026.159181
+作者校样第 5 节
 
 ### 实时测试
 
@@ -36,4 +37,10 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 
 优化与重复计算是对 10 毫秒周期任务的两项独立测试，数据源为作者校样。
 
-作者校样第 5 节及图 10 · DOI 10.1016/j.ijhydene.2026.159181
+作者校样第 5 节及图 10
+
+---
+
+[网页版](https://weiyang-shao.github.io/papers/dual-injection.zh.html) · [English](https://weiyang-shao.github.io/papers/dual-injection.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/dual-injection.json)
+
+[AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/dual-injection.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)

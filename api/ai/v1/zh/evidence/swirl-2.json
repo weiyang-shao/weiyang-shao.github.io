@@ -1,0 +1,23 @@
+{
+  "id": "swirl-2",
+  "language": "zh",
+  "display_title": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+  "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "journal": "International Journal of Engine Research",
+  "year": 2026,
+  "doi": "10.1177/14680874251364576",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1177/14680874251364576",
+  "article_url": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+  "citation_available": true,
+  "paper_id": "swirl",
+  "label": "仿真耗时",
+  "finding": "Shao 等（2026）的二冲程燃烧模型在 Intel Core i5-13400 处理器上模拟一个发动机循环耗时 0.2 秒。",
+  "scope": "0.2 秒指在文中指定的处理器上模拟一个发动机循环的计算耗时。",
+  "source_location": "结论第 3 点",
+  "source_type": "journal_article",
+  "source_url": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-2",
+  "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-2.json",
+  "text_kind": "site_summary"
+}

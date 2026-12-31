@@ -1,0 +1,47 @@
+{
+  "language": "en",
+  "channels": [
+    {
+      "channel": "github-pages",
+      "name": "Research site",
+      "record_count": 4,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/github-pages.json",
+      "profile": "https://weiyang-shao.github.io/"
+    },
+    {
+      "channel": "zenodo",
+      "name": "Zenodo",
+      "record_count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/zenodo.json",
+      "profile": null
+    },
+    {
+      "channel": "orcid",
+      "name": "ORCID",
+      "record_count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/orcid.json",
+      "profile": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "channel": "google-scholar",
+      "name": "Google Scholar",
+      "record_count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/google-scholar.json",
+      "profile": "https://scholar.google.com/citations?user=_oUiad0AAAAJ"
+    },
+    {
+      "channel": "canyam",
+      "name": "Canyam",
+      "record_count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/canyam.json",
+      "profile": "https://www.canyam.com/researcher/132530029"
+    },
+    {
+      "channel": "scholarmate",
+      "name": "ScholarMate",
+      "record_count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/channels/scholarmate.json",
+      "profile": "https://www.scholarmate.com/P/9lkBPpGH7qS"
+    }
+  ]
+}

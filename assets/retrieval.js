@@ -25,7 +25,7 @@ const PaperSearch=(()=>{
  ['injection timing','喷油时刻','喷油正时'],['methanol','甲醇'],
  ['degradation','deterioration','退化','劣化'],['combustion','燃烧'],
  ['marine engine','marine diesel engine','船舶发动机','船机','船用发动机','船用柴油机'],
- ['valve','valves','配气','气阀'],['swirl','涡流'],['torque','扭矩'],
+ ['valve','valves','配气','气阀'],['swirl','涡流','旋流','缸内旋流'],['torque','扭矩'],
  ['calibration','标定'],['optimization','优化'],['reconstruction','重构']
  ];
  const stop=new Set('a an of for to with what how via are or in which can is by the this using and from who on do does show me techniques methods article articles find studies research paper papers study about give that it into as we these estimate system systems application test data model models use uses used at when during between its than i having'.split(' '));
@@ -33,6 +33,7 @@ const PaperSearch=(()=>{
     .replace(/\boptimisation/g,'optimization').replace(/\bmodelling\b/g,'modeling')
     .replace(/[^\p{L}\p{N}]+/gu,' ').replace(/\b(engine|network|twin|model|sensor|algorithm|problem|signal|jet|measurement|estimate|valve)s\b/g,'$1').trim();
  const pairs=concepts.map(group=>group.map(basic));
+ const synonyms=new Map(pairs.flatMap(group=>group.map(member=>[member,group[0]])));
  function terms(v){
    const txt=' '+basic(v)+' ', tokens=new Set();
    for(const variants of pairs){
@@ -62,13 +63,14 @@ const PaperSearch=(()=>{
    const product=(keys,set)=>keys.reduce((s,t)=>s+(set.has(t)?idf(t):0),0);
    function resolve(id){
     const norm=String(id||'').trim().toLowerCase().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i,'');
-    return rows.find(p=>[p.id,p.doi.toLowerCase(),p.citation_key.toLowerCase()].includes(norm))||null;
+    if(!norm)return null;
+    return rows.find(p=>[p.id,p.doi?.toLowerCase(),p.citation_key.toLowerCase()].includes(norm))||null;
    }
    function search(options={}){
     const raw=String(options.q||'').trim(), norm=basic(raw);
     const literal=resolve(raw),doi=raw.match(/\b10\.\d{4,9}\/[a-z0-9._;()/:+-]+/i);
     const exact=doi?resolve(doi[0].replace(/[.;]+$/,'')):literal;
-    const keys=[...terms(raw)].filter(k=>gain.has(k));
+    const keys=[...terms(synonyms.get(norm)||raw)].filter(k=>gain.has(k));
     const results=[];
     for(const d of docs){
       const p=d.p;

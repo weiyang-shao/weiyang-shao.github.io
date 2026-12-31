@@ -1,0 +1,21 @@
+{
+  "id": "swirl",
+  "language": "en",
+  "display_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "journal": "International Journal of Engine Research",
+  "year": 2026,
+  "doi": "10.1177/14680874251364576",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1177/14680874251364576",
+  "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+  "citation_available": true,
+  "question": "How does cylinder swirl change the path of a fuel spray?",
+  "summary": "At 75% and 100% load, a two-stroke engine model predicted spray-wall impingement timing within 0.5% of the CFD reference.",
+  "scope": "The wall-impingement comparison uses a three-dimensional flow simulation as the reference at 75% and 100% load.",
+  "source_api": "https://weiyang-shao.github.io/api/ai/v1/en/sources/swirl.json",
+  "evidence": [
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-1.json",
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-2.json"
+  ]
+}

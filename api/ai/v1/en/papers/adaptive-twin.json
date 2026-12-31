@@ -1,0 +1,148 @@
+{
+  "id": "adaptive-twin",
+  "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "volume": "341",
+  "issue": null,
+  "pages": null,
+  "article_number": "119995",
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "author_position": 2,
+  "citation_key": "Liu2025Adaptive",
+  "language": "en",
+  "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+  "citation_available": true,
+  "original_language": "en",
+  "authors": [
+    {
+      "name": "Long Liu",
+      "position": 1
+    },
+    {
+      "name": "Weiyang Shao",
+      "position": 2,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Yusheng Yan",
+      "position": 3
+    },
+    {
+      "name": "Dai Liu",
+      "position": 4
+    },
+    {
+      "name": "Jian Zhang",
+      "position": 5
+    }
+  ],
+  "first_online": null,
+  "issue_date": null,
+  "question": "How can a digital twin distinguish fuel injection changes from valve timing changes?",
+  "summary": "In 21 simulated degradation cases, a digital twin with NSGA-III estimated actuator offsets with errors below 4%. Errors in the predicted output deviations were below 0.9%.",
+  "overview": "For condition monitoring, a loss of engine power alone tells us little about which setting has changed. We built a digital twin of a four-stroke marine diesel engine from a calibrated thermodynamic model. A response surface model and a radial basis function network form a fast surrogate for the healthy engine. The search varies injection timing, fuel delivery per cycle and intake valve opening time. Researchers imposed the offsets in a high-fidelity engine model and tested how well the twin could reconstruct them. When several parameter changes produce similar outputs, a surrogate model can make repeated evaluations affordable. This study uses five output deviations as separate objectives in an NSGA-III search.",
+  "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "Digital twins"
+    },
+    {
+      "slug": "condition",
+      "name": "Condition monitoring"
+    },
+    {
+      "slug": "optimization",
+      "name": "Intelligent optimization"
+    },
+    {
+      "slug": "surrogate",
+      "name": "Surrogate modeling"
+    },
+    {
+      "slug": "inverse",
+      "name": "Inverse problems"
+    }
+  ],
+  "methods": [
+    "Multi-objective optimization",
+    "Parameter identification",
+    "Response surface modeling",
+    "Radial basis functions",
+    "NSGA-III"
+  ],
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "language": "en",
+      "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "year": 2025,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "citation_available": true,
+      "paper_id": "adaptive-twin",
+      "label": "Model updating",
+      "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+      "source_type": "journal_article",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+      "text_kind": "site_summary"
+    },
+    {
+      "id": "adaptive-twin-2",
+      "language": "en",
+      "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "year": 2025,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "citation_available": true,
+      "paper_id": "adaptive-twin",
+      "label": "Output reconstruction",
+      "finding": "In the same 21 simulated cases, Liu et al. (2025) reported prediction errors below 0.9% for the deviations in engine outputs.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Section 4.4 and Section 5 (3)",
+      "source_type": "journal_article",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+      "text_kind": "site_summary"
+    }
+  ],
+  "linked_materials": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "url": "https://zenodo.org/records/24922925",
+      "resource_doi": "10.5281/zenodo.24922925",
+      "display_label": "Method note"
+    }
+  ],
+  "checked": "2026-12-31",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/adaptive-twin.json",
+    "sources": "https://weiyang-shao.github.io/api/ai/v1/en/sources/adaptive-twin.json",
+    "citation": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+    "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.md",
+    "article": "https://doi.org/10.1016/j.enconman.2025.119995",
+    "page": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
+  }
+}

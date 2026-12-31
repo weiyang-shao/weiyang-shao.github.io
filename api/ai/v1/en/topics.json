@@ -1,0 +1,136 @@
+{
+  "language": "en",
+  "count": 14,
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "Digital twins",
+      "count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/digital-twin.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "slug": "physics",
+      "name": "Physics-informed modeling",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/physics.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "condition",
+      "name": "Condition monitoring",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/condition.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "optimization",
+      "name": "Intelligent optimization",
+      "count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/optimization.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "swirl"
+      ]
+    },
+    {
+      "slug": "combustion",
+      "name": "Combustion modeling",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/combustion.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "surrogate",
+      "name": "Surrogate modeling",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/surrogate.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "inverse",
+      "name": "Inverse problems",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/inverse.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "calibration",
+      "name": "Model calibration",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/calibration.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "learning",
+      "name": "Neural networks",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/learning.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "realtime",
+      "name": "Real-time simulation",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/realtime.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "hil",
+      "name": "Hardware-in-the-loop",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/hil.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "spray",
+      "name": "Fuel spray",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/spray.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "fuels",
+      "name": "Alternative fuels",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/fuels.json",
+      "verified_paper_ids": []
+    },
+    {
+      "slug": "sensitivity",
+      "name": "Sensitivity analysis",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/sensitivity.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    }
+  ]
+}

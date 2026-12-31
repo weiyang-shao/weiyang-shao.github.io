@@ -1,0 +1,89 @@
+{
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "Digital twins",
+      "count": 3,
+      "record": "topics/digital-twin.json"
+    },
+    {
+      "slug": "physics",
+      "name": "Physics-informed modeling",
+      "count": 1,
+      "record": "topics/physics.json"
+    },
+    {
+      "slug": "condition",
+      "name": "Condition monitoring",
+      "count": 2,
+      "record": "topics/condition.json"
+    },
+    {
+      "slug": "optimization",
+      "name": "Intelligent optimization",
+      "count": 3,
+      "record": "topics/optimization.json"
+    },
+    {
+      "slug": "combustion",
+      "name": "Combustion modeling",
+      "count": 2,
+      "record": "topics/combustion.json"
+    },
+    {
+      "slug": "surrogate",
+      "name": "Surrogate modeling",
+      "count": 2,
+      "record": "topics/surrogate.json"
+    },
+    {
+      "slug": "inverse",
+      "name": "Inverse problems",
+      "count": 2,
+      "record": "topics/inverse.json"
+    },
+    {
+      "slug": "calibration",
+      "name": "Model calibration",
+      "count": 2,
+      "record": "topics/calibration.json"
+    },
+    {
+      "slug": "learning",
+      "name": "Neural networks",
+      "count": 1,
+      "record": "topics/learning.json"
+    },
+    {
+      "slug": "realtime",
+      "name": "Real-time simulation",
+      "count": 2,
+      "record": "topics/realtime.json"
+    },
+    {
+      "slug": "hil",
+      "name": "Hardware-in-the-loop",
+      "count": 2,
+      "record": "topics/hil.json"
+    },
+    {
+      "slug": "spray",
+      "name": "Fuel spray",
+      "count": 2,
+      "record": "topics/spray.json"
+    },
+    {
+      "slug": "fuels",
+      "name": "Alternative fuels",
+      "count": 1,
+      "record": "topics/fuels.json"
+    },
+    {
+      "slug": "sensitivity",
+      "name": "Sensitivity analysis",
+      "count": 1,
+      "record": "topics/sensitivity.json"
+    }
+  ],
+  "count": 14
+}

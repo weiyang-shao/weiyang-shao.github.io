@@ -1,0 +1,50 @@
+{
+  "slug": "combustion",
+  "name": "燃烧建模",
+  "count": 2,
+  "record": "topics/combustion.json",
+  "description": "按所需的预测量选择模型，包括喷雾碰壁时刻、放热过程和气缸压力。",
+  "papers": [
+    {
+      "id": "swirl",
+      "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "International Journal of Engine Research",
+      "summary": "在 75% 和 100% 负荷下，二冲程发动机模型预测的喷雾碰壁时刻与三维 CFD 结果的相对差异均低于 0.5%。",
+      "site_paths": {
+        "en": "papers/swirl.html",
+        "zh": "papers/swirl.zh.html",
+        "record": "api/v1/zh/papers/swirl.json",
+        "bibtex": "bib/swirl.bib",
+        "ris": "bib/swirl.ris"
+      },
+      "display_title": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+      "display_language": "zh-Hans",
+      "page": "https://weiyang-shao.github.io/papers/swirl.zh.html"
+    },
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "doi": null,
+      "doi_url": null,
+      "doi_status": "unverified_author_proof",
+      "year": 2026,
+      "journal": "International Journal of Hydrogen Energy",
+      "summary": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。",
+      "site_paths": {
+        "en": "papers/dual-injection.html",
+        "zh": "papers/dual-injection.zh.html",
+        "record": "api/v1/zh/papers/dual-injection.json",
+        "bibtex": "bib/dual-injection.bib",
+        "ris": "bib/dual-injection.ris"
+      },
+      "display_title": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+      "display_language": "zh-Hans",
+      "page": "https://weiyang-shao.github.io/papers/dual-injection.zh.html",
+      "citation_status_note": "书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。"
+    }
+  ]
+}

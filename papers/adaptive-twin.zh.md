@@ -1,6 +1,7 @@
-# Intelligent self-adaption of marine engine degradation based on a digital-twin model
+# 基于数字孪生模型的船舶发动机退化智能自适应
 
-基于数字孪生模型的船舶发动机退化智能自适应
+原刊题名  
+Intelligent self-adaption of marine engine degradation based on a digital-twin model
 
 Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang
 
@@ -35,3 +36,9 @@ Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿�
 第 4.4 节、第 5 节第 3 点 · DOI 10.1016/j.enconman.2025.119995
 
 [补充方法简报](https://zenodo.org/records/24922925)
+
+---
+
+[网页版](https://weiyang-shao.github.io/papers/adaptive-twin.zh.html) · [English](https://weiyang-shao.github.io/papers/adaptive-twin.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/adaptive-twin.json)
+
+[AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/adaptive-twin.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)

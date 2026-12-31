@@ -1,0 +1,30 @@
+# 邵伟洋 | 船用发动机研究
+
+> 邵伟洋参与的四项研究中，三篇已核实原刊 DOI，另一篇依据作者校样整理，DOI 仍待核验。方法简报与论文分开列示。
+
+## 研究导读
+
+- [基于数字孪生模型的船舶发动机退化智能自适应](https://weiyang-shao.github.io/papers/adaptive-twin.zh.md)
+- [融合物理信息的混合数字孪生与船舶推进系统多源退化解耦](https://weiyang-shao.github.io/papers/stride.zh.md)
+- [面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模](https://weiyang-shao.github.io/papers/swirl.zh.md)
+- [船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定](https://weiyang-shao.github.io/papers/dual-injection.zh.md)（校样信息，DOI 待核验）
+
+## 数据与引文
+
+- [论文目录](https://weiyang-shao.github.io/api/v1/zh/papers.json)
+- [结果与出处](https://weiyang-shao.github.io/api/v1/zh/evidence.jsonl)
+- [研究主题](https://weiyang-shao.github.io/api/v1/zh/topics.json)
+- [已核实 DOI 索引](https://weiyang-shao.github.io/api/v1/zh/by-doi.json)
+- [原刊引文](https://weiyang-shao.github.io/api/v1/zh/citations.json)
+- [接口说明](https://weiyang-shao.github.io/api/v1/zh/openapi.json)
+- [完整研究导读](https://weiyang-shao.github.io/api/v1/zh/library.md)
+
+[English](https://weiyang-shao.github.io/llms.en.txt) · [中文](https://weiyang-shao.github.io/llms.zh.txt)
+
+## 供 AI 读取的研究资料
+
+- [AI JSON](https://weiyang-shao.github.io/ai.json)
+- [中文完整资料](https://weiyang-shao.github.io/api/ai/v1/zh/collection.json)
+- [原刊 DOI 已核实的论文](https://weiyang-shao.github.io/api/ai/v1/zh/verified.json)
+- [中文接口说明](https://weiyang-shao.github.io/api/ai/v1/zh/guide.md)
+- [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/openapi.json)

@@ -1,0 +1,40 @@
+{
+  "id": "stride",
+  "language": "en",
+  "display_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+  "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+  "journal": "Energy Conversion and Management",
+  "year": 2026,
+  "doi": "10.1016/j.enconman.2026.121589",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+  "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+  "citation_available": true,
+  "pages": {
+    "zh": "https://weiyang-shao.github.io/papers/stride.zh.html",
+    "en": "https://weiyang-shao.github.io/papers/stride.html"
+  },
+  "metadata": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2026.121589",
+    "openalex": "https://openalex.org/W7162023641"
+  },
+  "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/stride.json",
+  "supporting_materials": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2026.121589",
+      "url": "https://zenodo.org/records/24923019",
+      "resource_doi": "10.5281/zenodo.24923019",
+      "display_label": "Method note"
+    }
+  ],
+  "scholarly_profiles": {
+    "scholarmate": "https://www.scholarmate.com/A/34PikM7lKtf?public=1",
+    "canyam": "https://www.canyam.com/article/physics-informed-hybrid-digital-twin-for-decoupling-multi-source-degradation-in-marine-propulsion-systems/65064080",
+    "canyam_post": "https://www.canyam.com/dynamic/123"
+  },
+  "article_language": "en",
+  "source_kind": "journal_article",
+  "provenance": "The publisher DOI identifies the article. A technical note or accepted manuscript is a related resource. Some third-party services may require sign-in."
+}

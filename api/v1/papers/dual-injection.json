@@ -1,10 +1,10 @@
 {
   "id": "dual-injection",
   "type": "journal_article",
-  "doi": "10.1016/j.ijhydene.2026.159181",
+  "doi": null,
   "doi_url": null,
   "doi_status": "unverified_author_proof",
-  "metadata_checked": "2026-12-18",
+  "metadata_checked": "2026-12-31",
   "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
   "title_zh_translation": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
   "language": "en",
@@ -145,7 +145,7 @@
         "en": "Author proof, Section 5",
         "zh": "作者校样第 5 节"
       },
-      "source_doi": "10.1016/j.ijhydene.2026.159181",
+      "source_doi": null,
       "source_type": "author_proof",
       "section_paths": {
         "en": "papers/dual-injection.html#dual-injection-1",
@@ -170,7 +170,7 @@
         "en": "Author proof, Section 5 and Figure 10",
         "zh": "作者校样第 5 节及图 10"
       },
-      "source_doi": "10.1016/j.ijhydene.2026.159181",
+      "source_doi": null,
       "source_type": "author_proof",
       "section_paths": {
         "en": "papers/dual-injection.html#dual-injection-2",
@@ -190,5 +190,9 @@
   "related_ids": [
     "swirl",
     "stride"
-  ]
+  ],
+  "citation_status_note": {
+    "en": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing.",
+    "zh": "书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。"
+  }
 }

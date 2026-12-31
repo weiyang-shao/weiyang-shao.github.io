@@ -1,0 +1,69 @@
+{
+  "slug": "realtime",
+  "language": "zh",
+  "name": "实时仿真",
+  "description": "两项研究的计时对象不同。STRIDE 测量一次反演的计算耗时，双燃料模型测量优化期间的燃烧任务耗时。",
+  "count": 2,
+  "papers": [
+    {
+      "id": "stride",
+      "display_title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "year": 2026,
+      "author_position": 1,
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "citation_available": true,
+      "summary": "融合物理信息的数字孪生模型分两阶段辨识气阀与喷油参数的偏移，在硬件在环平台上完成一次估计约需 15 毫秒。",
+      "scope": "约 15 毫秒对应测试平台的反演计算耗时，实际建立稳态工况和切换喷油还需要时间。",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/stride.json",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/papers/stride.json",
+        "sources": "https://weiyang-shao.github.io/api/ai/v1/zh/sources/stride.json",
+        "citation": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+        "markdown": "https://weiyang-shao.github.io/papers/stride.zh.md",
+        "article": "https://doi.org/10.1016/j.enconman.2026.121589",
+        "page": "https://weiyang-shao.github.io/papers/stride.zh.html"
+      },
+      "findings": [
+        "stride-1",
+        "stride-2",
+        "stride-3"
+      ]
+    },
+    {
+      "id": "dual-injection",
+      "display_title": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+      "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "journal": "International Journal of Hydrogen Energy",
+      "year": 2026,
+      "author_position": 2,
+      "doi": null,
+      "doi_status": "unverified_author_proof",
+      "publisher_url": null,
+      "citation_available": false,
+      "summary": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。",
+      "scope": "最高缸压结果对应三个标定负荷。3.14 毫秒是优化期间的最大任务耗时。书目信息取自作者校样。",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/dual-injection.json",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/papers/dual-injection.json",
+        "sources": "https://weiyang-shao.github.io/api/ai/v1/zh/sources/dual-injection.json",
+        "citation": null,
+        "markdown": "https://weiyang-shao.github.io/papers/dual-injection.zh.md",
+        "article": null,
+        "page": "https://weiyang-shao.github.io/papers/dual-injection.zh.html"
+      },
+      "findings": [
+        "dual-injection-1",
+        "dual-injection-2"
+      ],
+      "status_note": "书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。"
+    }
+  ],
+  "verified_paper_ids": [
+    "stride"
+  ],
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/realtime.json"
+}

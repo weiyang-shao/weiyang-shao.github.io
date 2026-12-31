@@ -1,13 +1,13 @@
 {
-  "schema_version": "1.0",
-  "updated": "2026-12-18",
+  "schema_version": "1.1",
+  "updated": "2026-12-31",
   "researcher": {
     "name": "Weiyang Shao",
     "name_zh": "邵伟洋",
     "orcid": "https://orcid.org/0009-0004-2660-0124",
     "affiliation": "Harbin Engineering University"
   },
-  "scope": "Four journal papers co-authored by Weiyang Shao. One record per journal DOI. Technical notes are related resources.",
+  "scope": "Four studies by Weiyang Shao and coauthors. Three have registered DOIs. One record is based on an author proof. Method notes are linked separately.",
   "path_base": "Site root containing index.html",
   "count": 4,
   "papers": [
@@ -17,7 +17,7 @@
       "doi": "10.1016/j.enconman.2025.119995",
       "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
       "doi_status": "registered",
-      "metadata_checked": "2026-12-18",
+      "metadata_checked": "2026-12-31",
       "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
       "title_zh_translation": "基于数字孪生模型的船舶发动机退化智能自适应",
       "language": "en",
@@ -210,7 +210,7 @@
       "doi": "10.1016/j.enconman.2026.121589",
       "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
       "doi_status": "registered",
-      "metadata_checked": "2026-12-18",
+      "metadata_checked": "2026-12-31",
       "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
       "title_zh_translation": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
       "language": "en",
@@ -450,7 +450,7 @@
       "doi": "10.1177/14680874251364576",
       "doi_url": "https://doi.org/10.1177/14680874251364576",
       "doi_status": "registered",
-      "metadata_checked": "2026-12-18",
+      "metadata_checked": "2026-12-31",
       "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
       "title_zh_translation": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
       "language": "en",
@@ -638,10 +638,10 @@
     {
       "id": "dual-injection",
       "type": "journal_article",
-      "doi": "10.1016/j.ijhydene.2026.159181",
+      "doi": null,
       "doi_url": null,
       "doi_status": "unverified_author_proof",
-      "metadata_checked": "2026-12-18",
+      "metadata_checked": "2026-12-31",
       "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
       "title_zh_translation": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
       "language": "en",
@@ -782,7 +782,7 @@
             "en": "Author proof, Section 5",
             "zh": "作者校样第 5 节"
           },
-          "source_doi": "10.1016/j.ijhydene.2026.159181",
+          "source_doi": null,
           "source_type": "author_proof",
           "section_paths": {
             "en": "papers/dual-injection.html#dual-injection-1",
@@ -807,7 +807,7 @@
             "en": "Author proof, Section 5 and Figure 10",
             "zh": "作者校样第 5 节及图 10"
           },
-          "source_doi": "10.1016/j.ijhydene.2026.159181",
+          "source_doi": null,
           "source_type": "author_proof",
           "section_paths": {
             "en": "papers/dual-injection.html#dual-injection-2",
@@ -827,7 +827,16 @@
       "related_ids": [
         "swirl",
         "stride"
-      ]
+      ],
+      "citation_status_note": {
+        "en": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing.",
+        "zh": "书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。"
+      }
     }
-  ]
+  ],
+  "scope_zh": "邵伟洋参与的四项研究中，三篇已核实原刊 DOI，另一篇依据作者校样整理，DOI 仍待核验。方法简报与论文分开列示。",
+  "localized_catalogs": {
+    "en": "https://weiyang-shao.github.io/api/v1/en/papers.json",
+    "zh": "https://weiyang-shao.github.io/api/v1/zh/papers.json"
+  }
 }

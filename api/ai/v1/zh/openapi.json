@@ -1,0 +1,1386 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "邵伟洋 | AI 研究资料接口",
+    "version": "1.0.0",
+    "description": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。 仅提供只读的静态文件，请使用完整路径。无需密钥，不支持服务端关键词参数。"
+  },
+  "servers": [
+    {
+      "url": "https://weiyang-shao.github.io/api/ai/v1/zh"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/index.json": {
+      "get": {
+        "operationId": "read_index",
+        "summary": "读取论文目录和直接访问地址。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/collection.json": {
+      "get": {
+        "operationId": "read_collection",
+        "summary": "一次获取一种语言的全部研究、证据和已核实引文。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Collection"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/profile.json": {
+      "get": {
+        "operationId": "get_profile",
+        "summary": "获取学者简介、研究方向和标识。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/papers.json": {
+      "get": {
+        "operationId": "list_papers",
+        "summary": "列出四篇研究导读与 DOI 核验状态。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Papers"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/verified.json": {
+      "get": {
+        "operationId": "list_verified",
+        "summary": "仅列出三篇已核实期刊 DOI 的论文。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Papers"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/papers/{id}.json": {
+      "get": {
+        "operationId": "get_paper",
+        "summary": "按站内编号获取论文、署名顺序、方法与证据。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Paper"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection"
+              ]
+            },
+            "example": "adaptive-twin"
+          }
+        ]
+      }
+    },
+    "/by-doi.json": {
+      "get": {
+        "operationId": "resolve_doi",
+        "summary": "按已核实的 DOI 查询论文编号。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ByDOI"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/evidence.json": {
+      "get": {
+        "operationId": "list_evidence",
+        "summary": "读取九条研究结果及验证条件。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Findings"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/evidence/{finding}.json": {
+      "get": {
+        "operationId": "get_evidence",
+        "summary": "获取一条结论、原文位置、适用边界及 DOI 状态。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Finding"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "finding",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin-1",
+                "adaptive-twin-2",
+                "stride-1",
+                "stride-2",
+                "stride-3",
+                "swirl-1",
+                "swirl-2",
+                "dual-injection-1",
+                "dual-injection-2"
+              ]
+            },
+            "example": "adaptive-twin-1"
+          }
+        ]
+      }
+    },
+    "/citations.json": {
+      "get": {
+        "operationId": "list_citations",
+        "summary": "读取已核实的原刊引文。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Citations"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/citations/{id}.json": {
+      "get": {
+        "operationId": "get_citation",
+        "summary": "读取 CSL-JSON、BibTeX 和 RIS。待核验记录返回 citation_available=false，不生成引文。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Citation"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection"
+              ]
+            },
+            "example": "adaptive-twin"
+          }
+        ]
+      }
+    },
+    "/briefs.json": {
+      "get": {
+        "operationId": "list_briefs",
+        "summary": "获取原创研究短评和验证范围。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Briefs"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/briefs/{id}.json": {
+      "get": {
+        "operationId": "get_brief",
+        "summary": "按编号读取研究短评。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Brief"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection"
+              ]
+            },
+            "example": "adaptive-twin"
+          }
+        ]
+      }
+    },
+    "/topics.json": {
+      "get": {
+        "operationId": "list_topics",
+        "summary": "获取十四个研究主题。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Topics"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/topics/{topic}.json": {
+      "get": {
+        "operationId": "get_topic",
+        "summary": "按主题检索对应论文。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Topic"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "topic",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "digital-twin",
+                "physics",
+                "condition",
+                "optimization",
+                "combustion",
+                "surrogate",
+                "inverse",
+                "calibration",
+                "learning",
+                "realtime",
+                "hil",
+                "spray",
+                "fuels",
+                "sensitivity"
+              ]
+            },
+            "example": "digital-twin"
+          }
+        ]
+      }
+    },
+    "/sources.json": {
+      "get": {
+        "operationId": "list_sources",
+        "summary": "列出原刊、简报与作者录用稿链接。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SourcesList"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/sources/{id}.json": {
+      "get": {
+        "operationId": "get_sources",
+        "summary": "区分单篇原刊、索引、个人档案与补充材料。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Sources"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection"
+              ]
+            },
+            "example": "adaptive-twin"
+          }
+        ]
+      }
+    },
+    "/channels.json": {
+      "get": {
+        "operationId": "list_channels",
+        "summary": "列出有已核实链接的平台。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Channels"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        }
+      }
+    },
+    "/channels/{channel}.json": {
+      "get": {
+        "operationId": "get_channel",
+        "summary": "按平台查阅公开链接。数据由研究主页整理，非第三方官方接口。",
+        "responses": {
+          "200": {
+            "description": "研究资料",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Channel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到对应的静态文件"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "channel",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "github-pages",
+                "zenodo",
+                "orcid",
+                "google-scholar",
+                "canyam",
+                "scholarmate"
+              ]
+            },
+            "example": "github-pages"
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Profile": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "affiliation": {
+            "type": "string"
+          },
+          "biography": {
+            "type": "string"
+          },
+          "orcid": {
+            "type": "string"
+          },
+          "profiles": {
+            "type": "object"
+          },
+          "research_areas": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "name_zh",
+          "display_name",
+          "affiliation",
+          "biography",
+          "orcid",
+          "profiles",
+          "research_areas"
+        ]
+      },
+      "Paper": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "name",
+                "position"
+              ]
+            }
+          },
+          "summary": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "overview": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Finding"
+            }
+          },
+          "links": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "authors",
+          "summary",
+          "scope",
+          "question",
+          "overview",
+          "evidence",
+          "links"
+        ]
+      },
+      "Card": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "author_position": {
+            "type": "integer"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin-1",
+                "adaptive-twin-2",
+                "stride-1",
+                "stride-2",
+                "stride-3",
+                "swirl-1",
+                "swirl-2",
+                "dual-injection-1",
+                "dual-injection-2"
+              ]
+            }
+          },
+          "links": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "author_position",
+          "summary",
+          "scope",
+          "findings",
+          "links"
+        ]
+      },
+      "Citation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "citation": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "bibtex": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "ris": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "author_order": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "citation",
+          "bibtex",
+          "ris",
+          "author_order"
+        ]
+      },
+      "Finding": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin-1",
+              "adaptive-twin-2",
+              "stride-1",
+              "stride-2",
+              "stride-3",
+              "swirl-1",
+              "swirl-2",
+              "dual-injection-1",
+              "dual-injection-2"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "paper_id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "finding": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "source_location": {
+            "type": "string"
+          },
+          "citation_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "paper_id",
+          "finding",
+          "scope",
+          "source_type",
+          "source_url",
+          "source_location",
+          "citation_url"
+        ]
+      },
+      "Brief": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "question": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "source_api": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "question",
+          "summary",
+          "scope",
+          "source_api",
+          "evidence"
+        ]
+      },
+      "Sources": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl",
+              "dual-injection"
+            ]
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "unverified_author_proof"
+            ]
+          },
+          "publisher_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citation_available": {
+            "type": "boolean"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "metadata": {
+            "type": "object"
+          },
+          "supporting_materials": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "scholarly_profiles": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "display_title",
+          "original_title",
+          "doi",
+          "doi_status",
+          "publisher_url",
+          "citation_available",
+          "journal",
+          "year",
+          "metadata",
+          "supporting_materials",
+          "scholarly_profiles"
+        ]
+      },
+      "Channel": {
+        "type": "object",
+        "properties": {
+          "channel": {
+            "type": "string",
+            "enum": [
+              "github-pages",
+              "zenodo",
+              "orcid",
+              "google-scholar",
+              "canyam",
+              "scholarmate"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "profile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "channel",
+          "label",
+          "records",
+          "profile"
+        ]
+      },
+      "Topic": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "digital-twin",
+              "physics",
+              "condition",
+              "optimization",
+              "combustion",
+              "surrogate",
+              "inverse",
+              "calibration",
+              "learning",
+              "realtime",
+              "hil",
+              "spray",
+              "fuels",
+              "sensitivity"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Card"
+            }
+          }
+        },
+        "required": [
+          "slug",
+          "name",
+          "count",
+          "papers"
+        ]
+      },
+      "Index": {
+        "type": "object",
+        "properties": {
+          "counts": {
+            "type": "object"
+          },
+          "links": {
+            "type": "object"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Card"
+            }
+          },
+          "profile": {
+            "$ref": "#/components/schemas/Profile"
+          }
+        },
+        "required": [
+          "counts",
+          "links",
+          "papers",
+          "profile"
+        ]
+      },
+      "Collection": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "zh",
+              "en"
+            ]
+          },
+          "profile": {
+            "$ref": "#/components/schemas/Profile"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Paper"
+            }
+          },
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "language",
+          "profile",
+          "papers",
+          "citations"
+        ]
+      },
+      "ByDOI": {
+        "type": "object",
+        "properties": {
+          "papers": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "papers"
+        ]
+      },
+      "Papers": {
+        "type": "object",
+        "properties": {
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Card"
+            }
+          }
+        },
+        "required": [
+          "papers"
+        ]
+      },
+      "Findings": {
+        "type": "object",
+        "properties": {
+          "findings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Finding"
+            }
+          }
+        },
+        "required": [
+          "findings"
+        ]
+      },
+      "Briefs": {
+        "type": "object",
+        "properties": {
+          "briefs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Brief"
+            }
+          }
+        },
+        "required": [
+          "briefs"
+        ]
+      },
+      "Citations": {
+        "type": "object",
+        "properties": {
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "citations"
+        ]
+      },
+      "SourcesList": {
+        "type": "object",
+        "properties": {
+          "records": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Sources"
+            }
+          }
+        },
+        "required": [
+          "records"
+        ]
+      },
+      "Channels": {
+        "type": "object",
+        "properties": {
+          "channels": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "channels"
+        ]
+      },
+      "Topics": {
+        "type": "object",
+        "properties": {
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "topics"
+        ]
+      }
+    }
+  }
+}

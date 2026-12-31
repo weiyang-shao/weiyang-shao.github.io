@@ -1,0 +1,36 @@
+{
+  "language": "en",
+  "display_name": "Weiyang Shao",
+  "name": "Weiyang Shao",
+  "name_zh": "邵伟洋",
+  "affiliation": "Harbin Engineering University",
+  "orcid": "https://orcid.org/0009-0004-2660-0124",
+  "biography": "I use digital twins to estimate how valve timing and fuel injection change in marine engines. I also model fuel sprays and combustion for real-time simulation.",
+  "profiles": {
+    "orcid": "https://orcid.org/0009-0004-2660-0124",
+    "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
+    "canyam": "https://www.canyam.com/researcher/132530029",
+    "scholarmate": "https://www.scholarmate.com/P/9lkBPpGH7qS",
+    "website": "https://weiyang-shao.github.io/"
+  },
+  "research_areas": [
+    "Digital twins",
+    "Physics-informed modeling",
+    "Condition monitoring",
+    "Intelligent optimization",
+    "Combustion modeling"
+  ],
+  "paper_ids": [
+    "adaptive-twin",
+    "stride",
+    "swirl",
+    "dual-injection"
+  ],
+  "verified_paper_ids": [
+    "adaptive-twin",
+    "stride",
+    "swirl"
+  ],
+  "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/en/verified.json",
+  "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "adaptive-twin",
+  "language": "en",
+  "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+  "citation_available": true,
+  "pages": {
+    "zh": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+    "en": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
+  },
+  "metadata": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2025.119995",
+    "openalex": "https://openalex.org/W4411260473",
+    "semantic_scholar": "https://www.semanticscholar.org/paper/b4b6b55053a03a740beb3a5339894d93ef225dcf"
+  },
+  "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/adaptive-twin.json",
+  "supporting_materials": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "url": "https://zenodo.org/records/24922925",
+      "resource_doi": "10.5281/zenodo.24922925",
+      "display_label": "Method note"
+    }
+  ],
+  "scholarly_profiles": {
+    "scholarmate": "https://www.scholarmate.com/A/5PYPWtiuPlo?public=1",
+    "canyam": "https://www.canyam.com/article/intelligent-self-adaption-of-marine-engine-degradation-based-on-a-digital-twin-model/59423849",
+    "canyam_post": "https://www.canyam.com/dynamic/122"
+  },
+  "article_language": "en",
+  "source_kind": "journal_article",
+  "provenance": "The publisher DOI identifies the article. A technical note or accepted manuscript is a related resource. Some third-party services may require sign-in."
+}

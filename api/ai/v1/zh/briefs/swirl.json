@@ -1,0 +1,21 @@
+{
+  "id": "swirl",
+  "language": "zh",
+  "display_title": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+  "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "journal": "International Journal of Engine Research",
+  "year": 2026,
+  "doi": "10.1177/14680874251364576",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1177/14680874251364576",
+  "article_url": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+  "citation_available": true,
+  "question": "缸内涡流如何改变燃油喷雾的轨迹？",
+  "summary": "在 75% 和 100% 负荷下，二冲程发动机模型预测的喷雾碰壁时刻与三维 CFD 结果的相对差异均低于 0.5%。",
+  "scope": "碰壁时刻的对比以 75% 和 100% 负荷下的三维流动仿真为参考。",
+  "source_api": "https://weiyang-shao.github.io/api/ai/v1/zh/sources/swirl.json",
+  "evidence": [
+    "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+    "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-2.json"
+  ]
+}

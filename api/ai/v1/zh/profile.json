@@ -1,0 +1,36 @@
+{
+  "language": "zh",
+  "display_name": "邵伟洋",
+  "name": "Weiyang Shao",
+  "name_zh": "邵伟洋",
+  "affiliation": "哈尔滨工程大学",
+  "orcid": "https://orcid.org/0009-0004-2660-0124",
+  "biography": "我用数字孪生辨识船用发动机喷油与配气参数的变化，也研究如何在实时仿真中描述燃油喷雾和缸内燃烧。",
+  "profiles": {
+    "orcid": "https://orcid.org/0009-0004-2660-0124",
+    "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
+    "canyam": "https://www.canyam.com/researcher/132530029",
+    "scholarmate": "https://www.scholarmate.com/P/9lkBPpGH7qS",
+    "website": "https://weiyang-shao.github.io/zh.html"
+  },
+  "research_areas": [
+    "数字孪生",
+    "物理信息建模",
+    "状态监测",
+    "智能优化",
+    "燃烧建模"
+  ],
+  "paper_ids": [
+    "adaptive-twin",
+    "stride",
+    "swirl",
+    "dual-injection"
+  ],
+  "verified_paper_ids": [
+    "adaptive-twin",
+    "stride",
+    "swirl"
+  ],
+  "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/zh/verified.json",
+  "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。"
+}

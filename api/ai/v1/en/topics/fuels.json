@@ -1,0 +1,39 @@
+{
+  "slug": "fuels",
+  "language": "en",
+  "name": "Alternative fuels",
+  "description": "The dual-fuel model represents pilot diesel ignition, methanol vaporization cooling and oxygen-dependent combustion.",
+  "count": 1,
+  "papers": [
+    {
+      "id": "dual-injection",
+      "display_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "journal": "International Journal of Hydrogen Energy",
+      "year": 2026,
+      "author_position": 2,
+      "doi": null,
+      "doi_status": "unverified_author_proof",
+      "publisher_url": null,
+      "citation_available": false,
+      "summary": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+      "scope": "The peak pressure result covers three calibration loads. The 3.14 ms maximum was recorded during optimization. Bibliographic details come from the author proof.",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/en/papers/dual-injection.json",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/dual-injection.json",
+        "sources": "https://weiyang-shao.github.io/api/ai/v1/en/sources/dual-injection.json",
+        "citation": null,
+        "markdown": "https://weiyang-shao.github.io/papers/dual-injection.md",
+        "article": null,
+        "page": "https://weiyang-shao.github.io/papers/dual-injection.html"
+      },
+      "findings": [
+        "dual-injection-1",
+        "dual-injection-2"
+      ],
+      "status_note": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing."
+    }
+  ],
+  "verified_paper_ids": [],
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/topics/fuels.json"
+}

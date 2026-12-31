@@ -1,0 +1,21 @@
+{
+  "id": "dual-injection",
+  "language": "zh",
+  "display_title": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+  "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "journal": "International Journal of Hydrogen Energy",
+  "year": 2026,
+  "doi": null,
+  "doi_status": "unverified_author_proof",
+  "publisher_url": null,
+  "article_url": "https://weiyang-shao.github.io/papers/dual-injection.zh.html",
+  "citation_available": false,
+  "question": "实时仿真如何同时考虑柴油引燃和甲醇蒸发冷却？",
+  "summary": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。",
+  "scope": "最高缸压结果对应三个标定负荷。3.14 毫秒是优化期间的最大任务耗时。书目信息取自作者校样。",
+  "source_api": "https://weiyang-shao.github.io/api/ai/v1/zh/sources/dual-injection.json",
+  "evidence": [
+    "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/dual-injection-1.json",
+    "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/dual-injection-2.json"
+  ]
+}

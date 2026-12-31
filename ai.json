@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-31",
+  "kind": "research_collection",
+  "name": "Weiyang Shao | 邵伟洋",
+  "orcid": "https://orcid.org/0009-0004-2660-0124",
+  "access": {
+    "method": "GET",
+    "authentication": "none",
+    "read_only": true,
+    "format": "application/json",
+    "static_files": true
+  },
+  "languages": {
+    "zh": {
+      "index": "https://weiyang-shao.github.io/api/ai/v1/zh/index.json",
+      "one_request": "https://weiyang-shao.github.io/api/ai/v1/zh/collection.json",
+      "verified": "https://weiyang-shao.github.io/api/ai/v1/zh/verified.json",
+      "author": "https://weiyang-shao.github.io/api/ai/v1/zh/profile.json",
+      "sources": "https://weiyang-shao.github.io/api/ai/v1/zh/sources.json",
+      "evidence": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence.json",
+      "citations": "https://weiyang-shao.github.io/api/ai/v1/zh/citations.json",
+      "topics": "https://weiyang-shao.github.io/api/ai/v1/zh/topics.json",
+      "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+      "guide": "https://weiyang-shao.github.io/api/ai/v1/zh/guide.md",
+      "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。",
+      "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
+      "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json"
+    },
+    "en": {
+      "index": "https://weiyang-shao.github.io/api/ai/v1/en/index.json",
+      "one_request": "https://weiyang-shao.github.io/api/ai/v1/en/collection.json",
+      "verified": "https://weiyang-shao.github.io/api/ai/v1/en/verified.json",
+      "author": "https://weiyang-shao.github.io/api/ai/v1/en/profile.json",
+      "sources": "https://weiyang-shao.github.io/api/ai/v1/en/sources.json",
+      "evidence": "https://weiyang-shao.github.io/api/ai/v1/en/evidence.json",
+      "citations": "https://weiyang-shao.github.io/api/ai/v1/en/citations.json",
+      "topics": "https://weiyang-shao.github.io/api/ai/v1/en/topics.json",
+      "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+      "guide": "https://weiyang-shao.github.io/api/ai/v1/en/guide.md",
+      "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.",
+      "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
+      "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json"
+    }
+  },
+  "openapi": "https://weiyang-shao.github.io/api/ai/v1/openapi.json",
+  "counts": {
+    "papers": 4,
+    "verified_dois": 3,
+    "findings": 9,
+    "topics": 14
+  },
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "title_zh": "基于数字孪生模型的船舶发动机退化智能自适应",
+      "doi_status": "registered",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "citation_available": true,
+      "records": {
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/adaptive-twin.json",
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json"
+      },
+      "findings": [
+        "adaptive-twin-1",
+        "adaptive-twin-2"
+      ]
+    },
+    {
+      "id": "stride",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "title_zh": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+      "doi_status": "registered",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "citation_available": true,
+      "records": {
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/stride.json",
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/papers/stride.json"
+      },
+      "findings": [
+        "stride-1",
+        "stride-2",
+        "stride-3"
+      ]
+    },
+    {
+      "id": "swirl",
+      "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "title_zh": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+      "doi_status": "registered",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "citation_available": true,
+      "records": {
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/swirl.json",
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/papers/swirl.json"
+      },
+      "findings": [
+        "swirl-1",
+        "swirl-2"
+      ]
+    },
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "title_zh": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+      "doi_status": "unverified_author_proof",
+      "doi": null,
+      "doi_url": null,
+      "citation_available": false,
+      "records": {
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/dual-injection.json",
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/papers/dual-injection.json"
+      },
+      "findings": [
+        "dual-injection-1",
+        "dual-injection-2"
+      ]
+    }
+  ]
+}

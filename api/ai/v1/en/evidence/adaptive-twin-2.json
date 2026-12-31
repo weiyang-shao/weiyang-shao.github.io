@@ -1,0 +1,23 @@
+{
+  "id": "adaptive-twin-2",
+  "language": "en",
+  "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+  "citation_available": true,
+  "paper_id": "adaptive-twin",
+  "label": "Output reconstruction",
+  "finding": "In the same 21 simulated cases, Liu et al. (2025) reported prediction errors below 0.9% for the deviations in engine outputs.",
+  "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+  "source_location": "Section 4.4 and Section 5 (3)",
+  "source_type": "journal_article",
+  "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2",
+  "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+  "text_kind": "site_summary"
+}

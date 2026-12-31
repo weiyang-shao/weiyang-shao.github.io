@@ -1,7 +1,7 @@
 {
   "name": "Weiyang Shao | Marine engine research",
-  "schema_version": "1.0",
-  "updated": "2026-12-18",
+  "schema_version": "1.1",
+  "updated": "2026-12-31",
   "catalog": "papers.json",
   "formats": [
     "papers.json",
@@ -24,15 +24,24 @@
     "10.1177/14680874251364576": {
       "id": "swirl",
       "record": "papers/swirl.json"
-    },
-    "10.1016/j.ijhydene.2026.159181": {
-      "id": "dual-injection",
-      "record": "papers/dual-injection.json"
     }
   },
   "counts": {
     "journal_articles": 4,
     "research_topics": 14,
-    "evidence_entries": 9
-  }
+    "evidence_entries": 9,
+    "registered_dois": 3,
+    "unverified_dois": 1
+  },
+  "by_id": {
+    "adaptive-twin": "papers/adaptive-twin.json",
+    "stride": "papers/stride.json",
+    "swirl": "papers/swirl.json",
+    "dual-injection": "papers/dual-injection.json"
+  },
+  "languages": {
+    "en": "https://weiyang-shao.github.io/api/v1/en/index.json",
+    "zh": "https://weiyang-shao.github.io/api/v1/zh/index.json"
+  },
+  "ai_entry": "https://weiyang-shao.github.io/ai.json"
 }

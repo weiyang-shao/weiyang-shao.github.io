@@ -1,0 +1,23 @@
+{
+  "id": "adaptive-twin-1",
+  "language": "zh",
+  "display_title": "基于数字孪生模型的船舶发动机退化智能自适应",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+  "citation_available": true,
+  "paper_id": "adaptive-twin",
+  "label": "模型更新",
+  "finding": "Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。",
+  "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+  "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+  "source_type": "journal_article",
+  "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+  "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+  "text_kind": "site_summary"
+}

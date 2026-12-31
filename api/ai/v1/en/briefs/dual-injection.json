@@ -1,0 +1,21 @@
+{
+  "id": "dual-injection",
+  "language": "en",
+  "display_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "journal": "International Journal of Hydrogen Energy",
+  "year": 2026,
+  "doi": null,
+  "doi_status": "unverified_author_proof",
+  "publisher_url": null,
+  "article_url": "https://weiyang-shao.github.io/papers/dual-injection.html",
+  "citation_available": false,
+  "question": "How can a real-time simulation account for both diesel ignition and methanol cooling?",
+  "summary": "At three diesel–methanol calibration loads, the maximum relative error in peak cylinder pressure was 2.65%. The longest task during injection timing optimization took 3.14 ms.",
+  "scope": "The peak pressure result covers three calibration loads. The 3.14 ms maximum was recorded during optimization. Bibliographic details come from the author proof.",
+  "source_api": "https://weiyang-shao.github.io/api/ai/v1/en/sources/dual-injection.json",
+  "evidence": [
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/dual-injection-1.json",
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/dual-injection-2.json"
+  ]
+}

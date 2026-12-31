@@ -1,0 +1,136 @@
+{
+  "language": "zh",
+  "count": 14,
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "数字孪生",
+      "count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/digital-twin.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "slug": "physics",
+      "name": "物理信息建模",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/physics.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "condition",
+      "name": "状态监测",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/condition.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "optimization",
+      "name": "智能优化",
+      "count": 3,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/optimization.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "swirl"
+      ]
+    },
+    {
+      "slug": "combustion",
+      "name": "燃烧建模",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/combustion.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "surrogate",
+      "name": "代理建模",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/surrogate.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "inverse",
+      "name": "逆问题与参数辨识",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/inverse.json",
+      "verified_paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "slug": "calibration",
+      "name": "模型标定",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/calibration.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "learning",
+      "name": "神经网络",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/learning.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "realtime",
+      "name": "实时仿真",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/realtime.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "hil",
+      "name": "硬件在环",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/hil.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    },
+    {
+      "slug": "spray",
+      "name": "燃油喷雾",
+      "count": 2,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/spray.json",
+      "verified_paper_ids": [
+        "swirl"
+      ]
+    },
+    {
+      "slug": "fuels",
+      "name": "替代燃料",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/fuels.json",
+      "verified_paper_ids": []
+    },
+    {
+      "slug": "sensitivity",
+      "name": "敏感性分析",
+      "count": 1,
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/topics/sensitivity.json",
+      "verified_paper_ids": [
+        "stride"
+      ]
+    }
+  ]
+}

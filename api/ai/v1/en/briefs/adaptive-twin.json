@@ -1,0 +1,21 @@
+{
+  "id": "adaptive-twin",
+  "language": "en",
+  "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+  "citation_available": true,
+  "question": "How can a digital twin distinguish fuel injection changes from valve timing changes?",
+  "summary": "In 21 simulated degradation cases, a digital twin with NSGA-III estimated actuator offsets with errors below 4%. Errors in the predicted output deviations were below 0.9%.",
+  "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+  "source_api": "https://weiyang-shao.github.io/api/ai/v1/en/sources/adaptive-twin.json",
+  "evidence": [
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+    "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json"
+  ]
+}

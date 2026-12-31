@@ -10,9 +10,5 @@
   "10.1177/14680874251364576": {
     "id": "swirl",
     "record": "papers/swirl.json"
-  },
-  "10.1016/j.ijhydene.2026.159181": {
-    "id": "dual-injection",
-    "record": "papers/dual-injection.json"
   }
 }

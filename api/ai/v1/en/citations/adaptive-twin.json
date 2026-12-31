@@ -1,0 +1,69 @@
+{
+  "id": "adaptive-twin",
+  "language": "en",
+  "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+  "citation_available": true,
+  "author_order": [
+    "Long Liu",
+    "Weiyang Shao",
+    "Yusheng Yan",
+    "Dai Liu",
+    "Jian Zhang"
+  ],
+  "publication_year": 2025,
+  "first_online": null,
+  "issue_date": null,
+  "citation": {
+    "id": "Liu2025Adaptive",
+    "type": "article-journal",
+    "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+    "author": [
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Yusheng",
+        "family": "Yan"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      },
+      {
+        "given": "Jian",
+        "family": "Zhang"
+      }
+    ],
+    "container-title": "Energy Conversion and Management",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.enconman.2025.119995",
+    "language": "en",
+    "volume": "341",
+    "page": "119995",
+    "URL": "https://doi.org/10.1016/j.enconman.2025.119995"
+  },
+  "bibtex": "@article{Liu2025Adaptive,\n  author = {Liu, Long and Shao, Weiyang and Yan, Yusheng and Liu, Dai and Zhang, Jian},\n  title = {{Intelligent self-adaption of marine engine degradation based on a digital-twin model}},\n  journal = {Energy Conversion and Management},\n  year = {2025},\n  volume = {341},\n  pages = {119995},\n  doi = {10.1016/j.enconman.2025.119995}\n}",
+  "ris": "TY  - JOUR\r\nAU  - Liu, Long\r\nAU  - Shao, Weiyang\r\nAU  - Yan, Yusheng\r\nAU  - Liu, Dai\r\nAU  - Zhang, Jian\r\nTI  - Intelligent self-adaption of marine engine degradation based on a digital-twin model\r\nJO  - Energy Conversion and Management\r\nPY  - 2025\r\nVL  - 341\r\nSP  - 119995\r\nDO  - 10.1016/j.enconman.2025.119995\r\nER  -",
+  "checked": "2026-12-31",
+  "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+  "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris"
+}

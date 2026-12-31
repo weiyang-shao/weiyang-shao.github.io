@@ -4,6 +4,8 @@ Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu
 
 International Journal of Engine Research · 2026 · 27(3) · 323-336
 
+First published online on 18 October 2025. Cite the 2026 issue.
+
 DOI [10.1177/14680874251364576](https://doi.org/10.1177/14680874251364576)
 
 ## How does cylinder swirl change the path of a fuel spray?
@@ -35,3 +37,9 @@ The 0.2 seconds corresponds to one simulated engine cycle on the reported proces
 Conclusions, point 3 · DOI 10.1177/14680874251364576
 
 [Accepted manuscript](https://zenodo.org/records/24920876)
+
+---
+
+[Web page](https://weiyang-shao.github.io/papers/swirl.html) · [中文](https://weiyang-shao.github.io/papers/swirl.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/swirl.json)
+
+[Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/swirl.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)

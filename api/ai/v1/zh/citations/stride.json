@@ -1,0 +1,74 @@
+{
+  "id": "stride",
+  "language": "zh",
+  "display_title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+  "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+  "journal": "Energy Conversion and Management",
+  "year": 2026,
+  "doi": "10.1016/j.enconman.2026.121589",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+  "article_url": "https://weiyang-shao.github.io/papers/stride.zh.html",
+  "citation_available": true,
+  "author_order": [
+    "Weiyang Shao",
+    "Long Liu",
+    "Xiaodong Qu",
+    "Gang Shen",
+    "Yangqian Meng",
+    "Dai Liu"
+  ],
+  "publication_year": 2026,
+  "first_online": null,
+  "issue_date": null,
+  "citation": {
+    "id": "Shao2026STRIDE",
+    "type": "article-journal",
+    "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+    "author": [
+      {
+        "given": "Weiyang",
+        "family": "Shao"
+      },
+      {
+        "given": "Long",
+        "family": "Liu"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Qu"
+      },
+      {
+        "given": "Gang",
+        "family": "Shen"
+      },
+      {
+        "given": "Yangqian",
+        "family": "Meng"
+      },
+      {
+        "given": "Dai",
+        "family": "Liu"
+      }
+    ],
+    "container-title": "Energy Conversion and Management",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.enconman.2026.121589",
+    "language": "en",
+    "volume": "363",
+    "page": "121589",
+    "URL": "https://doi.org/10.1016/j.enconman.2026.121589"
+  },
+  "bibtex": "@article{Shao2026STRIDE,\n  author = {Shao, Weiyang and Liu, Long and Qu, Xiaodong and Shen, Gang and Meng, Yangqian and Liu, Dai},\n  title = {{Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems}},\n  journal = {Energy Conversion and Management},\n  year = {2026},\n  volume = {363},\n  pages = {121589},\n  doi = {10.1016/j.enconman.2026.121589}\n}",
+  "ris": "TY  - JOUR\r\nAU  - Shao, Weiyang\r\nAU  - Liu, Long\r\nAU  - Qu, Xiaodong\r\nAU  - Shen, Gang\r\nAU  - Meng, Yangqian\r\nAU  - Liu, Dai\r\nTI  - Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems\r\nJO  - Energy Conversion and Management\r\nPY  - 2026\r\nVL  - 363\r\nSP  - 121589\r\nDO  - 10.1016/j.enconman.2026.121589\r\nER  -",
+  "checked": "2026-12-31",
+  "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+  "ris_url": "https://weiyang-shao.github.io/bib/stride.ris"
+}

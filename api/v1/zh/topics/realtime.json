@@ -1,0 +1,50 @@
+{
+  "slug": "realtime",
+  "name": "实时仿真",
+  "count": 2,
+  "record": "topics/realtime.json",
+  "description": "两项研究的计时对象不同。STRIDE 测量一次反演的计算耗时，双燃料模型测量优化期间的燃烧任务耗时。",
+  "papers": [
+    {
+      "id": "stride",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "Energy Conversion and Management",
+      "summary": "融合物理信息的数字孪生模型分两阶段辨识气阀与喷油参数的偏移，在硬件在环平台上完成一次估计约需 15 毫秒。",
+      "site_paths": {
+        "en": "papers/stride.html",
+        "zh": "papers/stride.zh.html",
+        "record": "api/v1/zh/papers/stride.json",
+        "bibtex": "bib/stride.bib",
+        "ris": "bib/stride.ris"
+      },
+      "display_title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+      "display_language": "zh-Hans",
+      "page": "https://weiyang-shao.github.io/papers/stride.zh.html"
+    },
+    {
+      "id": "dual-injection",
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "doi": null,
+      "doi_url": null,
+      "doi_status": "unverified_author_proof",
+      "year": 2026,
+      "journal": "International Journal of Hydrogen Energy",
+      "summary": "柴油与甲醇双直喷发动机在三个标定负荷下的最高缸压最大相对误差为 2.65%。喷油正时优化期间的最大任务耗时为 3.14 毫秒。",
+      "site_paths": {
+        "en": "papers/dual-injection.html",
+        "zh": "papers/dual-injection.zh.html",
+        "record": "api/v1/zh/papers/dual-injection.json",
+        "bibtex": "bib/dual-injection.bib",
+        "ris": "bib/dual-injection.ris"
+      },
+      "display_title": "船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定",
+      "display_language": "zh-Hans",
+      "page": "https://weiyang-shao.github.io/papers/dual-injection.zh.html",
+      "citation_status_note": "书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。"
+    }
+  ]
+}

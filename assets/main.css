@@ -628,3 +628,18 @@ header{position:static}
 @media(max-width:850px){.research-links{gap:.15rem .88rem}.research-links a{font-size:.9rem}}
 @media(max-width:430px){.research-links{column-gap:.74rem;margin-top:.85rem}.research-links a{font-size:.85rem;gap:.16rem;min-height:2rem}}
 @media print{.research-links{display:none}}
+
+/* Localized research titles retain the journal title directly below. */
+html[lang^="zh"] .papertext .original-title,html[lang^="zh"] .articlehead .original-title {
+  font-size:clamp(.92rem,.87rem + .2vw,1.055rem);line-height:1.47;color:#445e76;
+  font-weight:450;letter-spacing:normal;overflow-wrap:anywhere;margin:.4rem 0 .6rem;
+}
+html[lang^="zh"] .articlehead h1 {line-height:1.32;letter-spacing:.005em;text-wrap:pretty}
+html[lang^="zh"] .papertext h3 {line-height:1.42;letter-spacing:0}
+.original-title .orig-label {color:#40647e;font-size:.9em;font-weight:600;margin-right:.55em;white-space:nowrap}
+.proof-flag {display:inline-block;max-width:100%;border:1px solid #ddc68c;border-radius:.44rem;padding:.25rem .5rem;background:#fff8e7;color:#74480b;font-size:.86rem;line-height:1.4;font-weight:600}
+#cite-status {font-size:.94rem;line-height:1.5;color:#704919;background:#fff7df;padding:.52rem .72rem;border-radius:.45rem;margin:.45rem 0 .72rem}
+#cite-status[hidden]{display:none}
+.data-tip a{display:inline-block;color:#075f93;text-decoration:underline;text-underline-offset:.15rem}
+.record-bottom>span {overflow-wrap:anywhere}
+@media(max-width:600px){.articlehead .detail-note{max-width:100%}.record-bottom{flex-wrap:wrap}.hero p{overflow-wrap:anywhere}}

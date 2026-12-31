@@ -1,0 +1,23 @@
+{
+  "id": "swirl-2",
+  "language": "en",
+  "display_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "journal": "International Journal of Engine Research",
+  "year": 2026,
+  "doi": "10.1177/14680874251364576",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1177/14680874251364576",
+  "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+  "citation_available": true,
+  "paper_id": "swirl",
+  "label": "Simulation cost",
+  "finding": "Shao et al. (2026) reported a computation time of 0.2 seconds per simulated engine cycle for their two-stroke combustion model on an Intel Core i5-13400 processor.",
+  "scope": "The 0.2 seconds corresponds to one simulated engine cycle on the reported processor.",
+  "source_location": "Conclusions, point 3",
+  "source_type": "journal_article",
+  "source_url": "https://weiyang-shao.github.io/papers/swirl.html#swirl-2",
+  "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+  "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-2.json",
+  "text_kind": "site_summary"
+}

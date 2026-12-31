@@ -1,0 +1,42 @@
+{
+  "channel": "github-pages",
+  "label": "Research site",
+  "language": "en",
+  "profile": "https://weiyang-shao.github.io/",
+  "role": "public_link_directory",
+  "explanation": "These links come from the research site. Use the original journal DOI for citations. Access to other services depends on their settings.",
+  "records": [
+    {
+      "paper_id": "adaptive-twin",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "article_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json",
+      "link": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
+    },
+    {
+      "paper_id": "stride",
+      "article_doi": "10.1016/j.enconman.2026.121589",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "article_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/en/papers/stride.json",
+      "link": "https://weiyang-shao.github.io/papers/stride.html"
+    },
+    {
+      "paper_id": "swirl",
+      "article_doi": "10.1177/14680874251364576",
+      "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "article_url": "https://doi.org/10.1177/14680874251364576",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/en/papers/swirl.json",
+      "link": "https://weiyang-shao.github.io/papers/swirl.html"
+    },
+    {
+      "paper_id": "dual-injection",
+      "article_doi": null,
+      "title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+      "article_url": null,
+      "record": "https://weiyang-shao.github.io/api/ai/v1/en/papers/dual-injection.json",
+      "link": "https://weiyang-shao.github.io/papers/dual-injection.html"
+    }
+  ]
+}

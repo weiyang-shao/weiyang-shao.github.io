@@ -1,0 +1,37 @@
+{
+  "channel": "canyam",
+  "label": "科言猫",
+  "language": "zh",
+  "profile": "https://www.canyam.com/researcher/132530029",
+  "role": "public_link_directory",
+  "explanation": "此处汇总个人学术主页已核实的链接。引用请使用原刊 DOI。外部平台可能要求登录。",
+  "records": [
+    {
+      "paper_id": "adaptive-twin",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "title": "基于数字孪生模型的船舶发动机退化智能自适应",
+      "article_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/adaptive-twin.json",
+      "link": "https://www.canyam.com/article/intelligent-self-adaption-of-marine-engine-degradation-based-on-a-digital-twin-model/59423849",
+      "post": "https://www.canyam.com/dynamic/122"
+    },
+    {
+      "paper_id": "stride",
+      "article_doi": "10.1016/j.enconman.2026.121589",
+      "title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+      "article_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/stride.json",
+      "link": "https://www.canyam.com/article/physics-informed-hybrid-digital-twin-for-decoupling-multi-source-degradation-in-marine-propulsion-systems/65064080",
+      "post": "https://www.canyam.com/dynamic/123"
+    },
+    {
+      "paper_id": "swirl",
+      "article_doi": "10.1177/14680874251364576",
+      "title": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+      "article_url": "https://doi.org/10.1177/14680874251364576",
+      "record": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/swirl.json",
+      "link": "https://www.canyam.com/article/phenomenological-combustion-modeling-with-swirl-effects-of-a-two-stroke-marine-engine-for-digital-twins/62041895",
+      "post": "https://www.canyam.com/dynamic/124"
+    }
+  ]
+}

@@ -1,8 +1,11 @@
 # 邵伟洋 | 船舶发动机研究
 
-## Intelligent self-adaption of marine engine degradation based on a digital-twin model
+邵伟洋参与的四项研究中，三篇已核实原刊 DOI，另一篇依据作者校样整理，DOI 仍待核验。方法简报与论文分开列示。
 
-基于数字孪生模型的船舶发动机退化智能自适应
+## 基于数字孪生模型的船舶发动机退化智能自适应
+
+原刊题名  
+Intelligent self-adaption of marine engine degradation based on a digital-twin model
 
 Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang
 
@@ -39,9 +42,10 @@ Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿�
 [补充方法简报](https://zenodo.org/records/24922925)
 
 
-## Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems
+## 融合物理信息的混合数字孪生与船舶推进系统多源退化解耦
 
-融合物理信息的混合数字孪生与船舶推进系统多源退化解耦
+原刊题名  
+Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems
 
 Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu
 
@@ -88,13 +92,16 @@ Shao 等（2026）在实时测试平台上完成一次 STRIDE 两阶段反演计
 [补充方法简报](https://zenodo.org/records/24923019)
 
 
-## Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins
+## 面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模
 
-面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模
+原刊题名  
+Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins
 
 Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu
 
 International Journal of Engine Research · 2026 · 27(3) · 323-336
+
+首次在线发表于 2025 年 10 月 18 日。正式卷期引用年份为 2026 年。
 
 DOI [10.1177/14680874251364576](https://doi.org/10.1177/14680874251364576)
 
@@ -129,15 +136,16 @@ Shao 等（2026）的二冲程燃烧模型在 Intel Core i5-13400 处理器上�
 [录用稿](https://zenodo.org/records/24920876)
 
 
-## Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol
+## 船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定
 
-船用柴油与甲醇双直喷发动机实时现象学燃烧模型的参数解耦标定
+原刊题名  
+Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol
 
 Long Liu, Weiyang Shao, Yuanheng Tang, Yang Wang, Lingchao Meng, Changzhao Jiang, Dai Liu
 
 International Journal of Hydrogen Energy · 2026
 
-DOI 10.1016/j.ijhydene.2026.159181（作者校样，注册状态待核实）
+书目信息来自作者校样，DOI 注册状态待核验。正式引用前请核对期刊记录。
 
 ### 实时仿真如何同时考虑柴油引燃和甲醇蒸发冷却？
 
@@ -159,7 +167,7 @@ Liu 等（2026）在 25%、50% 和 75% 三个双燃料标定负荷下，得到�
 
 比较对象为 25%、50% 和 75% 三个标定负荷，数据源为作者校样。
 
-作者校样第 5 节 · DOI 10.1016/j.ijhydene.2026.159181
+作者校样第 5 节
 
 #### 实时测试
 
@@ -167,4 +175,10 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 
 优化与重复计算是对 10 毫秒周期任务的两项独立测试，数据源为作者校样。
 
-作者校样第 5 节及图 10 · DOI 10.1016/j.ijhydene.2026.159181
+作者校样第 5 节及图 10
+
+---
+
+[网页版](https://weiyang-shao.github.io/zh.html) · [English](https://weiyang-shao.github.io/index.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers.json)
+
+[AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/collection.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)

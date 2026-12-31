@@ -1,0 +1,148 @@
+{
+  "id": "adaptive-twin",
+  "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "journal": "Energy Conversion and Management",
+  "year": 2025,
+  "volume": "341",
+  "issue": null,
+  "pages": null,
+  "article_number": "119995",
+  "doi": "10.1016/j.enconman.2025.119995",
+  "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "doi_status": "registered",
+  "author_position": 2,
+  "citation_key": "Liu2025Adaptive",
+  "language": "zh",
+  "display_title": "基于数字孪生模型的船舶发动机退化智能自适应",
+  "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+  "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+  "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+  "citation_available": true,
+  "original_language": "en",
+  "authors": [
+    {
+      "name": "Long Liu",
+      "position": 1
+    },
+    {
+      "name": "Weiyang Shao",
+      "position": 2,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Yusheng Yan",
+      "position": 3
+    },
+    {
+      "name": "Dai Liu",
+      "position": 4
+    },
+    {
+      "name": "Jian Zhang",
+      "position": 5
+    }
+  ],
+  "first_online": null,
+  "issue_date": null,
+  "question": "数字孪生如何区分燃油喷射与配气正时的变化？",
+  "summary": "在 21 个模拟退化工况中，数字孪生与 NSGA-III 结合，执行器偏移量的预测误差低于 4%，输出偏差的预测误差低于 0.9%。",
+  "overview": "跟踪船用柴油机的运行状态时，仅从功率下降很难判断哪个参数发生了偏移。研究以标定后的四冲程柴油机热力学模型为基础，将响应面模型与径向基函数网络结合，建立健康状态下的代理模型。搜索变量包括喷油正时、循环喷油量和进气阀开启时刻。研究在高保真发动机模型中施加偏移，检验数字孪生重构这些偏移的能力。不同参数变化可能引起相似的输出。研究利用代理模型降低重复计算成本，将五项输出偏差分别作为优化目标，通过 NSGA-III 搜索参数组合。",
+  "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "数字孪生"
+    },
+    {
+      "slug": "condition",
+      "name": "状态监测"
+    },
+    {
+      "slug": "optimization",
+      "name": "智能优化"
+    },
+    {
+      "slug": "surrogate",
+      "name": "代理建模"
+    },
+    {
+      "slug": "inverse",
+      "name": "逆问题与参数辨识"
+    }
+  ],
+  "methods": [
+    "多目标优化",
+    "参数辨识",
+    "响应面建模",
+    "径向基函数",
+    "NSGA-III"
+  ],
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "language": "zh",
+      "display_title": "基于数字孪生模型的船舶发动机退化智能自适应",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "year": 2025,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+      "citation_available": true,
+      "paper_id": "adaptive-twin",
+      "label": "模型更新",
+      "finding": "Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。",
+      "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+      "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+      "source_type": "journal_article",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+      "text_kind": "site_summary"
+    },
+    {
+      "id": "adaptive-twin-2",
+      "language": "zh",
+      "display_title": "基于数字孪生模型的船舶发动机退化智能自适应",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "year": 2025,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+      "citation_available": true,
+      "paper_id": "adaptive-twin",
+      "label": "输出偏差重构",
+      "finding": "在 21 个模拟退化工况中，Liu 等（2025）报告的发动机输出偏差预测误差低于 0.9%。",
+      "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+      "source_location": "第 4.4 节、第 5 节第 3 点",
+      "source_type": "journal_article",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+      "text_kind": "site_summary"
+    }
+  ],
+  "linked_materials": [
+    {
+      "kind": "methodological_technical_note",
+      "relation": "supplement_to",
+      "article_doi": "10.1016/j.enconman.2025.119995",
+      "url": "https://zenodo.org/records/24922925",
+      "resource_doi": "10.5281/zenodo.24922925",
+      "display_label": "方法简报"
+    }
+  ],
+  "checked": "2026-12-31",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/papers/adaptive-twin.json",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json",
+    "sources": "https://weiyang-shao.github.io/api/ai/v1/zh/sources/adaptive-twin.json",
+    "citation": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+    "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.md",
+    "article": "https://doi.org/10.1016/j.enconman.2025.119995",
+    "page": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"
+  }
+}

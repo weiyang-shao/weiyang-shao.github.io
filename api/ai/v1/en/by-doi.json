@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "papers": {
+    "10.1016/j.enconman.2025.119995": {
+      "id": "adaptive-twin",
+      "paper": "https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json",
+      "citation": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json"
+    },
+    "10.1016/j.enconman.2026.121589": {
+      "id": "stride",
+      "paper": "https://weiyang-shao.github.io/api/ai/v1/en/papers/stride.json",
+      "citation": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json"
+    },
+    "10.1177/14680874251364576": {
+      "id": "swirl",
+      "paper": "https://weiyang-shao.github.io/api/ai/v1/en/papers/swirl.json",
+      "citation": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json"
+    }
+  }
+}

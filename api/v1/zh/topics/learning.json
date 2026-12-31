@@ -1,0 +1,29 @@
+{
+  "slug": "learning",
+  "name": "神经网络",
+  "count": 1,
+  "record": "topics/learning.json",
+  "description": "研究利用径向基函数神经网络修正船用柴油机多项式代理模型的残差。",
+  "papers": [
+    {
+      "id": "stride",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "Energy Conversion and Management",
+      "summary": "融合物理信息的数字孪生模型分两阶段辨识气阀与喷油参数的偏移，在硬件在环平台上完成一次估计约需 15 毫秒。",
+      "site_paths": {
+        "en": "papers/stride.html",
+        "zh": "papers/stride.zh.html",
+        "record": "api/v1/zh/papers/stride.json",
+        "bibtex": "bib/stride.bib",
+        "ris": "bib/stride.ris"
+      },
+      "display_title": "融合物理信息的混合数字孪生与船舶推进系统多源退化解耦",
+      "display_language": "zh-Hans",
+      "page": "https://weiyang-shao.github.io/papers/stride.zh.html"
+    }
+  ]
+}

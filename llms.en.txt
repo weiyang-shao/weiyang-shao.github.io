@@ -1,0 +1,30 @@
+# Weiyang Shao | Marine engine research
+
+> Four studies by Weiyang Shao and coauthors. Three have registered DOIs. One record is based on an author proof. Method notes are linked separately.
+
+## Research guides
+
+- [Intelligent self-adaption of marine engine degradation based on a digital-twin model](https://weiyang-shao.github.io/papers/adaptive-twin.md)
+- [Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems](https://weiyang-shao.github.io/papers/stride.md)
+- [Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins](https://weiyang-shao.github.io/papers/swirl.md)
+- [Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol](https://weiyang-shao.github.io/papers/dual-injection.md) (author proof, DOI unverified)
+
+## Records and citations
+
+- [Paper catalog](https://weiyang-shao.github.io/api/v1/en/papers.json)
+- [Findings and source locations](https://weiyang-shao.github.io/api/v1/en/evidence.jsonl)
+- [Research topics](https://weiyang-shao.github.io/api/v1/en/topics.json)
+- [Verified DOI index](https://weiyang-shao.github.io/api/v1/en/by-doi.json)
+- [Journal citations](https://weiyang-shao.github.io/api/v1/en/citations.json)
+- [OpenAPI specification](https://weiyang-shao.github.io/api/v1/en/openapi.json)
+- [Research collection](https://weiyang-shao.github.io/api/v1/en/library.md)
+
+[English](https://weiyang-shao.github.io/llms.en.txt) · [中文](https://weiyang-shao.github.io/llms.zh.txt)
+
+## Machine-readable research
+
+- [AI JSON](https://weiyang-shao.github.io/ai.json)
+- [Full English collection](https://weiyang-shao.github.io/api/ai/v1/en/collection.json)
+- [Papers with verified journal DOIs](https://weiyang-shao.github.io/api/ai/v1/en/verified.json)
+- [English API guide](https://weiyang-shao.github.io/api/ai/v1/en/guide.md)
+- [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/openapi.json)

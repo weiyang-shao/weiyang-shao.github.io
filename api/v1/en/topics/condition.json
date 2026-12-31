@@ -1,0 +1,49 @@
+{
+  "slug": "condition",
+  "name": "Condition monitoring",
+  "count": 2,
+  "record": "topics/condition.json",
+  "description": "Which settings have changed? The two studies compare simulated operating states against a digital twin to estimate hard-to-measure changes in injection and valve operation.",
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "doi_status": "registered",
+      "year": 2025,
+      "journal": "Energy Conversion and Management",
+      "summary": "In 21 simulated degradation cases, a digital twin with NSGA-III estimated actuator offsets with errors below 4%. Errors in the predicted output deviations were below 0.9%.",
+      "site_paths": {
+        "en": "papers/adaptive-twin.html",
+        "zh": "papers/adaptive-twin.zh.html",
+        "record": "api/v1/en/papers/adaptive-twin.json",
+        "bibtex": "bib/adaptive-twin.bib",
+        "ris": "bib/adaptive-twin.ris"
+      },
+      "display_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "display_language": "en",
+      "page": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
+    },
+    {
+      "id": "stride",
+      "title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "doi_status": "registered",
+      "year": 2026,
+      "journal": "Energy Conversion and Management",
+      "summary": "A physics-informed digital twin separates valve and fuel injection changes. The two-stage estimate took about 15 ms on a hardware-in-the-loop platform.",
+      "site_paths": {
+        "en": "papers/stride.html",
+        "zh": "papers/stride.zh.html",
+        "record": "api/v1/en/papers/stride.json",
+        "bibtex": "bib/stride.bib",
+        "ris": "bib/stride.ris"
+      },
+      "display_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "display_language": "en",
+      "page": "https://weiyang-shao.github.io/papers/stride.html"
+    }
+  ]
+}

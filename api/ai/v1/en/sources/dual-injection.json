@@ -1,0 +1,24 @@
+{
+  "id": "dual-injection",
+  "language": "en",
+  "display_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "original_title": "Decoupling parameter calibration for real-time phenomenological combustion modeling of marine engines with dual direct injection of diesel and methanol",
+  "journal": "International Journal of Hydrogen Energy",
+  "year": 2026,
+  "doi": null,
+  "doi_status": "unverified_author_proof",
+  "publisher_url": null,
+  "article_url": "https://weiyang-shao.github.io/papers/dual-injection.html",
+  "citation_available": false,
+  "pages": {
+    "zh": "https://weiyang-shao.github.io/papers/dual-injection.zh.html",
+    "en": "https://weiyang-shao.github.io/papers/dual-injection.html"
+  },
+  "metadata": {},
+  "catalog_record": "https://weiyang-shao.github.io/api/v1/en/papers/dual-injection.json",
+  "supporting_materials": [],
+  "scholarly_profiles": {},
+  "article_language": "en",
+  "source_kind": "author_proof",
+  "provenance": "The bibliographic details come from the author proof. DOI registration has not been verified. Check the journal record before citing."
+}

@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Weiyang Shao | Journal articles",
-    "version": "1.0.0",
-    "description": "Four journal papers co-authored by Weiyang Shao. One record per journal DOI. Technical notes are related resources. Site paths are relative to the root of this collection, two levels above this specification."
+    "version": "1.1.0",
+    "description": "Four studies by Weiyang Shao and coauthors. Three have registered DOIs. One record is based on an author proof. Method notes are linked separately. Use /en or /zh under the API root for localized files. Journal titles and author order remain unchanged."
   },
   "servers": [
     {
@@ -134,7 +134,7 @@
     "/by-doi.json": {
       "get": {
         "operationId": "doiIndex",
-        "summary": "Look up the article ID and record path by normalized journal DOI.",
+        "summary": "Look up a verified DOI. Use the site ID for records with no verified DOI.",
         "responses": {
           "200": {
             "description": "Successful retrieval",
@@ -180,6 +180,47 @@
           }
         }
       }
+    },
+    "/evidence.jsonl": {
+      "get": {
+        "operationId": "listFindings",
+        "summary": "Read the findings and source locations as one JSON object per line.",
+        "responses": {
+          "200": {
+            "description": "Findings",
+            "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/library.md": {
+      "get": {
+        "operationId": "readLibrary",
+        "summary": "Read the research guides in Markdown.",
+        "responses": {
+          "200": {
+            "description": "Research guides",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -205,7 +246,11 @@
             "type": "string"
           },
           "doi": {
-            "type": "string"
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null until registration is verified."
           },
           "journal": {
             "type": "string"
@@ -383,7 +428,11 @@
                   }
                 },
                 "source_doi": {
-                  "type": "string"
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Null until registration is verified."
                 },
                 "locator": {
                   "type": "object",
@@ -442,7 +491,11 @@
             "type": "string"
           },
           "doi": {
-            "type": "string"
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null until registration is verified."
           },
           "journal": {
             "type": "string"
@@ -595,5 +648,9 @@
         }
       }
     }
+  },
+  "x-language-specifications": {
+    "en": "https://weiyang-shao.github.io/api/v1/en/openapi.json",
+    "zh": "https://weiyang-shao.github.io/api/v1/zh/openapi.json"
   }
 }

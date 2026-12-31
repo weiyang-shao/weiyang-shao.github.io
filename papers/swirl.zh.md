@@ -1,10 +1,13 @@
-# Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins
+# 面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模
 
-面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模
+原刊题名  
+Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins
 
 Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu
 
 International Journal of Engine Research · 2026 · 27(3) · 323-336
+
+首次在线发表于 2025 年 10 月 18 日。正式卷期引用年份为 2026 年。
 
 DOI [10.1177/14680874251364576](https://doi.org/10.1177/14680874251364576)
 
@@ -37,3 +40,9 @@ Shao 等（2026）的二冲程燃烧模型在 Intel Core i5-13400 处理器上�
 结论第 3 点 · DOI 10.1177/14680874251364576
 
 [录用稿](https://zenodo.org/records/24920876)
+
+---
+
+[网页版](https://weiyang-shao.github.io/papers/swirl.zh.html) · [English](https://weiyang-shao.github.io/papers/swirl.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/swirl.json)
+
+[AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/swirl.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)

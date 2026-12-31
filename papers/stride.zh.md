@@ -1,6 +1,7 @@
-# Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems
+# 融合物理信息的混合数字孪生与船舶推进系统多源退化解耦
 
-融合物理信息的混合数字孪生与船舶推进系统多源退化解耦
+原刊题名  
+Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems
 
 Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu
 
@@ -45,3 +46,9 @@ Shao 等（2026）在实时测试平台上完成一次 STRIDE 两阶段反演计
 第 4.2、4.4 节及表 3 · DOI 10.1016/j.enconman.2026.121589
 
 [补充方法简报](https://zenodo.org/records/24923019)
+
+---
+
+[网页版](https://weiyang-shao.github.io/papers/stride.zh.html) · [English](https://weiyang-shao.github.io/papers/stride.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/stride.json)
+
+[AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/stride.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)

@@ -1,0 +1,132 @@
+{
+  "id": "swirl",
+  "type": "journal_article",
+  "doi": "10.1177/14680874251364576",
+  "doi_url": "https://doi.org/10.1177/14680874251364576",
+  "doi_status": "registered",
+  "metadata_checked": "2026-12-31",
+  "title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Weiyang Shao",
+      "position": 1,
+      "orcid": "https://orcid.org/0009-0004-2660-0124"
+    },
+    {
+      "name": "Long Liu",
+      "position": 2
+    },
+    {
+      "name": "Qian Xia",
+      "position": 3
+    },
+    {
+      "name": "Yuchao Li",
+      "position": 4
+    },
+    {
+      "name": "Dai Liu",
+      "position": 5
+    }
+  ],
+  "author_position": 1,
+  "year": 2026,
+  "journal": "International Journal of Engine Research",
+  "volume": "27",
+  "issue": "3",
+  "pages": "323-336",
+  "article_number": null,
+  "citation_key": "Shao2026Swirl",
+  "topics": [
+    {
+      "slug": "digital-twin",
+      "name": "Digital twins"
+    },
+    {
+      "slug": "optimization",
+      "name": "Intelligent optimization"
+    },
+    {
+      "slug": "combustion",
+      "name": "Combustion modeling"
+    },
+    {
+      "slug": "calibration",
+      "name": "Model calibration"
+    },
+    {
+      "slug": "spray",
+      "name": "Fuel spray"
+    }
+  ],
+  "methods": [
+    "Two-stroke diesel engines",
+    "Quasi-dimensional modeling",
+    "Genetic algorithms",
+    "Spray impingement",
+    "Computational fluid dynamics"
+  ],
+  "acronyms": [
+    "QD",
+    "CFD",
+    "GA",
+    "IJER"
+  ],
+  "question": "How does cylinder swirl change the path of a fuel spray?",
+  "summary": "At 75% and 100% load, a two-stroke engine model predicted spray-wall impingement timing within 0.5% of the CFD reference.",
+  "overview": "A digital twin of a large two-stroke marine diesel engine needs to track when fuel sprays reach the cylinder liner. We developed a phenomenological combustion model that follows the momentum transferred to the sprays by swirling air. Each spray is divided into zones to capture the different paths of the droplets. The model links droplet motion to fuel evaporation, ignition and heat release. We checked spray shape against optical chamber measurements and compared impingement timing with computational fluid dynamics simulations. One engine cycle took 0.2 seconds to simulate on the test processor. A reduced model is useful when it preserves the event that matters for the application. Here the event is first contact between the spray and the cylinder wall. A genetic algorithm calibrates the combustion model, and CFD provides an independent comparison for wall impact.",
+  "content_type": "An original English research guide with findings and source locations.",
+  "scope": "The wall-impingement comparison uses a three-dimensional flow simulation as the reference at 75% and 100% load.",
+  "evidence": [
+    {
+      "id": "swirl-1",
+      "label": "Spray impingement",
+      "finding": "Shao et al. (2026) reported absolute relative differences of 0.49% at 75% load and 0.14% at full load between quasi-dimensional and CFD estimates of spray-wall impingement timing.",
+      "scope": "The wall-impingement comparison uses a three-dimensional flow simulation as the reference at 75% and 100% load.",
+      "locator": "Table 4",
+      "source_doi": "10.1177/14680874251364576",
+      "source_type": "journal_article",
+      "section_path": "papers/swirl.html#swirl-1"
+    },
+    {
+      "id": "swirl-2",
+      "label": "Simulation cost",
+      "finding": "Shao et al. (2026) reported a computation time of 0.2 seconds per simulated engine cycle for their two-stroke combustion model on an Intel Core i5-13400 processor.",
+      "scope": "The 0.2 seconds corresponds to one simulated engine cycle on the reported processor.",
+      "locator": "Conclusions, point 3",
+      "source_doi": "10.1177/14680874251364576",
+      "source_type": "journal_article",
+      "section_path": "papers/swirl.html#swirl-2"
+    }
+  ],
+  "site_paths": {
+    "en": "papers/swirl.html",
+    "zh": "papers/swirl.zh.html",
+    "record": "api/v1/en/papers/swirl.json",
+    "bibtex": "bib/swirl.bib",
+    "ris": "bib/swirl.ris"
+  },
+  "references": {
+    "crossref": "https://api.crossref.org/works/10.1177/14680874251364576",
+    "openalex": "https://openalex.org/W4415341952"
+  },
+  "related_resources": [
+    {
+      "kind": "accepted_manuscript",
+      "relation": "version_of",
+      "article_doi": "10.1177/14680874251364576",
+      "url": "https://zenodo.org/records/24920876",
+      "display_label": "Accepted manuscript"
+    }
+  ],
+  "related_ids": [
+    "dual-injection",
+    "adaptive-twin"
+  ],
+  "first_online": "2025-10-18",
+  "issue_date": "2026-03",
+  "display_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "display_language": "en",
+  "page": "https://weiyang-shao.github.io/papers/swirl.html"
+}

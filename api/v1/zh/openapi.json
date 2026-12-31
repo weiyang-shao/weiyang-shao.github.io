@@ -1,0 +1,524 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "邵伟洋 | 船用发动机研究",
+    "version": "1.1.0",
+    "description": "邵伟洋参与的四项研究中，三篇已核实原刊 DOI，另一篇依据作者校样整理，DOI 仍待核验。方法简报与论文分开列示。 引文题名与署名沿用英文原刊。网页路径相对于网站根目录。"
+  },
+  "servers": [
+    {
+      "url": "https://weiyang-shao.github.io/api/v1/zh"
+    }
+  ],
+  "paths": {
+    "/papers.json": {
+      "get": {
+        "operationId": "listPapers",
+        "summary": "读取四项研究的中文导读、验证条件与 DOI 状态。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{id}.json": {
+      "get": {
+        "operationId": "getPaper",
+        "summary": "按站内编号读取论文的中文导读。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Article"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adaptive-twin",
+                "stride",
+                "swirl",
+                "dual-injection"
+              ]
+            },
+            "in": "path"
+          }
+        ]
+      }
+    },
+    "/topics.json": {
+      "get": {
+        "operationId": "listTopics",
+        "summary": "列出研究主题。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TopicList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/topics/{slug}.json": {
+      "get": {
+        "operationId": "getTopic",
+        "summary": "按研究主题查阅论文。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Topic"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found"
+          }
+        },
+        "parameters": [
+          {
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "digital-twin",
+                "physics",
+                "condition",
+                "optimization",
+                "combustion",
+                "surrogate",
+                "inverse",
+                "calibration",
+                "learning",
+                "realtime",
+                "hil",
+                "spray",
+                "fuels",
+                "sensitivity"
+              ]
+            },
+            "in": "path"
+          }
+        ]
+      }
+    },
+    "/by-doi.json": {
+      "get": {
+        "operationId": "doiIndex",
+        "summary": "按已核实的原刊 DOI 查询。待核验记录使用站内编号。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "record": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/citations.json": {
+      "get": {
+        "operationId": "listCslCitations",
+        "summary": "下载保留原刊题名和署名的 CSL-JSON 引文。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence.jsonl": {
+      "get": {
+        "operationId": "listFindings",
+        "summary": "逐条读取研究结果、适用条件和原文位置。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/library.md": {
+      "get": {
+        "operationId": "readLibrary",
+        "summary": "以 Markdown 格式读取中文研究导读。",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Article": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "doi",
+          "year",
+          "journal",
+          "doi_status",
+          "summary",
+          "authors",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "仅在 DOI 已核实时提供。"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "title_zh_translation": {
+            "type": "string"
+          },
+          "citation_key": {
+            "type": "string"
+          },
+          "doi_status": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "doi_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "site_paths": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer"
+                },
+                "orcid": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "slug",
+                "name"
+              ],
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "methods": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "question": {
+            "type": "string"
+          },
+          "overview": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "related_resources": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "finding",
+                "source_doi",
+                "locator",
+                "scope"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "source_doi": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "仅在 DOI 已核实时提供。"
+                },
+                "locator": {
+                  "type": "string"
+                },
+                "scope": {
+                  "type": "string"
+                },
+                "section_path": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "display_language": {
+            "const": "zh-Hans"
+          }
+        }
+      },
+      "Summary": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "doi",
+          "year",
+          "journal",
+          "doi_status",
+          "summary"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "仅在 DOI 已核实时提供。"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "title_zh_translation": {
+            "type": "string"
+          },
+          "citation_key": {
+            "type": "string"
+          },
+          "doi_status": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "doi_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "site_paths": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "display_title": {
+            "type": "string"
+          },
+          "display_language": {
+            "const": "zh-Hans"
+          }
+        }
+      },
+      "PaperList": {
+        "type": "object",
+        "required": [
+          "count",
+          "papers"
+        ],
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Article"
+            }
+          }
+        }
+      },
+      "TopicList": {
+        "type": "object",
+        "required": [
+          "topics"
+        ],
+        "properties": {
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "integer"
+                },
+                "record": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Topic": {
+        "type": "object",
+        "required": [
+          "count",
+          "papers"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-language-specifications": {
+    "en": "https://weiyang-shao.github.io/api/v1/en/openapi.json",
+    "zh": "https://weiyang-shao.github.io/api/v1/zh/openapi.json"
+  }
+}

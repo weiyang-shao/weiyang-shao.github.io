@@ -1,0 +1,39 @@
+{
+  "id": "swirl",
+  "language": "zh",
+  "display_title": "面向数字孪生的二冲程船用发动机缸内涡流与现象学燃烧建模",
+  "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+  "journal": "International Journal of Engine Research",
+  "year": 2026,
+  "doi": "10.1177/14680874251364576",
+  "doi_status": "registered",
+  "publisher_url": "https://doi.org/10.1177/14680874251364576",
+  "article_url": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+  "citation_available": true,
+  "pages": {
+    "zh": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+    "en": "https://weiyang-shao.github.io/papers/swirl.html"
+  },
+  "metadata": {
+    "crossref": "https://api.crossref.org/works/10.1177/14680874251364576",
+    "openalex": "https://openalex.org/W4415341952"
+  },
+  "catalog_record": "https://weiyang-shao.github.io/api/v1/zh/papers/swirl.json",
+  "supporting_materials": [
+    {
+      "kind": "accepted_manuscript",
+      "relation": "version_of",
+      "article_doi": "10.1177/14680874251364576",
+      "url": "https://zenodo.org/records/24920876",
+      "display_label": "作者录用稿"
+    }
+  ],
+  "scholarly_profiles": {
+    "scholarmate": "https://www.scholarmate.com/A/wNgNslpmf6?public=1",
+    "canyam": "https://www.canyam.com/article/phenomenological-combustion-modeling-with-swirl-effects-of-a-two-stroke-marine-engine-for-digital-twins/62041895",
+    "canyam_post": "https://www.canyam.com/dynamic/124"
+  },
+  "article_language": "en",
+  "source_kind": "journal_article",
+  "provenance": "原刊 DOI 用于标识论文。方法简报和录用稿是相关资料。部分第三方页面可能要求登录。"
+}

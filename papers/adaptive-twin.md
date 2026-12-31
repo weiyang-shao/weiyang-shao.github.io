@@ -33,3 +33,9 @@ In the same 21 simulated cases, Liu et al. (2025) reported prediction errors bel
 Section 4.4 and Section 5 (3) · DOI 10.1016/j.enconman.2025.119995
 
 [Supplementary method note](https://zenodo.org/records/24922925)
+
+---
+
+[Web page](https://weiyang-shao.github.io/papers/adaptive-twin.html) · [中文](https://weiyang-shao.github.io/papers/adaptive-twin.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/adaptive-twin.json)
+
+[Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)
