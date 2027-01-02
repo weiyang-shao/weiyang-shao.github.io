@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数字孪生中的传感器选择与参数估计误差 | 邵伟洋</title>
+<meta name="description" content="用单信号剔除试验评估测量值对参数估计的作用。以船用柴油机为例，查看制动功率信号缺失前后循环喷油量估计误差的变化。">
+<link rel="canonical" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html">
+<link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html">
+<link rel="alternate" type="application/json" title="少一个传感器，哪些参数会估不准？" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json">
+<link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.md">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">
+<link rel="describedby" type="text/plain" href="../llms.zh.txt">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="少一个传感器，哪些参数会估不准？">
+<meta property="og:description" content="用单信号剔除试验评估测量值对参数估计的作用。以船用柴油机为例，查看制动功率信号缺失前后循环喷油量估计误差的变化。">
+<meta property="og:url" content="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html">
+<meta name="author" content="邵伟洋">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5faff">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
+<link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html","name":"少一个传感器，哪些参数会估不准？","inLanguage":"zh-Hans","description":"用单信号剔除试验评估测量值对参数估计的作用。以船用柴油机为例，查看制动功率信号缺失前后循环喷油量估计误差的变化。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"数字孪生"},{"@type":"Thing","name":"传感器选择"},{"@type":"Thing","name":"参数估计"}],"citation":["https://doi.org/10.1016/j.enconman.2026.121589"],"hasPart":[{"@type":"WebPageElement","name":"循环喷油量估计","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#stride-2"}]}</script>
+<script defer src="../assets/guides.js?v=d970d9edbc3c"></script>
+</head>
+<body id="top" class="method-page"><a class="skip" href="#main">跳至正文</a>
+<header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
+<path fill="#12375b" d="M2 28L13 12L21 22L35 3L51 26L43 27L34 15L23 31L13 21L9 27Z"/>
+<path fill="#166db5" d="M0 33C15 18 26 43 56 25C37 48 18 25 0 38Z"/>
+<path fill="#238caa" d="M3 42C22 31 27 51 49 36Q40 49 25 45Q11 40 3 45Z"/></svg><span>邵伟洋</span><span class="alt-name" lang="en">Weiyang Shao</span></a><div class="navset">
+<a class="nav-pub" href="../zh.html#papers">论文</a>
+<a class="guide-nav" href="../zh.html#guides" aria-current="location">方法专题</a>
+<a class="method-home-link" href="#data" aria-label="AI 数据与接口">AI &amp; API</a>
+<a class="language" href="sensor-sensitivity.html" lang="en">English</a></div></nav></header>
+<main id="main">
+<div class="method-hero"><div class="wrap">
+<div class="method-path"><a href="../zh.html">邵伟洋</a><span aria-hidden="true">/</span><a href="../zh.html#guides">研究方法专题</a></div>
+<div class="method-top"><div><div class="method-label">传感器敏感性</div>
+<h1>少一个传感器，哪些参数会估不准？</h1><p class="method-answer">逐一移除测量信号，再分别计算各参数的估计误差，就能看出哪项估计受影响最大。在一组船用柴油机试验中，去掉制动功率信号后，循环喷油量的估计误差约为原来的 2.43 倍。</p>
+<div class="method-quick"><a href="#evidence">查看结果 ↓</a><a href="#papers">查看原刊</a></div></div>
+<figure class="method-figure" aria-labelledby="diagram-title"><div class="method-figtitle" id="diagram-title">循环喷油量估计的均方根误差</div><div class="method-metric"><span>保留制动功率信号</span><b>1.77 mg/cyc</b></div><div class="method-track" aria-hidden="true"><i style="width:35.4%"></i></div><div class="method-metric second"><span>移除制动功率信号</span><b>4.30 mg/cyc</b></div><div class="method-track second" aria-hidden="true"><i style="width:86%"></i></div><figcaption>两次比较的参数和误差指标相同，条形从零开始。</figcaption></figure></div></div></div>
+<div class="wrap method-body"><div class="method-text">
+<section id="reason"><h2>同一项测量对不同参数的作用可能不同</h2><p>两路信号即使变化趋势相近，也可能分别携带不同的信息。判断一项测量能否省去，要看它对区分待估参数的变化有多大帮助。</p><p>以功率变化为例，喷入的燃油减少和进入气缸的空气减少都可能导致功率下降。剩余传感器或许仍能反映设备的整体运行状态，但对每个循环喷入多少燃油的约束可能减弱。</p></section>
+<section id="case"><h2>比较移除一项信号前后的误差</h2><p>STRIDE 研究以原传感器组合为基准，逐一去掉输入信号，比较各参数的估计结果。对于循环喷油量，前后两次比较使用相同的物理量和误差指标，即以毫克每循环表示的均方根误差。</p></section>
+<section id="evidence"><h2>原刊结果</h2>
+<div class="method-result" id="stride-2"><h3>循环喷油量估计</h3><p>保留制动功率信号时，循环喷油量估计的均方根误差为 1.77 mg/cyc。去掉这一信号后，误差升至 4.30 mg/cyc。</p>
+<p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-2">第 5.5 节、表 A.6</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json">证据 JSON</a></p></div>
+<div class="method-calc"><h3>根据原刊数值计算</h3><p>用论文给出的舍入值计算，4.30 除以 1.77 约为 2.43。这个倍数描述的是估计误差的变化，不能据此推断实际油耗增加。</p></div></section>
+<section id="transfer"><h2>怎样评估一组传感器</h2><ol><li>先明确工程决策需要估计哪个参数，并为它选定可核对的参考值。</li><li>固定验证工况和误差指标，每次只去掉一路信号，分别重算各个参数的误差。</li><li>同时检查绝对误差和前后比值。基准误差很小时，较小的绝对变化也可能带来很大的比值。</li></ol>
+<div class="method-limit"><h3>证据适用范围</h3><p>该比较反映文中工况下单一输入缺失的影响。信号偏置、多路信号同时缺失以及其他设备都需要另做验证。这个结果不足以确定最佳传感器布局。</p></div></section>
+<section id="papers"><h2>原刊论文</h2><p class="method-sub">本专题为原创解读。引用研究结果时，请按相应原刊记录核对出处。专题中的派生比值根据发表数值计算。</p>
+<div class="method-cite" id="ref-stride">
+<h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems</a></h3>
+<p class="method-meta" lang="en">Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu<br>Energy Conversion and Management 363, 121589 (2026)</p><p class="method-meta">DOI 10.1016/j.enconman.2026.121589</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">原刊文章 ↗</a><a href="https://weiyang-shao.github.io/papers/stride.zh.html">论文导读</a><a href="https://weiyang-shao.github.io/bib/stride.bib" download>BibTeX</a><a href="https://weiyang-shao.github.io/bib/stride.ris" download>RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json">引文 JSON</a></div></div></section>
+<section class="method-api" id="data"><h2>AI 与读者可用的研究数据</h2>
+<p>只读记录包含问题、研究结果、单位、适用条件与原刊链接。无需登录或密钥。</p>
+<div class="method-get"><span>GET</span><code id="method-endpoint">https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json</code></div>
+<div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json">打开 JSON</a><button id="method-copy" hidden type="button">复制地址</button><a href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/guides.json">全部专题</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">OpenAPI</a></div>
+<div id="method-feedback" role="status" aria-live="polite"></div></section>
+</div><aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#reason">问题背景</a><a href="#case">研究案例</a><a href="#evidence">原刊结果</a><a href="#transfer">方法应用</a><a href="#papers">原刊论文</a><a href="#data">数据与接口</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
+<section class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="method-cards"><article class="method-card"><div class="method-tag"><span>参数可辨识性</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/parameter-identifiability.zh.html">多种参数变化都能解释同一组测量值，怎样区分它们？</a></h3><p>改变观测工况后，如何区分换气与喷油对同一组信号的影响？</p></article><article class="method-card"><div class="method-tag"><span>模型更新</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/model-updating.zh.html">模型输出拟合得好，反推的参数就一定准吗？</a></h3><p>用 21 个已知参数变化量的模拟工况，分别核验反演参数与重构输出。</p></article></div></div></section>
+</main><footer><div class="wrap"><span>邵伟洋 <i></i> 哈尔滨工程大学</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
+</body></html>

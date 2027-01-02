@@ -1,0 +1,169 @@
+{
+  "kind": "method_guide",
+  "id": "parameter-identifiability",
+  "language": "zh",
+  "updated": "2027-01-02",
+  "topic": "参数可辨识性",
+  "topic_ids": [
+    "digital-twin",
+    "inverse",
+    "physics",
+    "hil"
+  ],
+  "keywords": [
+    "数字孪生",
+    "参数可辨识性",
+    "逆问题",
+    "多源退化",
+    "吉洪诺夫正则化"
+  ],
+  "question": "多种参数变化都能解释同一组测量值，怎样区分它们？",
+  "answer": "可以增加一个能拉开各参数影响差异的观测工况。先在其中一种影响减弱时估计其余参数，再把这组估计用于约束原工况下的反演。",
+  "reasoning": {
+    "heading": "为什么单一工况会出现多种解释",
+    "paragraphs": [
+      "轴功率下降可能来自换气过程变化、喷油变化，也可能来自两者叠加。如果两个参数对各个测量值的影响方向接近，多组参数就可能拟合同一组观测数据。仅靠降低拟合误差很难排除其他解释。",
+      "Liu 等在较早的研究中利用五项输出偏差估计三个执行器参数的偏移。后续的 STRIDE 研究进一步考察了多种退化同时出现时，改变观测工况能提供哪些额外信息。"
+    ]
+  },
+  "case_study": {
+    "heading": "第二种工况增加了哪些信息",
+    "text": "研究采用一台 16 缸船用柴油机的数字孪生模型。目标缸短时断油后，研究人员先利用换气响应估计四个换气参数。恢复喷油后，第二阶段通过吉洪诺夫正则化引入第一阶段的估计结果，约束喷油正时与循环喷油量的反演。"
+  },
+  "findings": [
+    {
+      "id": "stride-1",
+      "label": "参数估计精度",
+      "statement": "在 100 个验证工况中，喷油正时的均方根误差为 0.011 °CA，循环喷油量的均方根误差为 1.771 mg/cyc。",
+      "scope": "该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。",
+      "source_location": "第 5.4 节、表 A.5",
+      "paper_id": "stride",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+      "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "metrics": [
+        {
+          "finding": "stride-1",
+          "quantity": "injection_timing_rmse",
+          "value": 0.011,
+          "unit": "°CA",
+          "conditions": "100 validation cases"
+        },
+        {
+          "finding": "stride-1",
+          "quantity": "injected_fuel_mass_rmse",
+          "value": 1.771,
+          "unit": "mg/cyc",
+          "conditions": "100 validation cases"
+        }
+      ]
+    },
+    {
+      "id": "stride-3",
+      "label": "反演计算耗时",
+      "statement": "在硬件在环平台上，一次两阶段反演计算约需 15 ms。建立稳态工况和切换喷油状态还需要额外时间。",
+      "scope": "约 15 毫秒对应测试平台的反演计算耗时，实际建立稳态工况和切换喷油还需要时间。",
+      "source_location": "第 4.2、4.4 节及表 3",
+      "paper_id": "stride",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-3.json",
+      "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-3",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "metrics": [
+        {
+          "finding": "stride-3",
+          "quantity": "two_stage_computation_time",
+          "value": 15,
+          "unit": "ms",
+          "conditions": "approximate, computation only"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "application": {
+    "heading": "怎样判断另一套系统是否适合这种方法",
+    "steps": [
+      "找出在正常运行时会引起相似测量变化的两组参数。",
+      "从经过验证的工况中，选择能改变两组参数相对影响的工况。比较两种工况下各个测量值的响应。",
+      "用已知偏移量核对反演结果，并检查第一阶段的估计误差是否传递到了第二阶段。"
+    ]
+  },
+  "limitations": "验证范围限于文中的推进系统模型和测试工况。结果没有证明所有参数组合的解都唯一。其他设备需要单独评估参数敏感性和试验条件的安全性。",
+  "references": [
+    {
+      "paper_id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "authors": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "publication_year": 2026,
+      "volume": "363",
+      "issue": null,
+      "pages_or_article_number": "121589",
+      "first_online": null,
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "paper_page": "https://weiyang-shao.github.io/papers/stride.zh.html",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris"
+    },
+    {
+      "paper_id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "authors": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "publication_year": 2025,
+      "volume": "341",
+      "issue": null,
+      "pages_or_article_number": "119995",
+      "first_online": null,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "paper_page": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris"
+    }
+  ],
+  "citation_policy": "本专题为原创解读。引用研究结果时，请按相应原刊记录核对出处。专题中的派生比值根据发表数值计算。",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+    "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+    "markdown": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.md",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json",
+    "other_language_page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+  },
+  "related_guides": [
+    {
+      "id": "model-updating",
+      "question": "模型输出拟合得好，反推的参数就一定准吗？",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "question": "少一个传感器，哪些参数会估不准？",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json"
+    }
+  ]
+}

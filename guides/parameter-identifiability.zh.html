@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数字孪生中的参数可辨识性与多源退化解耦 | 邵伟洋</title>
+<meta name="description" content="当几种参数变化引起相似的测量结果时，如何利用第二种工况改善参数辨识？用船舶推进系统的两阶段反演说明原理、精度和适用条件。">
+<link rel="canonical" href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html">
+<link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html">
+<link rel="alternate" type="application/json" title="多种参数变化都能解释同一组测量值，怎样区分它们？" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json">
+<link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.md">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">
+<link rel="describedby" type="text/plain" href="../llms.zh.txt">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="多种参数变化都能解释同一组测量值，怎样区分它们？">
+<meta property="og:description" content="当几种参数变化引起相似的测量结果时，如何利用第二种工况改善参数辨识？用船舶推进系统的两阶段反演说明原理、精度和适用条件。">
+<meta property="og:url" content="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html">
+<meta name="author" content="邵伟洋">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5faff">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
+<link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html","name":"多种参数变化都能解释同一组测量值，怎样区分它们？","inLanguage":"zh-Hans","description":"当几种参数变化引起相似的测量结果时，如何利用第二种工况改善参数辨识？用船舶推进系统的两阶段反演说明原理、精度和适用条件。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"数字孪生"},{"@type":"Thing","name":"参数可辨识性"},{"@type":"Thing","name":"逆问题"}],"citation":["https://doi.org/10.1016/j.enconman.2026.121589","https://doi.org/10.1016/j.enconman.2025.119995"],"hasPart":[{"@type":"WebPageElement","name":"参数估计精度","url":"https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html#stride-1"},{"@type":"WebPageElement","name":"反演计算耗时","url":"https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html#stride-3"}]}</script>
+<script defer src="../assets/guides.js?v=d970d9edbc3c"></script>
+</head>
+<body id="top" class="method-page"><a class="skip" href="#main">跳至正文</a>
+<header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
+<path fill="#12375b" d="M2 28L13 12L21 22L35 3L51 26L43 27L34 15L23 31L13 21L9 27Z"/>
+<path fill="#166db5" d="M0 33C15 18 26 43 56 25C37 48 18 25 0 38Z"/>
+<path fill="#238caa" d="M3 42C22 31 27 51 49 36Q40 49 25 45Q11 40 3 45Z"/></svg><span>邵伟洋</span><span class="alt-name" lang="en">Weiyang Shao</span></a><div class="navset">
+<a class="nav-pub" href="../zh.html#papers">论文</a>
+<a class="guide-nav" href="../zh.html#guides" aria-current="location">方法专题</a>
+<a class="method-home-link" href="#data" aria-label="AI 数据与接口">AI &amp; API</a>
+<a class="language" href="parameter-identifiability.html" lang="en">English</a></div></nav></header>
+<main id="main">
+<div class="method-hero"><div class="wrap">
+<div class="method-path"><a href="../zh.html">邵伟洋</a><span aria-hidden="true">/</span><a href="../zh.html#guides">研究方法专题</a></div>
+<div class="method-top"><div><div class="method-label">参数可辨识性</div>
+<h1>多种参数变化都能解释同一组测量值，怎样区分它们？</h1><p class="method-answer">可以增加一个能拉开各参数影响差异的观测工况。先在其中一种影响减弱时估计其余参数，再把这组估计用于约束原工况下的反演。</p>
+<div class="method-quick"><a href="#evidence">查看结果 ↓</a><a href="#papers">查看原刊</a></div></div>
+<figure class="method-figure" aria-labelledby="diagram-title"><div class="method-figtitle" id="diagram-title">两阶段参数估计</div><div class="method-node"><span aria-hidden="true">01</span><div><small>目标缸断油</small><b>估计换气参数</b></div></div>
+  <span class="method-pointer" aria-hidden="true">↓</span><div class="method-node tint"><span aria-hidden="true">02</span><div><small>恢复喷油</small><b>估计喷油参数</b></div></div><figcaption>第一阶段的估计结果为第二阶段提供约束。</figcaption></figure></div></div></div>
+<div class="wrap method-body"><div class="method-text">
+<section id="reason"><h2>为什么单一工况会出现多种解释</h2><p>轴功率下降可能来自换气过程变化、喷油变化，也可能来自两者叠加。如果两个参数对各个测量值的影响方向接近，多组参数就可能拟合同一组观测数据。仅靠降低拟合误差很难排除其他解释。</p><p>Liu 等在较早的研究中利用五项输出偏差估计三个执行器参数的偏移。后续的 STRIDE 研究进一步考察了多种退化同时出现时，改变观测工况能提供哪些额外信息。</p></section>
+<section id="case"><h2>第二种工况增加了哪些信息</h2><p>研究采用一台 16 缸船用柴油机的数字孪生模型。目标缸短时断油后，研究人员先利用换气响应估计四个换气参数。恢复喷油后，第二阶段通过吉洪诺夫正则化引入第一阶段的估计结果，约束喷油正时与循环喷油量的反演。</p></section>
+<section id="evidence"><h2>原刊结果</h2>
+<div class="method-result" id="stride-1"><h3>参数估计精度</h3><p>在 100 个验证工况中，喷油正时的均方根误差为 0.011 °CA，循环喷油量的均方根误差为 1.771 mg/cyc。</p>
+<p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-1">第 5.4 节、表 A.5</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json">证据 JSON</a></p></div>
+<div class="method-result" id="stride-3"><h3>反演计算耗时</h3><p>在硬件在环平台上，一次两阶段反演计算约需 15 ms。建立稳态工况和切换喷油状态还需要额外时间。</p>
+<p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-3">第 4.2、4.4 节及表 3</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-3.json">证据 JSON</a></p></div></section>
+<section id="transfer"><h2>怎样判断另一套系统是否适合这种方法</h2><ol><li>找出在正常运行时会引起相似测量变化的两组参数。</li><li>从经过验证的工况中，选择能改变两组参数相对影响的工况。比较两种工况下各个测量值的响应。</li><li>用已知偏移量核对反演结果，并检查第一阶段的估计误差是否传递到了第二阶段。</li></ol>
+<div class="method-limit"><h3>证据适用范围</h3><p>验证范围限于文中的推进系统模型和测试工况。结果没有证明所有参数组合的解都唯一。其他设备需要单独评估参数敏感性和试验条件的安全性。</p></div></section>
+<section id="papers"><h2>原刊论文</h2><p class="method-sub">本专题为原创解读。引用研究结果时，请按相应原刊记录核对出处。专题中的派生比值根据发表数值计算。</p>
+<div class="method-cite" id="ref-stride">
+<h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems</a></h3>
+<p class="method-meta" lang="en">Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu<br>Energy Conversion and Management 363, 121589 (2026)</p><p class="method-meta">DOI 10.1016/j.enconman.2026.121589</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">原刊文章 ↗</a><a href="https://weiyang-shao.github.io/papers/stride.zh.html">论文导读</a><a href="https://weiyang-shao.github.io/bib/stride.bib" download>BibTeX</a><a href="https://weiyang-shao.github.io/bib/stride.ris" download>RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json">引文 JSON</a></div></div><div class="method-cite" id="ref-adaptive-twin">
+<h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Intelligent self-adaption of marine engine degradation based on a digital-twin model</a></h3>
+<p class="method-meta" lang="en">Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang<br>Energy Conversion and Management 341, 119995 (2025)</p><p class="method-meta">DOI 10.1016/j.enconman.2025.119995</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">原刊文章 ↗</a><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html">论文导读</a><a href="https://weiyang-shao.github.io/bib/adaptive-twin.bib" download>BibTeX</a><a href="https://weiyang-shao.github.io/bib/adaptive-twin.ris" download>RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json">引文 JSON</a></div></div></section>
+<section class="method-api" id="data"><h2>AI 与读者可用的研究数据</h2>
+<p>只读记录包含问题、研究结果、单位、适用条件与原刊链接。无需登录或密钥。</p>
+<div class="method-get"><span>GET</span><code id="method-endpoint">https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json</code></div>
+<div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json">打开 JSON</a><button id="method-copy" hidden type="button">复制地址</button><a href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/guides.json">全部专题</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">OpenAPI</a></div>
+<div id="method-feedback" role="status" aria-live="polite"></div></section>
+</div><aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#reason">问题背景</a><a href="#case">研究案例</a><a href="#evidence">原刊结果</a><a href="#transfer">方法应用</a><a href="#papers">原刊论文</a><a href="#data">数据与接口</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
+<section class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="method-cards"><article class="method-card"><div class="method-tag"><span>模型更新</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/model-updating.zh.html">模型输出拟合得好，反推的参数就一定准吗？</a></h3><p>用 21 个已知参数变化量的模拟工况，分别核验反演参数与重构输出。</p></article><article class="method-card"><div class="method-tag"><span>传感器敏感性</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/sensor-sensitivity.zh.html">少一个传感器，哪些参数会估不准？</a></h3><p>移除一路信号，循环喷油量估计的均方根误差从 1.77 升至 4.30 mg/cyc。</p></article></div></div></section>
+</main><footer><div class="wrap"><span>邵伟洋 <i></i> 哈尔滨工程大学</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
+</body></html>

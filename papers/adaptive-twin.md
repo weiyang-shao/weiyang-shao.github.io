@@ -39,3 +39,8 @@ Section 4.4 and Section 5 (3) · DOI 10.1016/j.enconman.2025.119995
 [Web page](https://weiyang-shao.github.io/papers/adaptive-twin.html) · [中文](https://weiyang-shao.github.io/papers/adaptive-twin.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/adaptive-twin.json)
 
 [Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/adaptive-twin.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)
+
+## Related methods
+
+- [How can a digital twin distinguish parameter changes with similar effects?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
+- [Does an accurate output fit imply accurate parameter estimates?](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json)

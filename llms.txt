@@ -34,3 +34,8 @@
 - [Papers with verified journal DOIs](https://weiyang-shao.github.io/api/ai/v1/en/verified.json)
 - [English API guide](https://weiyang-shao.github.io/api/ai/v1/en/guide.md)
 - [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/openapi.json)
+
+## Method guides · 方法专题
+
+- [English](https://weiyang-shao.github.io/#guides) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)
+- [中文](https://weiyang-shao.github.io/zh.html#guides) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)

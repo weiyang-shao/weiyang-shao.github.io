@@ -170,3 +170,12 @@ Author proof, Section 5 and Figure 10
 [Web page](https://weiyang-shao.github.io/) · [中文](https://weiyang-shao.github.io/zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers.json)
 
 [Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/collection.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)
+
+## Methods and evidence
+
+- [How can a digital twin distinguish parameter changes with similar effects?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
+- [Which parameter estimates suffer when one sensor is unavailable?](https://weiyang-shao.github.io/guides/sensor-sensitivity.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json)
+- [Does an accurate output fit imply accurate parameter estimates?](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json)
+- [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)
+
+- [Read all method guides](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)

@@ -52,3 +52,8 @@ Shao 等（2026）在实时测试平台上完成一次 STRIDE 两阶段反演计
 [网页版](https://weiyang-shao.github.io/papers/stride.zh.html) · [English](https://weiyang-shao.github.io/papers/stride.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/stride.json)
 
 [AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/stride.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)
+
+## 相关方法专题
+
+- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
+- [少一个传感器，哪些参数会估不准？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)

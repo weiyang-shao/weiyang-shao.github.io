@@ -2,8 +2,8 @@
   "openapi": "3.1.1",
   "info": {
     "title": "Weiyang Shao | Research data for AI",
-    "version": "1.0.0",
-    "description": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here. Read-only static files. Choose an exact path. No tokens or arbitrary query endpoint are needed."
+    "version": "1.1.0",
+    "description": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers. Public read-only GET endpoints. Use an exact path. The guides contain findings, limitations and links to the original journal articles."
   },
   "servers": [
     {
@@ -543,6 +543,65 @@
               ]
             },
             "example": "github-pages"
+          }
+        ]
+      }
+    },
+    "/guides.json": {
+      "get": {
+        "operationId": "list_method_guides",
+        "summary": "Read four method guides and their journal references.",
+        "responses": {
+          "200": {
+            "description": "Original research commentary and bibliographic references",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MethodGuides"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown static path"
+          }
+        }
+      }
+    },
+    "/guides/{guide}.json": {
+      "get": {
+        "operationId": "get_method_guide",
+        "summary": "Read one method guide with its evidence and limitations.",
+        "responses": {
+          "200": {
+            "description": "Original research commentary and bibliographic references",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MethodGuide"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown static path"
+          }
+        },
+        "parameters": [
+          {
+            "name": "guide",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "parameter-identifiability",
+                "sensor-sensitivity",
+                "model-updating",
+                "event-time-validation"
+              ]
+            },
+            "example": "sensor-sensitivity"
           }
         ]
       }
@@ -1230,6 +1289,67 @@
           },
           "profile": {
             "$ref": "#/components/schemas/Profile"
+          },
+          "method_guides": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "parameter-identifiability",
+                    "sensor-sensitivity",
+                    "model-updating",
+                    "event-time-validation"
+                  ]
+                },
+                "topic": {
+                  "type": "string"
+                },
+                "question": {
+                  "type": "string"
+                },
+                "answer": {
+                  "type": "string"
+                },
+                "paper_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "adaptive-twin",
+                      "stride",
+                      "swirl"
+                    ]
+                  }
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "page": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "api_url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "id",
+                "topic",
+                "question",
+                "answer",
+                "paper_ids",
+                "evidence_ids",
+                "page",
+                "api_url"
+              ]
+            }
           }
         },
         "required": [
@@ -1262,6 +1382,12 @@
             "type": "array",
             "items": {
               "type": "object"
+            }
+          },
+          "method_guides": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MethodGuide"
             }
           }
         },
@@ -1379,6 +1505,520 @@
         },
         "required": [
           "topics"
+        ]
+      },
+      "GuideMetric": {
+        "type": "object",
+        "properties": {
+          "finding": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "string"
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "less_than"
+            ]
+          },
+          "load_percent": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "finding",
+          "quantity",
+          "value",
+          "unit",
+          "conditions"
+        ]
+      },
+      "GuideReference": {
+        "type": "object",
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl"
+            ]
+          },
+          "original_title": {
+            "type": "string"
+          },
+          "journal": {
+            "type": "string"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "publication_year": {
+            "type": "integer"
+          },
+          "volume": {
+            "type": "string"
+          },
+          "issue": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pages_or_article_number": {
+            "type": "string"
+          },
+          "first_online": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi": {
+            "type": "string"
+          },
+          "doi_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "paper_page": {
+            "type": "string",
+            "format": "uri"
+          },
+          "citation_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "bibtex_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "ris_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "paper_id",
+          "original_title",
+          "journal",
+          "authors",
+          "publication_year",
+          "volume",
+          "issue",
+          "pages_or_article_number",
+          "first_online",
+          "doi",
+          "doi_url",
+          "paper_page",
+          "citation_url",
+          "bibtex_url",
+          "ris_url"
+        ]
+      },
+      "GuideFinding": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "source_location": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl"
+            ]
+          },
+          "doi": {
+            "type": "string"
+          },
+          "doi_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "evidence_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_note": {
+            "type": "string",
+            "format": "uri"
+          },
+          "citation_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideMetric"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "statement",
+          "scope",
+          "source_location",
+          "paper_id",
+          "doi",
+          "doi_url",
+          "evidence_url",
+          "source_note",
+          "citation_url",
+          "metrics"
+        ]
+      },
+      "GuideCalculation": {
+        "type": "object",
+        "properties": {
+          "quantity": {
+            "type": "string"
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "expression": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "quantity",
+          "value",
+          "unit",
+          "expression",
+          "source_id",
+          "kind",
+          "interpretation"
+        ]
+      },
+      "MethodGuide": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "method_guide"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "enum": [
+              "parameter-identifiability",
+              "sensor-sensitivity",
+              "model-updating",
+              "event-time-validation"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "zh"
+            ]
+          },
+          "updated": {
+            "type": "string",
+            "format": "date"
+          },
+          "topic": {
+            "type": "string"
+          },
+          "topic_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "question": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          },
+          "reasoning": {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "type": "string"
+              },
+              "paragraphs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "heading",
+              "paragraphs"
+            ]
+          },
+          "case_study": {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "heading",
+              "text"
+            ]
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideFinding"
+            }
+          },
+          "derived": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideCalculation"
+            }
+          },
+          "application": {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "type": "string"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "heading",
+              "steps"
+            ]
+          },
+          "limitations": {
+            "type": "string"
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideReference"
+            }
+          },
+          "citation_policy": {
+            "type": "string"
+          },
+          "links": {
+            "type": "object",
+            "properties": {
+              "self": {
+                "type": "string",
+                "format": "uri"
+              },
+              "page": {
+                "type": "string",
+                "format": "uri"
+              },
+              "markdown": {
+                "type": "string",
+                "format": "uri"
+              },
+              "other_language": {
+                "type": "string",
+                "format": "uri"
+              },
+              "other_language_page": {
+                "type": "string",
+                "format": "uri"
+              },
+              "guides": {
+                "type": "string",
+                "format": "uri"
+              },
+              "openapi": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "self",
+              "page",
+              "markdown",
+              "other_language",
+              "other_language_page",
+              "guides",
+              "openapi"
+            ]
+          },
+          "related_guides": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "parameter-identifiability",
+                    "sensor-sensitivity",
+                    "model-updating",
+                    "event-time-validation"
+                  ]
+                },
+                "question": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "api_url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "id",
+                "question",
+                "page",
+                "api_url"
+              ]
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "id",
+          "language",
+          "updated",
+          "topic",
+          "topic_ids",
+          "keywords",
+          "question",
+          "answer",
+          "reasoning",
+          "case_study",
+          "findings",
+          "derived",
+          "application",
+          "limitations",
+          "references",
+          "citation_policy",
+          "links",
+          "related_guides"
+        ]
+      },
+      "MethodGuides": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "method_guide_collection"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "zh"
+            ]
+          },
+          "updated": {
+            "type": "string",
+            "format": "date"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "guides": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MethodGuide"
+            }
+          },
+          "links": {
+            "type": "object",
+            "properties": {
+              "self": {
+                "type": "string",
+                "format": "uri"
+              },
+              "other_language": {
+                "type": "string",
+                "format": "uri"
+              },
+              "openapi": {
+                "type": "string",
+                "format": "uri"
+              },
+              "home": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "self",
+              "other_language",
+              "openapi",
+              "home"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "language",
+          "updated",
+          "count",
+          "guides",
+          "links"
         ]
       }
     }

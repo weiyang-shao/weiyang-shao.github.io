@@ -1,6 +1,6 @@
 {
   "api_version": "1.0",
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-02",
   "language": "zh",
   "profile": {
     "language": "zh",
@@ -38,12 +38,13 @@
     "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/zh/verified.json",
     "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。"
   },
-  "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。",
+  "scope": "本站收录四篇论文记录和四个原创方法专题。三篇论文已核实原刊 DOI，另一篇依据作者校样整理，暂不提供正式引文。方法专题只引用三篇已核实的论文。",
   "counts": {
     "papers": 4,
     "verified_dois": 3,
     "findings": 9,
-    "topics": 14
+    "topics": 14,
+    "method_guides": 4
   },
   "method": "GET",
   "authentication": "none",
@@ -59,7 +60,8 @@
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
     "collection": "https://weiyang-shao.github.io/api/ai/v1/zh/collection.json",
     "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
-    "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json"
+    "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json"
   },
   "papers": [
     {
@@ -303,6 +305,68 @@
       "verified_paper_ids": [
         "stride"
       ]
+    }
+  ],
+  "method_guides": [
+    {
+      "id": "parameter-identifiability",
+      "topic": "参数可辨识性",
+      "question": "多种参数变化都能解释同一组测量值，怎样区分它们？",
+      "answer": "可以增加一个能拉开各参数影响差异的观测工况。先在其中一种影响减弱时估计其余参数，再把这组估计用于约束原工况下的反演。",
+      "paper_ids": [
+        "stride",
+        "adaptive-twin"
+      ],
+      "evidence_ids": [
+        "stride-1",
+        "stride-3"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "topic": "传感器敏感性",
+      "question": "少一个传感器，哪些参数会估不准？",
+      "answer": "逐一移除测量信号，再分别计算各参数的估计误差，就能看出哪项估计受影响最大。在一组船用柴油机试验中，去掉制动功率信号后，循环喷油量的估计误差约为原来的 2.43 倍。",
+      "paper_ids": [
+        "stride"
+      ],
+      "evidence_ids": [
+        "stride-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "model-updating",
+      "topic": "模型更新",
+      "question": "模型输出拟合得好，反推的参数就一定准吗？",
+      "answer": "不一定。两个参数的影响可能相互补偿，使输出看起来很准。核验模型更新结果时，既要比较预测输出与观测值，也要用已知的参数变化量检查反演结果。",
+      "paper_ids": [
+        "adaptive-twin"
+      ],
+      "evidence_ids": [
+        "adaptive-twin-1",
+        "adaptive-twin-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+    },
+    {
+      "id": "event-time-validation",
+      "topic": "模型验证",
+      "question": "如何验证简化物理模型对关键事件时刻的预测？",
+      "answer": "先让两个模型采用相同的物理事件定义，再逐个工况比较事件发生的时刻。即使循环平均值一致，一个模型仍可能把关键事件算早或算晚。",
+      "paper_ids": [
+        "swirl"
+      ],
+      "evidence_ids": [
+        "swirl-1",
+        "swirl-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
     }
   ]
 }

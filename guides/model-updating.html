@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Output Fit and Digital Twin Model Updating | Weiyang Shao</title>
+<meta name="description" content="A good output fit can hide errors in parameter estimates. A digital twin study checks both quantities separately in 21 simulated degradation cases.">
+<link rel="canonical" href="https://weiyang-shao.github.io/guides/model-updating.html">
+<link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/model-updating.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/model-updating.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/model-updating.html">
+<link rel="alternate" type="application/json" title="Does an accurate output fit imply accurate parameter estimates?" href="https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json">
+<link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/guides/model-updating.md">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/en/openapi.json">
+<link rel="describedby" type="text/plain" href="../llms.en.txt">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Does an accurate output fit imply accurate parameter estimates?">
+<meta property="og:description" content="A good output fit can hide errors in parameter estimates. A digital twin study checks both quantities separately in 21 simulated degradation cases.">
+<meta property="og:url" content="https://weiyang-shao.github.io/guides/model-updating.html">
+<meta name="author" content="Weiyang Shao">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5faff">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
+<link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/model-updating.html#webpage","url":"https://weiyang-shao.github.io/guides/model-updating.html","name":"Does an accurate output fit imply accurate parameter estimates?","inLanguage":"en","description":"A good output fit can hide errors in parameter estimates. A digital twin study checks both quantities separately in 21 simulated degradation cases.","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"digital twin model updating"},{"@type":"Thing","name":"multi-objective optimization"},{"@type":"Thing","name":"surrogate modeling"}],"citation":["https://doi.org/10.1016/j.enconman.2025.119995"],"hasPart":[{"@type":"WebPageElement","name":"Recovered parameters","url":"https://weiyang-shao.github.io/guides/model-updating.html#adaptive-twin-1"},{"@type":"WebPageElement","name":"Reconstructed outputs","url":"https://weiyang-shao.github.io/guides/model-updating.html#adaptive-twin-2"}]}</script>
+<script defer src="../assets/guides.js?v=d970d9edbc3c"></script>
+</head>
+<body id="top" class="method-page"><a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="../index.html" aria-label="Weiyang Shao"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>Marine Engine Research</title>
+<path fill="#12375b" d="M2 28L13 12L21 22L35 3L51 26L43 27L34 15L23 31L13 21L9 27Z"/>
+<path fill="#166db5" d="M0 33C15 18 26 43 56 25C37 48 18 25 0 38Z"/>
+<path fill="#238caa" d="M3 42C22 31 27 51 49 36Q40 49 25 45Q11 40 3 45Z"/></svg><span>Weiyang Shao</span><span class="alt-name" lang="zh-CN">邵伟洋</span></a><div class="navset">
+<a class="nav-pub" href="../index.html#papers">Publications</a>
+<a class="guide-nav" href="../index.html#guides" aria-current="location">Methods</a>
+<a class="method-home-link" href="#data" aria-label="AI data and API">AI &amp; API</a>
+<a class="language" href="model-updating.zh.html" lang="zh-Hans">中文</a></div></nav></header>
+<main id="main">
+<div class="method-hero"><div class="wrap">
+<div class="method-path"><a href="../index.html">Weiyang Shao</a><span aria-hidden="true">/</span><a href="../index.html#guides">Research methods</a></div>
+<div class="method-top"><div><div class="method-label">Model updating</div>
+<h1>Does an accurate output fit imply accurate parameter estimates?</h1><p class="method-answer">No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.</p>
+<div class="method-quick"><a href="#evidence">View results ↓</a><a href="#papers">Original papers</a></div></div>
+<figure class="method-figure" aria-labelledby="diagram-title"><div class="method-figtitle" id="diagram-title">Two independent checks</div><div class="method-pair "><div><b>Actuator offsets</b><small>Known vs estimated</small></div><strong>&lt; 4%</strong></div><div class="method-pair tint"><div><b>Output deviations</b><small>Reference vs predicted</small></div><strong>&lt; 0.9%</strong></div><figcaption>Both checks used the same 21 simulated cases.</figcaption></figure></div></div></div>
+<div class="wrap method-body"><div class="method-text">
+<section id="reason"><h2>Two questions behind one model update</h2><p>The forward question asks what the system will do for a given set of parameters. The inverse question asks which parameter changes could have produced the observations. These questions have different reference values.</p><p>For example, an error in fuel delivery may partly mask an error in injection timing when only power is observed. Matching power more closely would then say little about how accurately either setting was recovered.</p></section>
+<section id="case"><h2>A test with known actuator changes</h2><p>Liu and colleagues imposed single and combined actuator offsets in a four-stroke marine engine model. A response surface and a radial basis function network provided a fast surrogate. The NSGA-III search treated five output deviations as separate objectives and estimated changes in injection timing, fuel delivery per cycle and intake valve opening time.</p></section>
+<section id="evidence"><h2>Reported results</h2>
+<div class="method-result" id="adaptive-twin-1"><h3>Recovered parameters</h3><p>In 21 model-in-the-loop cases, prediction errors for the imposed actuator offsets were below 4%.</p>
+<p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1">Table 5, Section 4.3 and Section 5 (3)</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json">Evidence JSON</a></p></div>
+<div class="method-result" id="adaptive-twin-2"><h3>Reconstructed outputs</h3><p>For those same cases, prediction errors for the deviations in engine outputs were below 0.9%.</p>
+<p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2">Section 4.4 and Section 5 (3)</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json">Evidence JSON</a></p></div></section>
+<section id="transfer"><h2>How to audit an inverse estimate</h2><ol><li>Declare which measurements are used to update the model and which parameters must be recovered.</li><li>Construct validation cases with known changes, including cases in which two effects may cancel in one output.</li><li>Report the error in each recovered parameter separately from the error in each reconstructed output. Check the range over which both remain acceptable.</li></ol>
+<div class="method-limit"><h3>Scope of the evidence</h3><p>The two percentages describe different quantities. Their ratio has no direct physical interpretation. The simulated tests do not establish a universal accuracy threshold or a unique inverse solution under field conditions.</p></div></section>
+<section id="papers"><h2>Original papers</h2><p class="method-sub">This guide is an original explanation. Cite the journal article that supports the claim. The ratio, when present, was calculated from published values.</p>
+<div class="method-cite" id="ref-adaptive-twin">
+<h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Intelligent self-adaption of marine engine degradation based on a digital-twin model</a></h3>
+<p class="method-meta" lang="en">Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang<br>Energy Conversion and Management 341, 119995 (2025)</p><p class="method-meta">DOI 10.1016/j.enconman.2025.119995</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Journal article ↗</a><a href="https://weiyang-shao.github.io/papers/adaptive-twin.html">Paper guide</a><a href="https://weiyang-shao.github.io/bib/adaptive-twin.bib" download>BibTeX</a><a href="https://weiyang-shao.github.io/bib/adaptive-twin.ris" download>RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json">Citation JSON</a></div></div></section>
+<section class="method-api" id="data"><h2>Data for AI and readers</h2>
+<p>This read-only record includes the question, findings, units, limitations and links to the original papers. No sign-in or API key is needed.</p>
+<div class="method-get"><span>GET</span><code id="method-endpoint">https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json</code></div>
+<div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json">Open JSON</a><button id="method-copy" hidden type="button">Copy URL</button><a href="https://weiyang-shao.github.io/guides/model-updating.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/en/guides.json">All guides</a><a href="https://weiyang-shao.github.io/api/ai/v1/en/openapi.json">OpenAPI</a></div>
+<div id="method-feedback" role="status" aria-live="polite"></div></section>
+</div><aside class="method-aside" aria-label="On this page"><h2>On this page</h2><a href="#reason">The problem</a><a href="#case">Worked example</a><a href="#evidence">Reported results</a><a href="#transfer">Applying the method</a><a href="#papers">Original papers</a><a href="#data">Data and API</a><p>Written by Weiyang Shao<br><time datetime="2027-01-02">2 January 2027</time></p></aside></div>
+<section class="method-related"><div class="wrap"><h2>Related methods</h2><div class="method-cards"><article class="method-card"><div class="method-tag"><span>Parameter identifiability</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/parameter-identifiability.html">How can a digital twin distinguish parameter changes with similar effects?</a></h3><p>A change in operating condition helps distinguish gas exchange from injection effects.</p></article><article class="method-card"><div class="method-tag"><span>Model validation</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/event-time-validation.html">How can a simplified physics model be checked against a reference event time?</a></h3><p>A comparison with 3D CFD tests the predicted timing of spray impingement at two loads.</p></article></div></div></section>
+</main><footer><div class="wrap"><span>Weiyang Shao <i></i> Harbin Engineering University</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
+</body></html>

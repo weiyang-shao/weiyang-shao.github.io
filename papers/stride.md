@@ -49,3 +49,8 @@ Sections 4.2 and 4.4, Table 3 · DOI 10.1016/j.enconman.2026.121589
 [Web page](https://weiyang-shao.github.io/papers/stride.html) · [中文](https://weiyang-shao.github.io/papers/stride.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/stride.json)
 
 [Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/stride.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)
+
+## Related methods
+
+- [How can a digital twin distinguish parameter changes with similar effects?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
+- [Which parameter estimates suffer when one sensor is unavailable?](https://weiyang-shao.github.io/guides/sensor-sensitivity.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json)

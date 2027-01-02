@@ -1,0 +1,148 @@
+{
+  "kind": "method_guide",
+  "id": "event-time-validation",
+  "language": "zh",
+  "updated": "2027-01-02",
+  "topic": "模型验证",
+  "topic_ids": [
+    "digital-twin",
+    "combustion",
+    "spray",
+    "calibration"
+  ],
+  "keywords": [
+    "数字孪生",
+    "模型验证",
+    "事件时刻",
+    "准维建模",
+    "喷雾碰壁",
+    "计算流体力学"
+  ],
+  "question": "如何验证简化物理模型对关键事件时刻的预测？",
+  "answer": "先让两个模型采用相同的物理事件定义，再逐个工况比较事件发生的时刻。即使循环平均值一致，一个模型仍可能把关键事件算早或算晚。",
+  "reasoning": {
+    "heading": "为什么还要单独检查事件时刻",
+    "paragraphs": [
+      "如果使用仿真的目的是预测运动边界何时接触某个表面，那么全程平均值无法告诉我们模型有没有算准接触时刻。",
+      "比较前要先定义什么算作接触。两次计算应采用相同的计时起点、接触表面和运行工况。作为参照的时刻可以来自测量，也可以来自独立仿真。两种参照所能支持的结论不同。"
+    ]
+  },
+  "case_study": {
+    "heading": "喷雾何时到达气缸套？",
+    "text": "Shao 等研究了二冲程船用柴油机中的喷雾运动。旋转气流会改变喷雾轨迹。准维燃烧模型把油束划分为多个区域，跟踪液滴运动并计算液滴与空气之间的动量交换。研究用光学定容弹试验检验喷雾形态，用独立的三维 CFD 计算结果核对喷雾碰壁时刻。"
+  },
+  "findings": [
+    {
+      "id": "swirl-1",
+      "label": "喷雾碰壁时刻",
+      "statement": "在 75% 和 100% 负荷下，准维模型与三维 CFD 预测的碰壁时刻相对差异绝对值分别为 0.49% 和 0.14%。",
+      "scope": "碰壁时刻的对比以 75% 和 100% 负荷下的三维流动仿真为参考。",
+      "source_location": "表 4",
+      "paper_id": "swirl",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+      "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "metrics": [
+        {
+          "finding": "swirl-1",
+          "quantity": "absolute_relative_difference_in_impingement_time",
+          "value": 0.49,
+          "unit": "%",
+          "load_percent": 75,
+          "conditions": "3D CFD reference at 75% load"
+        },
+        {
+          "finding": "swirl-1",
+          "quantity": "absolute_relative_difference_in_impingement_time",
+          "value": 0.14,
+          "unit": "%",
+          "load_percent": 100,
+          "conditions": "3D CFD reference at 100% load"
+        }
+      ]
+    },
+    {
+      "id": "swirl-2",
+      "label": "一个循环的计算耗时",
+      "statement": "使用 Intel Core i5-13400 处理器时，该燃烧模型模拟一个发动机循环耗时 0.2 秒。",
+      "scope": "0.2 秒指在文中指定的处理器上模拟一个发动机循环的计算耗时。",
+      "source_location": "结论第 3 点",
+      "paper_id": "swirl",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-2.json",
+      "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-2",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "metrics": [
+        {
+          "finding": "swirl-2",
+          "quantity": "compute_time_per_simulated_cycle",
+          "value": 0.2,
+          "unit": "s/cycle",
+          "conditions": "Intel Core i5-13400"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "application": {
+    "heading": "比较两个模型时要检查什么",
+    "steps": [
+      "在对比预测之前，统一事件定义、计时起点和事件判定规则。",
+      "分别列出各负荷下的时刻差异，标明参考值来自哪项计算或测量。",
+      "报告每个模拟循环的计算耗时，并注明处理器与计算任务。计算耗时和物理事件发生时刻要分开记录。"
+    ]
+  },
+  "limitations": "碰壁时刻的差异仅相对于三维 CFD，覆盖两个负荷点。它不能表示相对于实测接触时刻的误差，也不能代表全部模型输出或其他负荷下的精度。",
+  "references": [
+    {
+      "paper_id": "swirl",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "authors": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Qian Xia",
+        "Yuchao Li",
+        "Dai Liu"
+      ],
+      "publication_year": 2026,
+      "volume": "27",
+      "issue": "3",
+      "pages_or_article_number": "323-336",
+      "first_online": "2025-10-18",
+      "doi": "10.1177/14680874251364576",
+      "doi_url": "https://doi.org/10.1177/14680874251364576",
+      "paper_page": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris"
+    }
+  ],
+  "citation_policy": "本专题为原创解读。引用研究结果时，请按相应原刊记录核对出处。专题中的派生比值根据发表数值计算。",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+    "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+    "markdown": "https://weiyang-shao.github.io/guides/event-time-validation.zh.md",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json",
+    "other_language_page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+  },
+  "related_guides": [
+    {
+      "id": "model-updating",
+      "question": "模型输出拟合得好，反推的参数就一定准吗？",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+    },
+    {
+      "id": "parameter-identifiability",
+      "question": "多种参数变化都能解释同一组测量值，怎样区分它们？",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+    }
+  ]
+}

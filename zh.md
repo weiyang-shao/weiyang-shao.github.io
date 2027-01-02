@@ -182,3 +182,12 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 [网页版](https://weiyang-shao.github.io/zh.html) · [English](https://weiyang-shao.github.io/index.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers.json)
 
 [AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/collection.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)
+
+## 方法专题与证据
+
+- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
+- [少一个传感器，哪些参数会估不准？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)
+- [模型输出拟合得好，反推的参数就一定准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)
+- [如何验证简化物理模型对关键事件时刻的预测？](https://weiyang-shao.github.io/guides/event-time-validation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json)
+
+- [一次读取全部方法专题](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)

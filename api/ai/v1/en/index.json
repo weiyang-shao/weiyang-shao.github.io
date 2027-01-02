@@ -1,6 +1,6 @@
 {
   "api_version": "1.0",
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-02",
   "language": "en",
   "profile": {
     "language": "en",
@@ -38,12 +38,13 @@
     "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/en/verified.json",
     "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here."
   },
-  "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.",
+  "scope": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers.",
   "counts": {
     "papers": 4,
     "verified_dois": 3,
     "findings": 9,
-    "topics": 14
+    "topics": 14,
+    "method_guides": 4
   },
   "method": "GET",
   "authentication": "none",
@@ -59,7 +60,8 @@
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
     "collection": "https://weiyang-shao.github.io/api/ai/v1/en/collection.json",
     "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
-    "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json"
+    "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json"
   },
   "papers": [
     {
@@ -303,6 +305,68 @@
       "verified_paper_ids": [
         "stride"
       ]
+    }
+  ],
+  "method_guides": [
+    {
+      "id": "parameter-identifiability",
+      "topic": "Parameter identifiability",
+      "question": "How can a digital twin distinguish parameter changes with similar effects?",
+      "answer": "A second operating condition can reveal a difference that the first one hides. Choose a condition in which one influence weakens, estimate the remaining effects, then carry those estimates into the original condition.",
+      "paper_ids": [
+        "stride",
+        "adaptive-twin"
+      ],
+      "evidence_ids": [
+        "stride-1",
+        "stride-3"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "topic": "Sensor sensitivity",
+      "question": "Which parameter estimates suffer when one sensor is unavailable?",
+      "answer": "Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.",
+      "paper_ids": [
+        "stride"
+      ],
+      "evidence_ids": [
+        "stride-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "model-updating",
+      "topic": "Model updating",
+      "question": "Does an accurate output fit imply accurate parameter estimates?",
+      "answer": "No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.",
+      "paper_ids": [
+        "adaptive-twin"
+      ],
+      "evidence_ids": [
+        "adaptive-twin-1",
+        "adaptive-twin-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    },
+    {
+      "id": "event-time-validation",
+      "topic": "Model validation",
+      "question": "How can a simplified physics model be checked against a reference event time?",
+      "answer": "Define the same physical event in both models and compare its predicted time at each operating condition. A cycle average can agree even when one model predicts an event too early or too late.",
+      "paper_ids": [
+        "swirl"
+      ],
+      "evidence_ids": [
+        "swirl-1",
+        "swirl-2"
+      ],
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
     }
   ]
 }

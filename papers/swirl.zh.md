@@ -46,3 +46,7 @@ Shao 等（2026）的二冲程燃烧模型在 Intel Core i5-13400 处理器上�
 [网页版](https://weiyang-shao.github.io/papers/swirl.zh.html) · [English](https://weiyang-shao.github.io/papers/swirl.md) · [JSON](https://weiyang-shao.github.io/api/v1/zh/papers/swirl.json)
 
 [AI 研究资料](https://weiyang-shao.github.io/api/ai/v1/zh/papers/swirl.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json)
+
+## 相关方法专题
+
+- [如何验证简化物理模型对关键事件时刻的预测？](https://weiyang-shao.github.io/guides/event-time-validation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json)

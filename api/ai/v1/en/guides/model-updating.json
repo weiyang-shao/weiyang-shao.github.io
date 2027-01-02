@@ -1,0 +1,140 @@
+{
+  "kind": "method_guide",
+  "id": "model-updating",
+  "language": "en",
+  "updated": "2027-01-02",
+  "topic": "Model updating",
+  "topic_ids": [
+    "digital-twin",
+    "inverse",
+    "optimization",
+    "surrogate"
+  ],
+  "keywords": [
+    "digital twin model updating",
+    "multi-objective optimization",
+    "surrogate modeling",
+    "inverse parameter estimation",
+    "model-in-the-loop testing"
+  ],
+  "question": "Does an accurate output fit imply accurate parameter estimates?",
+  "answer": "No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.",
+  "reasoning": {
+    "heading": "Two questions behind one model update",
+    "paragraphs": [
+      "The forward question asks what the system will do for a given set of parameters. The inverse question asks which parameter changes could have produced the observations. These questions have different reference values.",
+      "For example, an error in fuel delivery may partly mask an error in injection timing when only power is observed. Matching power more closely would then say little about how accurately either setting was recovered."
+    ]
+  },
+  "case_study": {
+    "heading": "A test with known actuator changes",
+    "text": "Liu and colleagues imposed single and combined actuator offsets in a four-stroke marine engine model. A response surface and a radial basis function network provided a fast surrogate. The NSGA-III search treated five output deviations as separate objectives and estimated changes in injection timing, fuel delivery per cycle and intake valve opening time."
+  },
+  "findings": [
+    {
+      "id": "adaptive-twin-1",
+      "label": "Recovered parameters",
+      "statement": "In 21 model-in-the-loop cases, prediction errors for the imposed actuator offsets were below 4%.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+      "paper_id": "adaptive-twin",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+      "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "metrics": [
+        {
+          "finding": "adaptive-twin-1",
+          "quantity": "actuator_offset_prediction_error",
+          "value": 4,
+          "relation": "less_than",
+          "unit": "%",
+          "conditions": "21 simulated degradation cases"
+        }
+      ]
+    },
+    {
+      "id": "adaptive-twin-2",
+      "label": "Reconstructed outputs",
+      "statement": "For those same cases, prediction errors for the deviations in engine outputs were below 0.9%.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Section 4.4 and Section 5 (3)",
+      "paper_id": "adaptive-twin",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+      "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "metrics": [
+        {
+          "finding": "adaptive-twin-2",
+          "quantity": "output_deviation_prediction_error",
+          "value": 0.9,
+          "relation": "less_than",
+          "unit": "%",
+          "conditions": "same 21 simulated cases"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "application": {
+    "heading": "How to audit an inverse estimate",
+    "steps": [
+      "Declare which measurements are used to update the model and which parameters must be recovered.",
+      "Construct validation cases with known changes, including cases in which two effects may cancel in one output.",
+      "Report the error in each recovered parameter separately from the error in each reconstructed output. Check the range over which both remain acceptable."
+    ]
+  },
+  "limitations": "The two percentages describe different quantities. Their ratio has no direct physical interpretation. The simulated tests do not establish a universal accuracy threshold or a unique inverse solution under field conditions.",
+  "references": [
+    {
+      "paper_id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "authors": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "publication_year": 2025,
+      "volume": "341",
+      "issue": null,
+      "pages_or_article_number": "119995",
+      "first_online": null,
+      "doi": "10.1016/j.enconman.2025.119995",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "paper_page": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris"
+    }
+  ],
+  "citation_policy": "This guide is an original explanation. Cite the journal article that supports the claim. The ratio, when present, was calculated from published values.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json",
+    "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+    "markdown": "https://weiyang-shao.github.io/guides/model-updating.md",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+    "other_language_page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+  },
+  "related_guides": [
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a digital twin distinguish parameter changes with similar effects?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "event-time-validation",
+      "question": "How can a simplified physics model be checked against a reference event time?",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+    }
+  ]
+}

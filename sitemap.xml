@@ -2,48 +2,56 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://weiyang-shao.github.io/</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/adaptive-twin.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/adaptive-twin.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/adaptive-twin.html"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/stride.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/stride.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/stride.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/stride.html"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/stride.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/stride.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/stride.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/stride.html"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/swirl.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/swirl.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/swirl.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/swirl.html"/>
   </url>
   <url>
     <loc>https://weiyang-shao.github.io/papers/swirl.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/swirl.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/swirl.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/swirl.html"/>
@@ -59,5 +67,61 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/papers/dual-injection.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/papers/dual-injection.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/parameter-identifiability.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/parameter-identifiability.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/sensor-sensitivity.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/sensor-sensitivity.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/model-updating.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/model-updating.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/model-updating.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/model-updating.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/model-updating.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/model-updating.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/model-updating.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/model-updating.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/event-time-validation.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/event-time-validation.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/event-time-validation.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/event-time-validation.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/guides/event-time-validation.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/event-time-validation.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/event-time-validation.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/event-time-validation.html"/>
   </url>
 </urlset>

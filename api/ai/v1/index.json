@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-31",
+  "snapshot_date": "2027-01-02",
   "kind": "research_collection",
   "name": "Weiyang Shao | 邵伟洋",
   "orcid": "https://orcid.org/0009-0004-2660-0124",
@@ -23,9 +23,10 @@
       "topics": "https://weiyang-shao.github.io/api/ai/v1/zh/topics.json",
       "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
       "guide": "https://weiyang-shao.github.io/api/ai/v1/zh/guide.md",
-      "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。",
+      "scope": "本站收录四篇论文记录和四个原创方法专题。三篇论文已核实原刊 DOI，另一篇依据作者校样整理，暂不提供正式引文。方法专题只引用三篇已核实的论文。",
       "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
-      "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json"
+      "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
+      "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json"
     },
     "en": {
       "index": "https://weiyang-shao.github.io/api/ai/v1/en/index.json",
@@ -38,9 +39,10 @@
       "topics": "https://weiyang-shao.github.io/api/ai/v1/en/topics.json",
       "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
       "guide": "https://weiyang-shao.github.io/api/ai/v1/en/guide.md",
-      "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.",
+      "scope": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers.",
       "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
-      "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json"
+      "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json",
+      "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json"
     }
   },
   "openapi": "https://weiyang-shao.github.io/api/ai/v1/openapi.json",
@@ -48,7 +50,8 @@
     "papers": 4,
     "verified_dois": 3,
     "findings": 9,
-    "topics": 14
+    "topics": 14,
+    "method_guides": 4
   },
   "papers": [
     {
@@ -119,6 +122,52 @@
         "dual-injection-1",
         "dual-injection-2"
       ]
+    }
+  ],
+  "method_guides": [
+    {
+      "id": "parameter-identifiability",
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+      },
+      "pages": {
+        "en": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+        "zh": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html"
+      }
+    },
+    {
+      "id": "sensor-sensitivity",
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json"
+      },
+      "pages": {
+        "en": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+        "zh": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html"
+      }
+    },
+    {
+      "id": "model-updating",
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+      },
+      "pages": {
+        "en": "https://weiyang-shao.github.io/guides/model-updating.html",
+        "zh": "https://weiyang-shao.github.io/guides/model-updating.zh.html"
+      }
+    },
+    {
+      "id": "event-time-validation",
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
+      },
+      "pages": {
+        "en": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+        "zh": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html"
+      }
     }
   ]
 }

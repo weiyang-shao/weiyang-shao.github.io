@@ -65,3 +65,12 @@ finding 为原创概述，scope 说明对照方法、工况和适用范围。sou
 DOI 为空表示注册尚未核实。柴油与甲醇研究保留校样核验标记。IJER 首次在线发表于 2025 年，正式引文采用 2026 年 3 月卷期。
 
 [English](https://weiyang-shao.github.io/api/ai/v1/en/guide.md) · [中文](https://weiyang-shao.github.io/api/ai/v1/zh/guide.md)
+
+## 方法专题与证据
+
+- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
+- [少一个传感器，哪些参数会估不准？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)
+- [模型输出拟合得好，反推的参数就一定准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)
+- [如何验证简化物理模型对关键事件时刻的预测？](https://weiyang-shao.github.io/guides/event-time-validation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json)
+
+- [一次读取全部方法专题](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)

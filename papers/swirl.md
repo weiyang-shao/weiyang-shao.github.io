@@ -43,3 +43,7 @@ Conclusions, point 3 · DOI 10.1177/14680874251364576
 [Web page](https://weiyang-shao.github.io/papers/swirl.html) · [中文](https://weiyang-shao.github.io/papers/swirl.zh.md) · [JSON](https://weiyang-shao.github.io/api/v1/en/papers/swirl.json)
 
 [Research data for AI](https://weiyang-shao.github.io/api/ai/v1/en/papers/swirl.json) · [OpenAPI](https://weiyang-shao.github.io/api/ai/v1/en/openapi.json)
+
+## Related methods
+
+- [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)

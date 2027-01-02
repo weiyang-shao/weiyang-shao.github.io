@@ -1,6 +1,6 @@
 # Research data for AI readers
 
-Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.
+Original journal articles and author statements are separate. Four paper records are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here.
 
 Use a single GET request for a complete edition, or follow a link below. The website serves static files. Use a paper ID or topic path to select a file. Free-text search runs in the browser or local tools.
 
@@ -57,3 +57,12 @@ The finding is an original summary. The scope describes the comparison, operatin
 A null DOI means that registration is unverified. This includes the diesel and methanol study. The IJER paper first appeared online in 2025 and belongs to the March 2026 issue.
 
 [English](https://weiyang-shao.github.io/api/ai/v1/en/guide.md) · [中文](https://weiyang-shao.github.io/api/ai/v1/zh/guide.md)
+
+## Methods and evidence
+
+- [How can a digital twin distinguish parameter changes with similar effects?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
+- [Which parameter estimates suffer when one sensor is unavailable?](https://weiyang-shao.github.io/guides/sensor-sensitivity.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json)
+- [Does an accurate output fit imply accurate parameter estimates?](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json)
+- [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)
+
+- [Read all method guides](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)

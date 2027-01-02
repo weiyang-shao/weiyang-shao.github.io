@@ -1,0 +1,134 @@
+{
+  "kind": "method_guide",
+  "id": "sensor-sensitivity",
+  "language": "en",
+  "updated": "2027-01-02",
+  "topic": "Sensor sensitivity",
+  "topic_ids": [
+    "digital-twin",
+    "sensitivity",
+    "inverse",
+    "condition"
+  ],
+  "keywords": [
+    "digital twins",
+    "sensor selection",
+    "parameter estimation",
+    "measurement sensitivity",
+    "sensor ablation"
+  ],
+  "question": "Which parameter estimates suffer when one sensor is unavailable?",
+  "answer": "Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.",
+  "reasoning": {
+    "heading": "A sensor can matter more for one parameter",
+    "paragraphs": [
+      "A measurement may look redundant because another signal follows the same trend. Its value for an inverse problem depends on whether it helps separate changes in the parameters of interest.",
+      "Consider two possible causes of a change in power. The engine may receive less fuel, or it may exchange less air. A set of remaining sensors can still describe overall operation while providing less information about the fuel quantity."
+    ]
+  },
+  "case_study": {
+    "heading": "A comparison with one signal removed",
+    "text": "The STRIDE study compared parameter estimates from the reference sensor set with estimates obtained after withholding individual signals. For fuel mass per cycle, the comparison uses root mean square error, or RMSE, in milligrams per cycle. Both values refer to the same estimated quantity."
+  },
+  "findings": [
+    {
+      "id": "stride-2",
+      "label": "Fuel mass estimation",
+      "statement": "With the brake power signal available, the RMSE was 1.77 mg/cyc. With that signal removed, the RMSE rose to 4.30 mg/cyc.",
+      "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+      "source_location": "Section 5.5 and Table A.6",
+      "paper_id": "stride",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+      "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "metrics": [
+        {
+          "finding": "stride-2",
+          "quantity": "fuel_mass_rmse_with_brake_power",
+          "value": 1.77,
+          "unit": "mg/cyc",
+          "conditions": "reference sensor set"
+        },
+        {
+          "finding": "stride-2",
+          "quantity": "fuel_mass_rmse_without_brake_power",
+          "value": 4.3,
+          "unit": "mg/cyc",
+          "conditions": "brake power signal removed"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "quantity": "rmse_ratio_without_to_with",
+      "value": 2.43,
+      "unit": "ratio",
+      "expression": "4.30 / 1.77",
+      "source_id": "stride-2",
+      "kind": "calculated_from_reported_values",
+      "interpretation": "Dividing 4.30 by 1.77 gives about 2.43. This ratio uses the rounded values from the paper. It describes the change in error, not a change in fuel consumption."
+    }
+  ],
+  "application": {
+    "heading": "How to assess a sensor set",
+    "steps": [
+      "Choose the parameter that matters for the decision and define a reference measurement for it.",
+      "Keep the evaluation cases and error metric fixed. Remove one signal at a time and recompute the error for each parameter.",
+      "Inspect both the absolute errors and their ratio. A large ratio can arise from a small baseline error."
+    ]
+  },
+  "limitations": "This comparison isolates one missing input under the reported test conditions. A biased signal, simultaneous sensor losses and different machines require separate checks. The result alone cannot establish an optimal sensor layout.",
+  "references": [
+    {
+      "paper_id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "authors": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "publication_year": 2026,
+      "volume": "363",
+      "issue": null,
+      "pages_or_article_number": "121589",
+      "first_online": null,
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "paper_page": "https://weiyang-shao.github.io/papers/stride.html",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris"
+    }
+  ],
+  "citation_policy": "This guide is an original explanation. Cite the journal article that supports the claim. The ratio, when present, was calculated from published values.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json",
+    "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+    "markdown": "https://weiyang-shao.github.io/guides/sensor-sensitivity.md",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
+    "other_language_page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+  },
+  "related_guides": [
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a digital twin distinguish parameter changes with similar effects?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "model-updating",
+      "question": "Does an accurate output fit imply accurate parameter estimates?",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    }
+  ]
+}

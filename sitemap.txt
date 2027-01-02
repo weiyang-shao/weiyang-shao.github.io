@@ -8,3 +8,11 @@ https://weiyang-shao.github.io/papers/swirl.html
 https://weiyang-shao.github.io/papers/swirl.zh.html
 https://weiyang-shao.github.io/papers/dual-injection.html
 https://weiyang-shao.github.io/papers/dual-injection.zh.html
+https://weiyang-shao.github.io/guides/parameter-identifiability.html
+https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html
+https://weiyang-shao.github.io/guides/sensor-sensitivity.html
+https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html
+https://weiyang-shao.github.io/guides/model-updating.html
+https://weiyang-shao.github.io/guides/model-updating.zh.html
+https://weiyang-shao.github.io/guides/event-time-validation.html
+https://weiyang-shao.github.io/guides/event-time-validation.zh.html
