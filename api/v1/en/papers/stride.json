@@ -140,7 +140,8 @@
   },
   "references": {
     "crossref": "https://api.crossref.org/works/10.1016/j.enconman.2026.121589",
-    "openalex": "https://openalex.org/W7162023641"
+    "openalex": "https://openalex.org/W7162023641",
+    "semantic_scholar": "https://www.semanticscholar.org/paper/ae895ed8c55e5b65667105930e542b1255595f40"
   },
   "related_resources": [
     {

@@ -16,7 +16,8 @@
   },
   "metadata": {
     "crossref": "https://api.crossref.org/works/10.1177/14680874251364576",
-    "openalex": "https://openalex.org/W4415341952"
+    "openalex": "https://openalex.org/W4415341952",
+    "semantic_scholar": "https://www.semanticscholar.org/paper/21b6a0d707b10cd5d6e7316e37c5a30aa1902d1b"
   },
   "catalog_record": "https://weiyang-shao.github.io/api/v1/zh/papers/swirl.json",
   "supporting_materials": [
