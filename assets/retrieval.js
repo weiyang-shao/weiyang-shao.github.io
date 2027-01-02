@@ -1,6 +1,12 @@
 // Identical lexical retrieval in browsers, HTTP and MCP. No network calls or third-party model.
 const PaperSearch=(()=>{
  const concepts=[
+ ["parameter identifiability","identifiability of parameters","equifinality","参数可辨识性","参数可识别性","多解现象","多解性","异参同效"],
+ ["multi-source degradation","decoupling multiple degradation sources","degradation decoupling","coupled degradation","多源退化","退化解耦","复合退化"],
+ ["sensor selection","sensor ablation","sensor removal","measurement sensitivity","sensor importance","sensor sensitivity","传感器选择","传感器消融","信号剔除","传感器重要性","传感器敏感性","测点选择","测量敏感性","传感器筛选"],
+ ["brake power","制动功率"],
+ ["multi objective optimization","multiobjective optimization","多目标优化","多目标寻优","多目标参数估计","多目标反演"],
+ ["inverse parameter estimation","parameter recovery","参数反演","参数恢复"],
  ['digital twin','digital twins','数字孪生','数字孪生体','數位分身'],
  ['condition monitoring','health monitoring','状态监测','健康监测'],
  ['physics informed','physics-based','物理信息','机理融合','物理引导'],
@@ -48,14 +54,18 @@ const PaperSearch=(()=>{
  }
  const allText=obj=>typeof obj==='string'?obj:!obj?'':Array.isArray(obj)?obj.map(allText).join(' '):typeof obj==='object'?Object.values(obj).map(allText).join(' '):String(obj);
  function build(rows){
+   // Supplement the term index with the topics of the bilingual method guides.
+   const guideTopics={"stride-1":"parameter identifiability equifinality multi-source degradation 参数可辨识性 退化解耦","stride-2":"sensor selection sensor ablation measurement sensitivity sensor removal brake power 传感器选择 测量敏感性 单信号剔除 制动功率","adaptive-twin-1":"multi objective optimization NSGA-III inverse parameter estimation model updating 多目标优化 参数反演 模型更新"};
    const docs=rows.map(p=>{
     let fields=[[5,[p.title,p.title_zh_translation]],[4,[p.acronyms,p.methods,p.topics.map(t=>[t.en,t.zh])]],
        [2.5,[p.question,p.summary,p.journal,p.year,p.authors.map(a=>a.name)]],
        [1.2,[p.overview,p.scope,p.evidence.map(e=>e.finding)]]];
+    const related=p.evidence.map(e=>guideTopics[e.id]||'');
+    fields.push([4,related]);
     const weights=new Map();
     for(const [w,v] of fields)for(const term of terms(allText(v)))weights.set(term,Math.max(w,weights.get(term)||0));
-    const passages=p.evidence.map(e=>terms(allText([e.label,e.finding])));
-    return {p,weights,passages};
+    const passages=p.evidence.map((e,i)=>terms(allText([e.label,e.finding,related[i]])));
+    return {p,weights,passages,guideTopics:related.map(terms)};
    });
    const gain=new Map();
    for(const d of docs)for(const key of d.weights.keys())gain.set(key,(gain.get(key)||0)+1);
@@ -84,7 +94,7 @@ const PaperSearch=(()=>{
       if(raw&&!exact&&!phrase&&!matching.length)continue;
       const coverage=keys.length?product(keys,d.weights)/keys.reduce((s,k)=>s+idf(k),0):0;
       const score=(exact?1000:phrase?250:0)+(0.25+coverage*.75)*matching.reduce((s,k)=>s+idf(k)*d.weights.get(k)*(k.includes(' ')?1.65:1),0);
-      const ev=d.passages.map((set,i)=>[product(keys,set),i]).sort((a,b)=>b[0]-a[0])[0];
+      const ev=d.passages.map((set,i)=>[product(keys,set)+product(keys.filter(t=>t.includes(' ')||t==='equifinality'||t==='nsga3'),d.guideTopics[i]),i]).sort((a,b)=>b[0]-a[0])[0];
       results.push({paper:p,score,matched:matching.sort((x,y)=>d.weights.get(y)*idf(y)-d.weights.get(x)*idf(x)).slice(0,12),evidence:p.evidence[ev[1]]});
     }
     results.sort((a,b)=>b.score-a.score);

@@ -1,18 +1,20 @@
-# Does an accurate output fit imply accurate parameter estimates?
+# Multi-Objective Optimization for Digital Twin Model Updating
+
+Can a digital twin fit the outputs but miss the parameters?
 
 Method guide · Weiyang Shao · 2027-01-02
 
-No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.
+Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.
 
-## Two questions behind one model update
+## Why multi-objective optimization needs two checks
 
-The forward question asks what the system will do for a given set of parameters. The inverse question asks which parameter changes could have produced the observations. These questions have different reference values.
+A digital twin predicts how a system responds to a change in its inputs. In inverse parameter estimation, the measured response is known and the task is to recover the changes that caused it.
 
-For example, an error in fuel delivery may partly mask an error in injection timing when only power is observed. Matching power more closely would then say little about how accurately either setting was recovered.
+When several parameter changes produce similar responses, a small output error can coexist with a large error in one parameter. Testing cases with known offsets makes it possible to evaluate both errors.
 
-## A test with known actuator changes
+## How NSGA-III matched five outputs to three actuator offsets
 
-Liu and colleagues imposed single and combined actuator offsets in a four-stroke marine engine model. A response surface and a radial basis function network provided a fast surrogate. The NSGA-III search treated five output deviations as separate objectives and estimated changes in injection timing, fuel delivery per cycle and intake valve opening time.
+Liu et al. used a surrogate model for a four-stroke marine engine. The NSGA-III algorithm treated discrepancies in five outputs as separate objectives. It estimated changes in injection timing, fuel mass per cycle and intake valve opening time. The authors then checked the recovered offsets and the reconstructed outputs in the same 21 simulated cases.
 
 ## Reported results
 
@@ -28,15 +30,19 @@ For those same cases, prediction errors for the deviations in engine outputs wer
 
 [Section 4.4 and Section 5 (3)](https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2) · [DOI 10.1016/j.enconman.2025.119995](https://doi.org/10.1016/j.enconman.2025.119995) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json)
 
-## How to audit an inverse estimate
+## How to check a multi-objective estimate
 
-1. Declare which measurements are used to update the model and which parameters must be recovered.
-2. Construct validation cases with known changes, including cases in which two effects may cancel in one output.
-3. Report the error in each recovered parameter separately from the error in each reconstructed output. Check the range over which both remain acceptable.
+1. Define the measured outputs, the target parameters and the error for each objective.
+2. Include validation cases with known parameter changes, especially changes that can offset one another.
+3. Report errors in the recovered parameters separately from errors in the reconstructed outputs.
 
 ## Scope
 
-The two percentages describe different quantities. Their ratio has no direct physical interpretation. The simulated tests do not establish a universal accuracy threshold or a unique inverse solution under field conditions.
+The two percentages describe different quantities in model-in-the-loop tests. They do not measure long-term wear at sea or establish that one optimizer outperforms all alternatives.
+
+## Which study supports this claim?
+
+[10.1016/j.enconman.2025.119995](https://doi.org/10.1016/j.enconman.2025.119995) · The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs. [Table 5, Section 4.3 and Section 5 (3)](https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1) · [Section 4.4 and Section 5 (3)](https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2)
 
 ## Journal articles
 

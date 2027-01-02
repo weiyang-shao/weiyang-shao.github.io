@@ -1,18 +1,20 @@
-# How can a digital twin distinguish parameter changes with similar effects?
+# Parameter Identifiability and Equifinality in Digital Twins
+
+How can a second operating condition improve parameter identifiability?
 
 Method guide · Weiyang Shao · 2027-01-02
 
-A second operating condition can reveal a difference that the first one hides. Choose a condition in which one influence weakens, estimate the remaining effects, then carry those estimates into the original condition.
+Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.
 
-## Why one operating condition can be ambiguous
+## How equifinality affects an inverse problem
 
-A drop in shaft power may reflect a change in gas exchange, fuel delivery or both. If two parameters move the measured outputs in nearly the same direction, several combinations can fit the observations. A smaller fitting error alone does not distinguish them.
+A drop in shaft power can reflect a change in valve timing, fuel delivery or both. A digital twin poses an inverse problem when it uses measured outputs to infer which parameters changed.
 
-An earlier study by Liu and colleagues used five output deviations to estimate three actuator offsets. The later STRIDE study asked what additional information a change in operating condition could supply when several sources of degradation act together.
+Different parameter combinations can produce nearly the same readings. This is a form of equifinality. A small output error alone cannot tell the researcher which combination is physically plausible.
 
-## What the second observation adds
+## Separating two sources of degradation in a marine engine
 
-In the digital twin of a 16-cylinder marine diesel engine, a brief interruption of injection in the target cylinder isolates its gas exchange response. The first stage estimates four gas exchange parameters. After injection resumes, Tikhonov regularization uses these estimates to constrain the second stage, which estimates injection timing and fuel mass per cycle.
+Liu et al. estimated three actuator offsets from five output deviations. Shao et al. studied coupled changes in a 16-cylinder engine model. They used observations with injection interrupted in the target cylinder to estimate four gas exchange parameters. After injection resumed, they used Tikhonov regularization to constrain estimates of injection timing and fuel mass per cycle.
 
 ## Reported results
 
@@ -28,15 +30,21 @@ One two-stage calculation took about 15 ms on the hardware-in-the-loop platform.
 
 [Sections 4.2 and 4.4, Table 3](https://weiyang-shao.github.io/papers/stride.html#stride-3) · [DOI 10.1016/j.enconman.2026.121589](https://doi.org/10.1016/j.enconman.2026.121589) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-3.json)
 
-## How to test this idea in another system
+## How to assess the value of a second condition
 
-1. Identify two parameter changes that produce similar measurement patterns under normal operation.
-2. Look for an independently validated condition that changes their relative influence. Compare how each output responds across the two conditions.
-3. Test the estimates against known parameter changes. Check whether errors from the first stage carry into the second.
+1. Identify the parameter changes that have similar effects on the available measurements.
+2. Compare their effects under a second condition that the equipment can safely sustain.
+3. Where reference values exist, check the individual parameter errors as well as the output errors.
 
 ## Scope
 
-The validation concerns the tested propulsion model and operating conditions. It does not prove a unique solution for every parameter set. Another machine requires its own sensitivity analysis and safe test conditions.
+The two-stage result applies to the tested engine model and operating conditions. It does not establish a unique inverse solution for every parameter combination.
+
+## Which study supports this claim?
+
+[10.1016/j.enconman.2026.121589](https://doi.org/10.1016/j.enconman.2026.121589) · Using a second operating condition to separate valve and injection changes. [Section 5.4 and Table A.5](https://weiyang-shao.github.io/papers/stride.html#stride-1) · [Sections 4.2 and 4.4, Table 3](https://weiyang-shao.github.io/papers/stride.html#stride-3)
+
+[10.1016/j.enconman.2025.119995](https://doi.org/10.1016/j.enconman.2025.119995) · Estimating three actuator offsets from five output deviations. [Table 5, Section 4.3 and Section 5 (3)](https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1)
 
 ## Journal articles
 

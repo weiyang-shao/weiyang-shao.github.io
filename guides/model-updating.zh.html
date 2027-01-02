@@ -1,21 +1,21 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>数字孪生模型更新中的输出拟合与参数精度 | 邵伟洋</title>
-<meta name="description" content="输出拟合误差很小，参数估计仍可能存在偏差。以 21 个模拟退化工况为例，说明如何分别核验执行器偏移量和输出偏差。">
+<title>数字孪生模型更新中的多目标优化 | 邵伟洋</title>
+<meta name="description" content="多目标优化如何用于数字孪生模型更新？一项船机研究用 NSGA-III 从五项输出偏差反推三个执行器参数，并在 21 个模拟工况中分别核验误差。">
 <link rel="canonical" href="https://weiyang-shao.github.io/guides/model-updating.zh.html">
 <link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/guides/model-updating.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/model-updating.zh.html">
 <link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/model-updating.html">
-<link rel="alternate" type="application/json" title="模型输出拟合得好，反推的参数就一定准吗？" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json">
+<link rel="alternate" type="application/json" title="数字孪生的输出拟合准确，参数就一定估得准吗？" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json">
 <link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/guides/model-updating.zh.md">
 <link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">
 <link rel="describedby" type="text/plain" href="../llms.zh.txt">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:type" content="website">
-<meta property="og:title" content="模型输出拟合得好，反推的参数就一定准吗？">
-<meta property="og:description" content="输出拟合误差很小，参数估计仍可能存在偏差。以 21 个模拟退化工况为例，说明如何分别核验执行器偏移量和输出偏差。">
+<meta property="og:title" content="数字孪生的输出拟合准确，参数就一定估得准吗？">
+<meta property="og:description" content="多目标优化如何用于数字孪生模型更新？一项船机研究用 NSGA-III 从五项输出偏差反推三个执行器参数，并在 21 个模拟工况中分别核验误差。">
 <meta property="og:url" content="https://weiyang-shao.github.io/guides/model-updating.zh.html">
 <meta name="author" content="邵伟洋">
 <meta name="referrer" content="no-referrer">
@@ -23,8 +23,8 @@
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
 <link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
 <link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/model-updating.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html","name":"模型输出拟合得好，反推的参数就一定准吗？","inLanguage":"zh-Hans","description":"输出拟合误差很小，参数估计仍可能存在偏差。以 21 个模拟退化工况为例，说明如何分别核验执行器偏移量和输出偏差。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"数字孪生模型更新"},{"@type":"Thing","name":"多目标优化"},{"@type":"Thing","name":"代理模型"}],"citation":["https://doi.org/10.1016/j.enconman.2025.119995"],"hasPart":[{"@type":"WebPageElement","name":"反演得到的参数","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html#adaptive-twin-1"},{"@type":"WebPageElement","name":"重构得到的输出","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html#adaptive-twin-2"}]}</script>
-<script defer src="../assets/guides.js?v=d970d9edbc3c"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/model-updating.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html","name":"数字孪生的输出拟合准确，参数就一定估得准吗？","inLanguage":"zh-Hans","description":"多目标优化如何用于数字孪生模型更新？一项船机研究用 NSGA-III 从五项输出偏差反推三个执行器参数，并在 21 个模拟工况中分别核验误差。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"多目标优化"},{"@type":"Thing","name":"数字孪生模型更新"},{"@type":"Thing","name":"NSGA-III"}],"citation":["https://doi.org/10.1016/j.enconman.2025.119995"],"hasPart":[{"@type":"WebPageElement","name":"反演得到的参数","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html#adaptive-twin-1"},{"@type":"WebPageElement","name":"重构得到的输出","url":"https://weiyang-shao.github.io/guides/model-updating.zh.html#adaptive-twin-2"}]}</script>
+<script defer src="../assets/guides.js?v=da194b9902d6"></script>
 </head>
 <body id="top" class="method-page"><a class="skip" href="#main">跳至正文</a>
 <header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
@@ -38,20 +38,21 @@
 <main id="main">
 <div class="method-hero"><div class="wrap">
 <div class="method-path"><a href="../zh.html">邵伟洋</a><span aria-hidden="true">/</span><a href="../zh.html#guides">研究方法专题</a></div>
-<div class="method-top"><div><div class="method-label">模型更新</div>
-<h1>模型输出拟合得好，反推的参数就一定准吗？</h1><p class="method-answer">不一定。两个参数的影响可能相互补偿，使输出看起来很准。核验模型更新结果时，既要比较预测输出与观测值，也要用已知的参数变化量检查反演结果。</p>
-<div class="method-quick"><a href="#evidence">查看结果 ↓</a><a href="#papers">查看原刊</a></div></div>
+<div class="method-top"><div><div class="method-label">多目标优化</div>
+<h1>数字孪生的输出拟合准确，参数就一定估得准吗？</h1><p class="method-answer">不一定。不同参数对同一输出的影响可能相互抵消。一项船机研究用多目标优化估计三个执行器参数的偏移，再与预先设定的偏移量逐项核对。</p>
+<div class="method-quick"><a href="#evidence">查看结果 ↓</a><a href="#claim">按结论查出处</a><a href="#papers">查看原刊</a></div></div>
 <figure class="method-figure" aria-labelledby="diagram-title"><div class="method-figtitle" id="diagram-title">同一组工况，两项核验</div><div class="method-pair "><div><b>执行器偏移量</b><small>设定值与反演值</small></div><strong>&lt; 4%</strong></div><div class="method-pair tint"><div><b>输出偏差</b><small>参考值与预测值</small></div><strong>&lt; 0.9%</strong></div><figcaption>两项核验均覆盖相同的 21 个模拟工况。</figcaption></figure></div></div></div>
 <div class="wrap method-body"><div class="method-text">
-<section id="reason"><h2>一次模型更新包含两个问题</h2><p>正向计算关注给定参数后系统会产生什么响应。反向估计关注哪些参数变化能够解释观测结果。这两个问题各有自己的参考值。</p><p>例如，只观察功率时，循环喷油量的偏差可能部分抵消喷油正时的偏差。即使功率拟合得更好，仍然很难判断这两个参数各自估得有多准。</p></section>
-<section id="case"><h2>用已知的执行器变化检验反演结果</h2><p>Liu 等在四冲程船用发动机模型中设置了单项和复合执行器偏移。研究用响应面和径向基函数网络构建代理模型，把五项输出偏差分别作为优化目标，通过 NSGA-III 估计喷油正时、循环喷油量和进气阀开启时刻的偏移量。</p></section>
+<section id="reason"><h2>为什么多目标优化需要分开检验参数与输出</h2><p>给定输入变化，数字孪生可以预测设备如何响应。参数反演则从已知响应出发，估计引起这些变化的参数偏移。</p><p>当多种参数变化产生相近的响应时，即使输出误差很小，某个参数的估计误差也可能很大。用偏移量已知的工况做验证，才能分别检验这两类误差。</p></section>
+<section id="case"><h2>NSGA-III 如何从五项输出偏差反推三个参数</h2><p>Liu 等建立了四冲程船机代理模型，将五项输出各自的偏差作为独立的优化目标。NSGA-III 算法据此反推喷油正时、循环喷油量和进气阀开启时刻的偏移。研究人员在相同的 21 个模拟工况下分别核验参数估计值和输出重构结果。</p></section>
 <section id="evidence"><h2>原刊结果</h2>
 <div class="method-result" id="adaptive-twin-1"><h3>反演得到的参数</h3><p>在 21 个模型在环模拟工况中，执行器偏移量的预测误差低于 4%。</p>
 <p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1">表 5、第 4.3 节、第 5 节第 3 点</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json">证据 JSON</a></p></div>
 <div class="method-result" id="adaptive-twin-2"><h3>重构得到的输出</h3><p>在相同的 21 个工况中，发动机输出偏差的预测误差低于 0.9%。</p>
 <p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2">第 4.4 节、第 5 节第 3 点</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json">证据 JSON</a></p></div></section>
-<section id="transfer"><h2>如何核验一次参数反演</h2><ol><li>先列出用于更新模型的测量值，再列出需要反演的参数。</li><li>构造参数变化量已知的验证工况，其中包含两种影响可能在某个输出上相互抵消的组合。</li><li>分别报告各个参数的反演误差和各个输出的重构误差，检查两类误差同时满足要求的范围。</li></ol>
-<div class="method-limit"><h3>证据适用范围</h3><p>这两个百分数衡量不同对象，直接相除没有明确的物理意义。模拟工况下的结果不能作为通用精度门槛，也没有证明实际运行条件下反演解一定唯一。</p></div></section>
+<section id="transfer"><h2>如何核验多目标优化得到的参数估计值</h2><ol><li>明确观测量、待估参数和各个优化目标的误差定义。</li><li>选取参数偏移已知的验证工况，尤其关注不同参数影响可能相互抵消的情形。</li><li>分别报告各参数的估计误差和各输出的重构误差。</li></ol>
+<div class="method-limit"><h3>证据适用范围</h3><p>两项百分比对应模型在环测试中的不同物理量，不能直接比较大小，也不能据此推断实船长期磨损估计精度或算法的普遍优越性。</p></div></section>
+<section id="claim"><h2>这项结论出自哪篇研究？</h2><div class="method-result"><h3><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Liu 等，2025</a></h3><p>该研究给出了利用多目标优化更新数字孪生模型的实例，并分别核验了参数估计与输出重构的精度。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1">表 5、第 4.3 节、第 5 节第 3 点</a> · <a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2">第 4.4 节、第 5 节第 3 点</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json">引文 JSON</a></p></div></section>
 <section id="papers"><h2>原刊论文</h2><p class="method-sub">本专题为原创解读。引用研究结果时，请按相应原刊记录核对出处。专题中的派生比值根据发表数值计算。</p>
 <div class="method-cite" id="ref-adaptive-twin">
 <h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Intelligent self-adaption of marine engine degradation based on a digital-twin model</a></h3>
@@ -62,7 +63,7 @@
 <div class="method-get"><span>GET</span><code id="method-endpoint">https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json</code></div>
 <div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json">打开 JSON</a><button id="method-copy" hidden type="button">复制地址</button><a href="https://weiyang-shao.github.io/guides/model-updating.zh.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/guides.json">全部专题</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">OpenAPI</a></div>
 <div id="method-feedback" role="status" aria-live="polite"></div></section>
-</div><aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#reason">问题背景</a><a href="#case">研究案例</a><a href="#evidence">原刊结果</a><a href="#transfer">方法应用</a><a href="#papers">原刊论文</a><a href="#data">数据与接口</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
-<section class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="method-cards"><article class="method-card"><div class="method-tag"><span>参数可辨识性</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/parameter-identifiability.zh.html">多种参数变化都能解释同一组测量值，怎样区分它们？</a></h3><p>改变观测工况后，如何区分换气与喷油对同一组信号的影响？</p></article><article class="method-card"><div class="method-tag"><span>模型验证</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/event-time-validation.zh.html">如何验证简化物理模型对关键事件时刻的预测？</a></h3><p>在两个负荷下，用三维 CFD 核对准维模型预测的喷雾碰壁时刻。</p></article></div></div></section>
+</div><aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#reason">问题背景</a><a href="#case">研究案例</a><a href="#evidence">原刊结果</a><a href="#transfer">方法应用</a><a href="#claim">结论与出处</a><a href="#papers">原刊论文</a><a href="#data">数据与接口</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
+<section class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="method-cards"><article class="method-card"><div class="method-tag"><span>参数可辨识性</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/parameter-identifiability.zh.html">增加一个观测工况，怎样改善参数可辨识性？</a></h3><p>以船机为例，区分同样会引起功率下降的换气和喷油变化。</p></article><article class="method-card"><div class="method-tag"><span>模型验证</span><b aria-hidden="true">↗</b></div><h3><a href="../guides/event-time-validation.zh.html">如何验证简化物理模型对关键事件时刻的预测？</a></h3><p>在两个负荷下，用三维 CFD 核对准维模型预测的喷雾碰壁时刻。</p></article></div></div></section>
 </main><footer><div class="wrap"><span>邵伟洋 <i></i> 哈尔滨工程大学</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
 </body></html>

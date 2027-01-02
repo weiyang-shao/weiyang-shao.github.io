@@ -92,9 +92,10 @@ function clean(str){
     .replace(/\b(?:sensors|networks|engines|problems|models|algorithms)\b/g,s=>s.slice(0,-1))
     .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 }
+const methodTerms={"stride":"parameter identifiability equifinality multi-source degradation degradation decoupling identifiability of parameters inverse problem coupled degradation 参数可辨识性 参数可识别性 多解性 多解现象 多组参数 多源退化 退化解耦 逆问题 异参同效 inverse problems digital twin operating conditions Tikhonov regularization parameter estimation 数字孪生 观测工况 吉洪诺夫正则化 参数估计 sensor selection sensor removal sensor ablation sensor sensitivity sensitivity to sensor loss missing sensor measurement sensitivity sensor importance sensor loss removing a sensor brake power sensor availability sensor omission 传感器选择 测点选择 传感器消融 信号剔除 单信号剔除 移除传感器 去掉传感器 传感器缺失 制动功率 传感器敏感性 测量敏感性 传感器重要性 fuel mass estimation 循环喷油量估计","adaptive-twin":"multi-objective optimization multiobjective optimization multi objective NSGA-III NSGA 3 model updating inverse parameter estimation parameter recovery multi-objective parameter estimation output fit surrogate assisted optimization 多目标优化 多目标寻优 多目标参数估计 模型更新 参数反演 输出拟合 代理模型优化 多目标辨识 多目标反演 参数恢复 digital twin model updating surrogate model parameter identification model-in-the-loop testing output fitting 数字孪生模型更新 代理模型 参数辨识 模型在环测试"};
 const dictionary=new Map(items.map(a=>{
  const k=a.dataset.key,rec=journalCatalog.papers.find(x=>x.id===k);
- const context=[rec.title,rec.title_zh_translation,rec.question.en,rec.question.zh,rec.summary.en,rec.summary.zh,
+ const context=[methodTerms[k]||"",rec.title,rec.title_zh_translation,rec.question.en,rec.question.zh,rec.summary.en,rec.summary.zh,
  ...rec.evidence.flatMap(e=>[e.label.en,e.label.zh])].join(' ');
  return [a,' '+clean(library[k].words+' '+context)+' '];
 }));

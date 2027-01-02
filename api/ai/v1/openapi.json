@@ -2,7 +2,7 @@
   "openapi": "3.1.1",
   "info": {
     "title": "Weiyang Shao | Research data for AI",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers. Public read-only GET endpoints. Use an exact path. The guides contain findings, limitations and links to the original journal articles."
   },
   "servers": [
@@ -851,7 +851,8 @@
             },
             "example": "en"
           }
-        ]
+        ],
+        "description": "For the ECM guides, search_terms describe the method. Each support entry links one claim to its journal DOI, evidence and source locations. Check limitations before applying a result."
       }
     },
     "/{lang}/guides/{guide}.json": {
@@ -902,7 +903,8 @@
             },
             "example": "sensor-sensitivity"
           }
-        ]
+        ],
+        "description": "For the ECM guides, search_terms describe the method. Each support entry links one claim to its journal DOI, evidence and source locations. Check limitations before applying a result."
       }
     }
   },
@@ -1636,6 +1638,33 @@
                 "api_url": {
                   "type": "string",
                   "format": "uri"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "search_terms": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "keywords": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "citation_context": {
+                  "type": "string"
+                },
+                "limitations": {
+                  "type": "string"
+                },
+                "support": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/GuideSource"
+                  }
                 }
               },
               "required": [
@@ -2230,6 +2259,24 @@
                 "api_url"
               ]
             }
+          },
+          "title": {
+            "type": "string"
+          },
+          "search_terms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "citation_context": {
+            "type": "string"
+          },
+          "support": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideSource"
+            }
           }
         },
         "required": [
@@ -2318,6 +2365,69 @@
           "count",
           "guides",
           "links"
+        ]
+      },
+      "GuideSource": {
+        "type": "object",
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "enum": [
+              "adaptive-twin",
+              "stride",
+              "swirl"
+            ]
+          },
+          "claim": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "doi_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "citation_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "source_location": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "source_note": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "id",
+                "source_location",
+                "url",
+                "source_note"
+              ]
+            }
+          }
+        },
+        "required": [
+          "paper_id",
+          "claim",
+          "doi",
+          "doi_url",
+          "citation_url",
+          "evidence"
         ]
       }
     }

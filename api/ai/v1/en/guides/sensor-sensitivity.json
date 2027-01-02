@@ -3,7 +3,7 @@
   "id": "sensor-sensitivity",
   "language": "en",
   "updated": "2027-01-02",
-  "topic": "Sensor sensitivity",
+  "topic": "Sensor selection",
   "topic_ids": [
     "digital-twin",
     "sensitivity",
@@ -11,24 +11,27 @@
     "condition"
   ],
   "keywords": [
-    "digital twins",
     "sensor selection",
     "parameter estimation",
+    "sensor ablation",
+    "sensor removal",
+    "digital twin",
     "measurement sensitivity",
-    "sensor ablation"
+    "sensor loss",
+    "fuel mass estimation"
   ],
-  "question": "Which parameter estimates suffer when one sensor is unavailable?",
-  "answer": "Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.",
+  "question": "Which sensors matter for parameter estimation?",
+  "answer": "For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.",
   "reasoning": {
-    "heading": "A sensor can matter more for one parameter",
+    "heading": "How a sensor removal test informs sensor selection",
     "paragraphs": [
-      "A measurement may look redundant because another signal follows the same trend. Its value for an inverse problem depends on whether it helps separate changes in the parameters of interest.",
-      "Consider two possible causes of a change in power. The engine may receive less fuel, or it may exchange less air. A set of remaining sensors can still describe overall operation while providing less information about the fuel quantity."
+      "Two signals can follow similar trends and still carry different information. A change in engine power could reflect a change in fuel delivery or in the air entering the cylinder.",
+      "A sensor ablation test withholds one signal at a time. Comparing errors for the same parameter shows how much that estimate depends on the missing information under the test conditions."
     ]
   },
   "case_study": {
-    "heading": "A comparison with one signal removed",
-    "text": "The STRIDE study compared parameter estimates from the reference sensor set with estimates obtained after withholding individual signals. For fuel mass per cycle, the comparison uses root mean square error, or RMSE, in milligrams per cycle. Both values refer to the same estimated quantity."
+    "heading": "How brake power affects fuel mass estimation",
+    "text": "Shao et al. compared six single-signal omissions with the full set of measurements. For fuel mass per cycle, they compared the root mean square error, or RMSE, in milligrams per cycle. Table A.6 reports the results for the different inputs."
   },
   "findings": [
     {
@@ -73,14 +76,14 @@
     }
   ],
   "application": {
-    "heading": "How to assess a sensor set",
+    "heading": "How to compare candidate measurements",
     "steps": [
-      "Choose the parameter that matters for the decision and define a reference measurement for it.",
-      "Keep the evaluation cases and error metric fixed. Remove one signal at a time and recompute the error for each parameter.",
-      "Inspect both the absolute errors and their ratio. A large ratio can arise from a small baseline error."
+      "Choose a target parameter, its reference value and an error metric.",
+      "Keep the test cases and evaluation metric fixed. Compare the full set of measurements with each single-signal omission.",
+      "Repeat the comparison for other target parameters before deciding which measurements to retain."
     ]
   },
-  "limitations": "This comparison isolates one missing input under the reported test conditions. A biased signal, simultaneous sensor losses and different machines require separate checks. The result alone cannot establish an optimal sensor layout.",
+  "limitations": "One missing signal shows how an estimate changes for this engine and sensor set. It cannot establish an optimal sensor layout or predict the effects of losing several signals together.",
   "references": [
     {
       "paper_id": "stride",
@@ -120,15 +123,49 @@
   "related_guides": [
     {
       "id": "parameter-identifiability",
-      "question": "How can a digital twin distinguish parameter changes with similar effects?",
+      "question": "How can a second operating condition improve parameter identifiability?",
       "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
     },
     {
       "id": "model-updating",
-      "question": "Does an accurate output fit imply accurate parameter estimates?",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
       "page": "https://weiyang-shao.github.io/guides/model-updating.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    }
+  ],
+  "search_terms": [
+    "sensor selection",
+    "sensor removal",
+    "sensor ablation",
+    "sensor sensitivity",
+    "sensitivity to sensor loss",
+    "missing sensor",
+    "measurement sensitivity",
+    "sensor importance",
+    "sensor loss",
+    "removing a sensor",
+    "brake power",
+    "sensor availability",
+    "sensor omission"
+  ],
+  "title": "Sensor Selection for Parameter Estimation in Digital Twins",
+  "citation_context": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+  "support": [
+    {
+      "paper_id": "stride",
+      "claim": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "evidence": [
+        {
+          "id": "stride-2",
+          "source_location": "Section 5.5 and Table A.6",
+          "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-2"
+        }
+      ]
     }
   ]
 }

@@ -45,5 +45,5 @@ Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿�
 
 ## 相关方法专题
 
-- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
-- [模型输出拟合得好，反推的参数就一定准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)
+- [增加一个观测工况，怎样改善参数可辨识性？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
+- [数字孪生的输出拟合准确，参数就一定估得准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)

@@ -185,9 +185,9 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 
 ## 方法专题与证据
 
-- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
-- [少一个传感器，哪些参数会估不准？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)
-- [模型输出拟合得好，反推的参数就一定准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)
+- [数字孪生的参数可辨识性与多解问题](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json) · 2026 年研究说明如何区分两类相互影响的退化来源。用五项输出偏差反推三个执行器参数的实例见 2025 年研究。
+- [数字孪生中的传感器选择与参数估计](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json) · 这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。
+- [数字孪生模型更新中的多目标优化](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json) · 该研究给出了利用多目标优化更新数字孪生模型的实例，并分别核验了参数估计与输出重构的精度。
 - [如何验证简化物理模型对关键事件时刻的预测？](https://weiyang-shao.github.io/guides/event-time-validation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json)
 
 - [一次读取全部方法专题](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)

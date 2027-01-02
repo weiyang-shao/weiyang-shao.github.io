@@ -3,7 +3,7 @@
   "id": "sensor-sensitivity",
   "language": "zh",
   "updated": "2027-01-02",
-  "topic": "传感器敏感性",
+  "topic": "传感器选择",
   "topic_ids": [
     "digital-twin",
     "sensitivity",
@@ -11,24 +11,27 @@
     "condition"
   ],
   "keywords": [
-    "数字孪生",
     "传感器选择",
     "参数估计",
+    "传感器消融",
+    "单信号剔除",
+    "数字孪生",
     "测量敏感性",
-    "单信号剔除"
+    "传感器缺失",
+    "循环喷油量估计"
   ],
-  "question": "少一个传感器，哪些参数会估不准？",
-  "answer": "逐一移除测量信号，再分别计算各参数的估计误差，就能看出哪项估计受影响最大。在一组船用柴油机试验中，去掉制动功率信号后，循环喷油量的估计误差约为原来的 2.43 倍。",
+  "question": "做参数估计时，哪些传感器更重要？",
+  "answer": "选择传感器时，可以逐一去掉测量信号，比较每个参数的估计误差。在船机数字孪生的测试中，移除制动功率信号后，循环喷油量的估计误差升至原来的两倍以上。",
   "reasoning": {
-    "heading": "同一项测量对不同参数的作用可能不同",
+    "heading": "传感器选择如何利用单信号剔除结果",
     "paragraphs": [
-      "两路信号即使变化趋势相近，也可能分别携带不同的信息。判断一项测量能否省去，要看它对区分待估参数的变化有多大帮助。",
-      "以功率变化为例，喷入的燃油减少和进入气缸的空气减少都可能导致功率下降。剩余传感器或许仍能反映设备的整体运行状态，但对每个循环喷入多少燃油的约束可能减弱。"
+      "两路信号即使变化趋势接近，对参数估计的作用也可能不同。发动机功率变化可能来自喷油量变化，也可能来自气缸进气量变化。",
+      "传感器消融试验每次只剔除一路测量信号。在相同工况下对比同一参数的估计误差，就能看出这项估计对缺失信号的依赖程度。"
     ]
   },
   "case_study": {
-    "heading": "比较移除一项信号前后的误差",
-    "text": "STRIDE 研究以原传感器组合为基准，逐一去掉输入信号，比较各参数的估计结果。对于循环喷油量，前后两次比较使用相同的物理量和误差指标，即以毫克每循环表示的均方根误差。"
+    "heading": "制动功率信号对循环喷油量估计的影响",
+    "text": "Shao 等设置了六种单信号缺失工况，与测量信号齐全的基准进行对比。对于循环喷油量，研究人员采用均方根误差评价估计精度，单位为 mg/cyc。表 A.6 列出了各项对比。"
   },
   "findings": [
     {
@@ -73,14 +76,14 @@
     }
   ],
   "application": {
-    "heading": "怎样评估一组传感器",
+    "heading": "怎样比较不同测量信号的作用",
     "steps": [
-      "先明确工程决策需要估计哪个参数，并为它选定可核对的参考值。",
-      "固定验证工况和误差指标，每次只去掉一路信号，分别重算各个参数的误差。",
-      "同时检查绝对误差和前后比值。基准误差很小时，较小的绝对变化也可能带来很大的比值。"
+      "选定待估参数，明确参考值和误差指标。",
+      "保持验证工况和评价指标一致，逐项比较信号齐全时和缺失一路信号时的误差。",
+      "对其他待估参数也做相同的比较，再判断应当保留哪些测量信号。"
     ]
   },
-  "limitations": "该比较反映文中工况下单一输入缺失的影响。信号偏置、多路信号同时缺失以及其他设备都需要另做验证。这个结果不足以确定最佳传感器布局。",
+  "limitations": "该结果反映原发动机和传感器组合在缺失一路信号时的误差变化，无法确定最优传感器布局或多路信号同时缺失的影响。",
   "references": [
     {
       "paper_id": "stride",
@@ -120,15 +123,48 @@
   "related_guides": [
     {
       "id": "parameter-identifiability",
-      "question": "多种参数变化都能解释同一组测量值，怎样区分它们？",
+      "question": "增加一个观测工况，怎样改善参数可辨识性？",
       "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
     },
     {
       "id": "model-updating",
-      "question": "模型输出拟合得好，反推的参数就一定准吗？",
+      "question": "数字孪生的输出拟合准确，参数就一定估得准吗？",
       "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+    }
+  ],
+  "search_terms": [
+    "传感器选择",
+    "测点选择",
+    "传感器消融",
+    "信号剔除",
+    "单信号剔除",
+    "移除传感器",
+    "去掉传感器",
+    "传感器缺失",
+    "制动功率",
+    "传感器敏感性",
+    "测量敏感性",
+    "传感器重要性"
+  ],
+  "title": "数字孪生中的传感器选择与参数估计",
+  "citation_context": "这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。",
+  "support": [
+    {
+      "paper_id": "stride",
+      "claim": "这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "evidence": [
+        {
+          "id": "stride-2",
+          "source_location": "第 5.5 节、表 A.6",
+          "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2"
+        }
+      ]
     }
   ]
 }

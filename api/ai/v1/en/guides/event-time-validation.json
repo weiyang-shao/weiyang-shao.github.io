@@ -134,13 +134,13 @@
   "related_guides": [
     {
       "id": "model-updating",
-      "question": "Does an accurate output fit imply accurate parameter estimates?",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
       "page": "https://weiyang-shao.github.io/guides/model-updating.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
     },
     {
       "id": "parameter-identifiability",
-      "question": "How can a digital twin distinguish parameter changes with similar effects?",
+      "question": "How can a second operating condition improve parameter identifiability?",
       "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
     }

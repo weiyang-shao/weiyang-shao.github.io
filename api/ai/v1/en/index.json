@@ -311,8 +311,8 @@
     {
       "id": "parameter-identifiability",
       "topic": "Parameter identifiability",
-      "question": "How can a digital twin distinguish parameter changes with similar effects?",
-      "answer": "A second operating condition can reveal a difference that the first one hides. Choose a condition in which one influence weakens, estimate the remaining effects, then carry those estimates into the original condition.",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "answer": "Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.",
       "paper_ids": [
         "stride",
         "adaptive-twin"
@@ -322,13 +322,73 @@
         "stride-3"
       ],
       "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json",
+      "title": "Parameter Identifiability and Equifinality in Digital Twins",
+      "keywords": [
+        "parameter identifiability",
+        "equifinality",
+        "inverse problems",
+        "digital twin",
+        "multi-source degradation",
+        "operating conditions",
+        "Tikhonov regularization",
+        "parameter estimation"
+      ],
+      "search_terms": [
+        "parameter identifiability",
+        "equifinality",
+        "multi-source degradation",
+        "degradation decoupling",
+        "identifiability of parameters",
+        "inverse problem",
+        "coupled degradation"
+      ],
+      "citation_context": "The 2026 study supports an example of separating two coupled sources of degradation. The 2025 study describes how to estimate three actuator offsets from five output deviations.",
+      "limitations": "The two-stage result applies to the tested engine model and operating conditions. It does not establish a unique inverse solution for every parameter combination.",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "Using a second operating condition to separate valve and injection changes.",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-1",
+              "source_location": "Section 5.4 and Table A.5",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-1"
+            },
+            {
+              "id": "stride-3",
+              "source_location": "Sections 4.2 and 4.4, Table 3",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-3.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-3"
+            }
+          ]
+        },
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "Estimating three actuator offsets from five output deviations.",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sensor-sensitivity",
-      "topic": "Sensor sensitivity",
-      "question": "Which parameter estimates suffer when one sensor is unavailable?",
-      "answer": "Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.",
+      "topic": "Sensor selection",
+      "question": "Which sensors matter for parameter estimation?",
+      "answer": "For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.",
       "paper_ids": [
         "stride"
       ],
@@ -336,13 +396,58 @@
         "stride-2"
       ],
       "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json",
+      "title": "Sensor Selection for Parameter Estimation in Digital Twins",
+      "keywords": [
+        "sensor selection",
+        "parameter estimation",
+        "sensor ablation",
+        "sensor removal",
+        "digital twin",
+        "measurement sensitivity",
+        "sensor loss",
+        "fuel mass estimation"
+      ],
+      "search_terms": [
+        "sensor selection",
+        "sensor removal",
+        "sensor ablation",
+        "sensor sensitivity",
+        "sensitivity to sensor loss",
+        "missing sensor",
+        "measurement sensitivity",
+        "sensor importance",
+        "sensor loss",
+        "removing a sensor",
+        "brake power",
+        "sensor availability",
+        "sensor omission"
+      ],
+      "citation_context": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+      "limitations": "One missing signal shows how an estimate changes for this engine and sensor set. It cannot establish an optimal sensor layout or predict the effects of losing several signals together.",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-2",
+              "source_location": "Section 5.5 and Table A.6",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "model-updating",
-      "topic": "Model updating",
-      "question": "Does an accurate output fit imply accurate parameter estimates?",
-      "answer": "No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.",
+      "topic": "Multi-objective optimization",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
+      "answer": "Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.",
       "paper_ids": [
         "adaptive-twin"
       ],
@@ -351,7 +456,56 @@
         "adaptive-twin-2"
       ],
       "page": "https://weiyang-shao.github.io/guides/model-updating.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json",
+      "title": "Multi-Objective Optimization for Digital Twin Model Updating",
+      "keywords": [
+        "multi-objective optimization",
+        "digital twin model updating",
+        "NSGA-III",
+        "inverse parameter estimation",
+        "surrogate model",
+        "parameter identification",
+        "model-in-the-loop testing",
+        "output fitting"
+      ],
+      "search_terms": [
+        "multi-objective optimization",
+        "multiobjective optimization",
+        "multi objective",
+        "NSGA-III",
+        "NSGA 3",
+        "model updating",
+        "inverse parameter estimation",
+        "parameter recovery",
+        "multi-objective parameter estimation",
+        "output fit",
+        "surrogate assisted optimization"
+      ],
+      "citation_context": "The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs.",
+      "limitations": "The two percentages describe different quantities in model-in-the-loop tests. They do not measure long-term wear at sea or establish that one optimizer outperforms all alternatives.",
+      "support": [
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs.",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1"
+            },
+            {
+              "id": "adaptive-twin-2",
+              "source_location": "Section 4.4 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "event-time-validation",

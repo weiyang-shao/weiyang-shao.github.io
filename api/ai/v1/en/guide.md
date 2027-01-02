@@ -60,9 +60,11 @@ A null DOI means that registration is unverified. This includes the diesel and m
 
 ## Methods and evidence
 
-- [How can a digital twin distinguish parameter changes with similar effects?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
-- [Which parameter estimates suffer when one sensor is unavailable?](https://weiyang-shao.github.io/guides/sensor-sensitivity.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json)
-- [Does an accurate output fit imply accurate parameter estimates?](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json)
+- [Parameter Identifiability and Equifinality in Digital Twins](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json) · The 2026 study supports an example of separating two coupled sources of degradation. The 2025 study describes how to estimate three actuator offsets from five output deviations.
+- [Sensor Selection for Parameter Estimation in Digital Twins](https://weiyang-shao.github.io/guides/sensor-sensitivity.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json) · This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.
+- [Multi-Objective Optimization for Digital Twin Model Updating](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json) · The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs.
 - [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)
 
 - [Read all method guides](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)
+
+For a method term, match search_terms in the index, follow api_url, then use support to find the DOI and source location for each claim. Read limitations before citing. The browser tool get_method_guide accepts a query in English or Chinese. Static GET paths do not accept search queries.

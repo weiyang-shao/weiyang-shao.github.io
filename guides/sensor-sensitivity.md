@@ -1,18 +1,20 @@
-# Which parameter estimates suffer when one sensor is unavailable?
+# Sensor Selection for Parameter Estimation in Digital Twins
+
+Which sensors matter for parameter estimation?
 
 Method guide · Weiyang Shao · 2027-01-02
 
-Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.
+For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.
 
-## A sensor can matter more for one parameter
+## How a sensor removal test informs sensor selection
 
-A measurement may look redundant because another signal follows the same trend. Its value for an inverse problem depends on whether it helps separate changes in the parameters of interest.
+Two signals can follow similar trends and still carry different information. A change in engine power could reflect a change in fuel delivery or in the air entering the cylinder.
 
-Consider two possible causes of a change in power. The engine may receive less fuel, or it may exchange less air. A set of remaining sensors can still describe overall operation while providing less information about the fuel quantity.
+A sensor ablation test withholds one signal at a time. Comparing errors for the same parameter shows how much that estimate depends on the missing information under the test conditions.
 
-## A comparison with one signal removed
+## How brake power affects fuel mass estimation
 
-The STRIDE study compared parameter estimates from the reference sensor set with estimates obtained after withholding individual signals. For fuel mass per cycle, the comparison uses root mean square error, or RMSE, in milligrams per cycle. Both values refer to the same estimated quantity.
+Shao et al. compared six single-signal omissions with the full set of measurements. For fuel mass per cycle, they compared the root mean square error, or RMSE, in milligrams per cycle. Table A.6 reports the results for the different inputs.
 
 ## Reported results
 
@@ -26,15 +28,19 @@ With the brake power signal available, the RMSE was 1.77 mg/cyc. With that signa
 
 Dividing 4.30 by 1.77 gives about 2.43. This ratio uses the rounded values from the paper. It describes the change in error, not a change in fuel consumption.
 
-## How to assess a sensor set
+## How to compare candidate measurements
 
-1. Choose the parameter that matters for the decision and define a reference measurement for it.
-2. Keep the evaluation cases and error metric fixed. Remove one signal at a time and recompute the error for each parameter.
-3. Inspect both the absolute errors and their ratio. A large ratio can arise from a small baseline error.
+1. Choose a target parameter, its reference value and an error metric.
+2. Keep the test cases and evaluation metric fixed. Compare the full set of measurements with each single-signal omission.
+3. Repeat the comparison for other target parameters before deciding which measurements to retain.
 
 ## Scope
 
-This comparison isolates one missing input under the reported test conditions. A biased signal, simultaneous sensor losses and different machines require separate checks. The result alone cannot establish an optimal sensor layout.
+One missing signal shows how an estimate changes for this engine and sensor set. It cannot establish an optimal sensor layout or predict the effects of losing several signals together.
+
+## Which study supports this claim?
+
+[10.1016/j.enconman.2026.121589](https://doi.org/10.1016/j.enconman.2026.121589) · This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6. [Section 5.5 and Table A.6](https://weiyang-shao.github.io/papers/stride.html#stride-2)
 
 ## Journal articles
 

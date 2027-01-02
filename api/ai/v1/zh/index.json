@@ -311,8 +311,8 @@
     {
       "id": "parameter-identifiability",
       "topic": "参数可辨识性",
-      "question": "多种参数变化都能解释同一组测量值，怎样区分它们？",
-      "answer": "可以增加一个能拉开各参数影响差异的观测工况。先在其中一种影响减弱时估计其余参数，再把这组估计用于约束原工况下的反演。",
+      "question": "增加一个观测工况，怎样改善参数可辨识性？",
+      "answer": "选择一个能减弱其中一种影响的工况。船机研究人员据此先估计换气参数的变化，再用这组结果约束喷油参数的反演。",
       "paper_ids": [
         "stride",
         "adaptive-twin"
@@ -322,13 +322,75 @@
         "stride-3"
       ],
       "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "title": "数字孪生的参数可辨识性与多解问题",
+      "keywords": [
+        "参数可辨识性",
+        "多解现象",
+        "逆问题",
+        "数字孪生",
+        "多源退化",
+        "观测工况",
+        "吉洪诺夫正则化",
+        "参数估计"
+      ],
+      "search_terms": [
+        "参数可辨识性",
+        "参数可识别性",
+        "多解性",
+        "多解现象",
+        "多组参数",
+        "多源退化",
+        "退化解耦",
+        "逆问题",
+        "异参同效"
+      ],
+      "citation_context": "2026 年研究说明如何区分两类相互影响的退化来源。用五项输出偏差反推三个执行器参数的实例见 2025 年研究。",
+      "limitations": "两阶段结果适用于原研究的发动机模型和验证工况，不能据此证明任意参数组合下的反演解都唯一。",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "利用第二个观测工况区分换气与喷油变化。",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-1",
+              "source_location": "第 5.4 节、表 A.5",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1"
+            },
+            {
+              "id": "stride-3",
+              "source_location": "第 4.2、4.4 节及表 3",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-3.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-3"
+            }
+          ]
+        },
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "从五项输出偏差估计三个执行器参数的偏移。",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sensor-sensitivity",
-      "topic": "传感器敏感性",
-      "question": "少一个传感器，哪些参数会估不准？",
-      "answer": "逐一移除测量信号，再分别计算各参数的估计误差，就能看出哪项估计受影响最大。在一组船用柴油机试验中，去掉制动功率信号后，循环喷油量的估计误差约为原来的 2.43 倍。",
+      "topic": "传感器选择",
+      "question": "做参数估计时，哪些传感器更重要？",
+      "answer": "选择传感器时，可以逐一去掉测量信号，比较每个参数的估计误差。在船机数字孪生的测试中，移除制动功率信号后，循环喷油量的估计误差升至原来的两倍以上。",
       "paper_ids": [
         "stride"
       ],
@@ -336,13 +398,57 @@
         "stride-2"
       ],
       "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
+      "title": "数字孪生中的传感器选择与参数估计",
+      "keywords": [
+        "传感器选择",
+        "参数估计",
+        "传感器消融",
+        "单信号剔除",
+        "数字孪生",
+        "测量敏感性",
+        "传感器缺失",
+        "循环喷油量估计"
+      ],
+      "search_terms": [
+        "传感器选择",
+        "测点选择",
+        "传感器消融",
+        "信号剔除",
+        "单信号剔除",
+        "移除传感器",
+        "去掉传感器",
+        "传感器缺失",
+        "制动功率",
+        "传感器敏感性",
+        "测量敏感性",
+        "传感器重要性"
+      ],
+      "citation_context": "这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。",
+      "limitations": "该结果反映原发动机和传感器组合在缺失一路信号时的误差变化，无法确定最优传感器布局或多路信号同时缺失的影响。",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-2",
+              "source_location": "第 5.5 节、表 A.6",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "model-updating",
-      "topic": "模型更新",
-      "question": "模型输出拟合得好，反推的参数就一定准吗？",
-      "answer": "不一定。两个参数的影响可能相互补偿，使输出看起来很准。核验模型更新结果时，既要比较预测输出与观测值，也要用已知的参数变化量检查反演结果。",
+      "topic": "多目标优化",
+      "question": "数字孪生的输出拟合准确，参数就一定估得准吗？",
+      "answer": "不一定。不同参数对同一输出的影响可能相互抵消。一项船机研究用多目标优化估计三个执行器参数的偏移，再与预先设定的偏移量逐项核对。",
       "paper_ids": [
         "adaptive-twin"
       ],
@@ -351,7 +457,55 @@
         "adaptive-twin-2"
       ],
       "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "title": "数字孪生模型更新中的多目标优化",
+      "keywords": [
+        "多目标优化",
+        "数字孪生模型更新",
+        "NSGA-III",
+        "参数反演",
+        "代理模型",
+        "参数辨识",
+        "模型在环测试",
+        "输出拟合"
+      ],
+      "search_terms": [
+        "多目标优化",
+        "多目标寻优",
+        "多目标参数估计",
+        "模型更新",
+        "参数反演",
+        "输出拟合",
+        "代理模型优化",
+        "多目标辨识",
+        "多目标反演",
+        "参数恢复"
+      ],
+      "citation_context": "该研究给出了利用多目标优化更新数字孪生模型的实例，并分别核验了参数估计与输出重构的精度。",
+      "limitations": "两项百分比对应模型在环测试中的不同物理量，不能直接比较大小，也不能据此推断实船长期磨损估计精度或算法的普遍优越性。",
+      "support": [
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "该研究给出了利用多目标优化更新数字孪生模型的实例，并分别核验了参数估计与输出重构的精度。",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1"
+            },
+            {
+              "id": "adaptive-twin-2",
+              "source_location": "第 4.4 节、第 5 节第 3 点",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "event-time-validation",

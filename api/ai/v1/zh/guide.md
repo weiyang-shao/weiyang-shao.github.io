@@ -68,9 +68,11 @@ DOI 为空表示注册尚未核实。柴油与甲醇研究保留校样核验标�
 
 ## 方法专题与证据
 
-- [多种参数变化都能解释同一组测量值，怎样区分它们？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
-- [少一个传感器，哪些参数会估不准？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)
-- [模型输出拟合得好，反推的参数就一定准吗？](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json)
+- [数字孪生的参数可辨识性与多解问题](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json) · 2026 年研究说明如何区分两类相互影响的退化来源。用五项输出偏差反推三个执行器参数的实例见 2025 年研究。
+- [数字孪生中的传感器选择与参数估计](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json) · 这项试验支持讨论缺少某一测量信号会怎样改变特定参数的估计误差。对照结果见第 5.5 节和表 A.6。
+- [数字孪生模型更新中的多目标优化](https://weiyang-shao.github.io/guides/model-updating.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json) · 该研究给出了利用多目标优化更新数字孪生模型的实例，并分别核验了参数估计与输出重构的精度。
 - [如何验证简化物理模型对关键事件时刻的预测？](https://weiyang-shao.github.io/guides/event-time-validation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json)
 
 - [一次读取全部方法专题](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)
+
+按方法查找时，在目录中匹配 search_terms，打开 api_url，通过 support 核对每项结论的 DOI 和原文位置，并阅读 limitations。浏览器工具 get_method_guide 接受中英文 query。静态 GET 文件不处理检索参数。

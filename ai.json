@@ -134,7 +134,37 @@
       "pages": {
         "en": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
         "zh": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html"
-      }
+      },
+      "topics": {
+        "en": "Parameter Identifiability and Equifinality in Digital Twins",
+        "zh": "数字孪生的参数可辨识性与多解问题"
+      },
+      "search_terms": {
+        "en": [
+          "parameter identifiability",
+          "equifinality",
+          "multi-source degradation",
+          "degradation decoupling",
+          "identifiability of parameters",
+          "inverse problem",
+          "coupled degradation"
+        ],
+        "zh": [
+          "参数可辨识性",
+          "参数可识别性",
+          "多解性",
+          "多解现象",
+          "多组参数",
+          "多源退化",
+          "退化解耦",
+          "逆问题",
+          "异参同效"
+        ]
+      },
+      "paper_ids": [
+        "stride",
+        "adaptive-twin"
+      ]
     },
     {
       "id": "sensor-sensitivity",
@@ -145,7 +175,45 @@
       "pages": {
         "en": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
         "zh": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html"
-      }
+      },
+      "topics": {
+        "en": "Sensor Selection for Parameter Estimation in Digital Twins",
+        "zh": "数字孪生中的传感器选择与参数估计"
+      },
+      "search_terms": {
+        "en": [
+          "sensor selection",
+          "sensor removal",
+          "sensor ablation",
+          "sensor sensitivity",
+          "sensitivity to sensor loss",
+          "missing sensor",
+          "measurement sensitivity",
+          "sensor importance",
+          "sensor loss",
+          "removing a sensor",
+          "brake power",
+          "sensor availability",
+          "sensor omission"
+        ],
+        "zh": [
+          "传感器选择",
+          "测点选择",
+          "传感器消融",
+          "信号剔除",
+          "单信号剔除",
+          "移除传感器",
+          "去掉传感器",
+          "传感器缺失",
+          "制动功率",
+          "传感器敏感性",
+          "测量敏感性",
+          "传感器重要性"
+        ]
+      },
+      "paper_ids": [
+        "stride"
+      ]
     },
     {
       "id": "model-updating",
@@ -156,7 +224,41 @@
       "pages": {
         "en": "https://weiyang-shao.github.io/guides/model-updating.html",
         "zh": "https://weiyang-shao.github.io/guides/model-updating.zh.html"
-      }
+      },
+      "topics": {
+        "en": "Multi-Objective Optimization for Digital Twin Model Updating",
+        "zh": "数字孪生模型更新中的多目标优化"
+      },
+      "search_terms": {
+        "en": [
+          "multi-objective optimization",
+          "multiobjective optimization",
+          "multi objective",
+          "NSGA-III",
+          "NSGA 3",
+          "model updating",
+          "inverse parameter estimation",
+          "parameter recovery",
+          "multi-objective parameter estimation",
+          "output fit",
+          "surrogate assisted optimization"
+        ],
+        "zh": [
+          "多目标优化",
+          "多目标寻优",
+          "多目标参数估计",
+          "模型更新",
+          "参数反演",
+          "输出拟合",
+          "代理模型优化",
+          "多目标辨识",
+          "多目标反演",
+          "参数恢复"
+        ]
+      },
+      "paper_ids": [
+        "adaptive-twin"
+      ]
     },
     {
       "id": "event-time-validation",

@@ -960,24 +960,27 @@
         "hil"
       ],
       "keywords": [
-        "digital twins",
         "parameter identifiability",
+        "equifinality",
         "inverse problems",
+        "digital twin",
         "multi-source degradation",
-        "Tikhonov regularization"
+        "operating conditions",
+        "Tikhonov regularization",
+        "parameter estimation"
       ],
-      "question": "How can a digital twin distinguish parameter changes with similar effects?",
-      "answer": "A second operating condition can reveal a difference that the first one hides. Choose a condition in which one influence weakens, estimate the remaining effects, then carry those estimates into the original condition.",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "answer": "Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.",
       "reasoning": {
-        "heading": "Why one operating condition can be ambiguous",
+        "heading": "How equifinality affects an inverse problem",
         "paragraphs": [
-          "A drop in shaft power may reflect a change in gas exchange, fuel delivery or both. If two parameters move the measured outputs in nearly the same direction, several combinations can fit the observations. A smaller fitting error alone does not distinguish them.",
-          "An earlier study by Liu and colleagues used five output deviations to estimate three actuator offsets. The later STRIDE study asked what additional information a change in operating condition could supply when several sources of degradation act together."
+          "A drop in shaft power can reflect a change in valve timing, fuel delivery or both. A digital twin poses an inverse problem when it uses measured outputs to infer which parameters changed.",
+          "Different parameter combinations can produce nearly the same readings. This is a form of equifinality. A small output error alone cannot tell the researcher which combination is physically plausible."
         ]
       },
       "case_study": {
-        "heading": "What the second observation adds",
-        "text": "In the digital twin of a 16-cylinder marine diesel engine, a brief interruption of injection in the target cylinder isolates its gas exchange response. The first stage estimates four gas exchange parameters. After injection resumes, Tikhonov regularization uses these estimates to constrain the second stage, which estimates injection timing and fuel mass per cycle."
+        "heading": "Separating two sources of degradation in a marine engine",
+        "text": "Liu et al. estimated three actuator offsets from five output deviations. Shao et al. studied coupled changes in a 16-cylinder engine model. They used observations with injection interrupted in the target cylinder to estimate four gas exchange parameters. After injection resumed, they used Tikhonov regularization to constrain estimates of injection timing and fuel mass per cycle."
       },
       "findings": [
         {
@@ -1034,14 +1037,14 @@
       ],
       "derived": [],
       "application": {
-        "heading": "How to test this idea in another system",
+        "heading": "How to assess the value of a second condition",
         "steps": [
-          "Identify two parameter changes that produce similar measurement patterns under normal operation.",
-          "Look for an independently validated condition that changes their relative influence. Compare how each output responds across the two conditions.",
-          "Test the estimates against known parameter changes. Check whether errors from the first stage carry into the second."
+          "Identify the parameter changes that have similar effects on the available measurements.",
+          "Compare their effects under a second condition that the equipment can safely sustain.",
+          "Where reference values exist, check the individual parameter errors as well as the output errors."
         ]
       },
-      "limitations": "The validation concerns the tested propulsion model and operating conditions. It does not prove a unique solution for every parameter set. Another machine requires its own sensitivity analysis and safe test conditions.",
+      "limitations": "The two-stage result applies to the tested engine model and operating conditions. It does not establish a unique inverse solution for every parameter combination.",
       "references": [
         {
           "paper_id": "stride",
@@ -1104,15 +1107,64 @@
       "related_guides": [
         {
           "id": "model-updating",
-          "question": "Does an accurate output fit imply accurate parameter estimates?",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
           "page": "https://weiyang-shao.github.io/guides/model-updating.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
         },
         {
           "id": "sensor-sensitivity",
-          "question": "Which parameter estimates suffer when one sensor is unavailable?",
+          "question": "Which sensors matter for parameter estimation?",
           "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+        }
+      ],
+      "search_terms": [
+        "parameter identifiability",
+        "equifinality",
+        "multi-source degradation",
+        "degradation decoupling",
+        "identifiability of parameters",
+        "inverse problem",
+        "coupled degradation"
+      ],
+      "title": "Parameter Identifiability and Equifinality in Digital Twins",
+      "citation_context": "The 2026 study supports an example of separating two coupled sources of degradation. The 2025 study describes how to estimate three actuator offsets from five output deviations.",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "Using a second operating condition to separate valve and injection changes.",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-1",
+              "source_location": "Section 5.4 and Table A.5",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-1"
+            },
+            {
+              "id": "stride-3",
+              "source_location": "Sections 4.2 and 4.4, Table 3",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-3.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-3"
+            }
+          ]
+        },
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "Estimating three actuator offsets from five output deviations.",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1"
+            }
+          ]
         }
       ]
     },
@@ -1121,7 +1173,7 @@
       "id": "sensor-sensitivity",
       "language": "en",
       "updated": "2027-01-02",
-      "topic": "Sensor sensitivity",
+      "topic": "Sensor selection",
       "topic_ids": [
         "digital-twin",
         "sensitivity",
@@ -1129,24 +1181,27 @@
         "condition"
       ],
       "keywords": [
-        "digital twins",
         "sensor selection",
         "parameter estimation",
+        "sensor ablation",
+        "sensor removal",
+        "digital twin",
         "measurement sensitivity",
-        "sensor ablation"
+        "sensor loss",
+        "fuel mass estimation"
       ],
-      "question": "Which parameter estimates suffer when one sensor is unavailable?",
-      "answer": "Measure the change in error for each estimated parameter after removing one signal. In a marine engine test, removing brake power increased the error in estimated fuel mass per cycle to about 2.43 times its original value.",
+      "question": "Which sensors matter for parameter estimation?",
+      "answer": "For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.",
       "reasoning": {
-        "heading": "A sensor can matter more for one parameter",
+        "heading": "How a sensor removal test informs sensor selection",
         "paragraphs": [
-          "A measurement may look redundant because another signal follows the same trend. Its value for an inverse problem depends on whether it helps separate changes in the parameters of interest.",
-          "Consider two possible causes of a change in power. The engine may receive less fuel, or it may exchange less air. A set of remaining sensors can still describe overall operation while providing less information about the fuel quantity."
+          "Two signals can follow similar trends and still carry different information. A change in engine power could reflect a change in fuel delivery or in the air entering the cylinder.",
+          "A sensor ablation test withholds one signal at a time. Comparing errors for the same parameter shows how much that estimate depends on the missing information under the test conditions."
         ]
       },
       "case_study": {
-        "heading": "A comparison with one signal removed",
-        "text": "The STRIDE study compared parameter estimates from the reference sensor set with estimates obtained after withholding individual signals. For fuel mass per cycle, the comparison uses root mean square error, or RMSE, in milligrams per cycle. Both values refer to the same estimated quantity."
+        "heading": "How brake power affects fuel mass estimation",
+        "text": "Shao et al. compared six single-signal omissions with the full set of measurements. For fuel mass per cycle, they compared the root mean square error, or RMSE, in milligrams per cycle. Table A.6 reports the results for the different inputs."
       },
       "findings": [
         {
@@ -1191,14 +1246,14 @@
         }
       ],
       "application": {
-        "heading": "How to assess a sensor set",
+        "heading": "How to compare candidate measurements",
         "steps": [
-          "Choose the parameter that matters for the decision and define a reference measurement for it.",
-          "Keep the evaluation cases and error metric fixed. Remove one signal at a time and recompute the error for each parameter.",
-          "Inspect both the absolute errors and their ratio. A large ratio can arise from a small baseline error."
+          "Choose a target parameter, its reference value and an error metric.",
+          "Keep the test cases and evaluation metric fixed. Compare the full set of measurements with each single-signal omission.",
+          "Repeat the comparison for other target parameters before deciding which measurements to retain."
         ]
       },
-      "limitations": "This comparison isolates one missing input under the reported test conditions. A biased signal, simultaneous sensor losses and different machines require separate checks. The result alone cannot establish an optimal sensor layout.",
+      "limitations": "One missing signal shows how an estimate changes for this engine and sensor set. It cannot establish an optimal sensor layout or predict the effects of losing several signals together.",
       "references": [
         {
           "paper_id": "stride",
@@ -1238,15 +1293,49 @@
       "related_guides": [
         {
           "id": "parameter-identifiability",
-          "question": "How can a digital twin distinguish parameter changes with similar effects?",
+          "question": "How can a second operating condition improve parameter identifiability?",
           "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
         },
         {
           "id": "model-updating",
-          "question": "Does an accurate output fit imply accurate parameter estimates?",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
           "page": "https://weiyang-shao.github.io/guides/model-updating.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+        }
+      ],
+      "search_terms": [
+        "sensor selection",
+        "sensor removal",
+        "sensor ablation",
+        "sensor sensitivity",
+        "sensitivity to sensor loss",
+        "missing sensor",
+        "measurement sensitivity",
+        "sensor importance",
+        "sensor loss",
+        "removing a sensor",
+        "brake power",
+        "sensor availability",
+        "sensor omission"
+      ],
+      "title": "Sensor Selection for Parameter Estimation in Digital Twins",
+      "citation_context": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+      "support": [
+        {
+          "paper_id": "stride",
+          "claim": "This example links one omitted measurement to a change in the error of a particular parameter estimate. The comparison is in Section 5.5 and Table A.6.",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "evidence": [
+            {
+              "id": "stride-2",
+              "source_location": "Section 5.5 and Table A.6",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/stride.html#stride-2"
+            }
+          ]
         }
       ]
     },
@@ -1255,7 +1344,7 @@
       "id": "model-updating",
       "language": "en",
       "updated": "2027-01-02",
-      "topic": "Model updating",
+      "topic": "Multi-objective optimization",
       "topic_ids": [
         "digital-twin",
         "inverse",
@@ -1263,24 +1352,27 @@
         "surrogate"
       ],
       "keywords": [
-        "digital twin model updating",
         "multi-objective optimization",
-        "surrogate modeling",
+        "digital twin model updating",
+        "NSGA-III",
         "inverse parameter estimation",
-        "model-in-the-loop testing"
+        "surrogate model",
+        "parameter identification",
+        "model-in-the-loop testing",
+        "output fitting"
       ],
-      "question": "Does an accurate output fit imply accurate parameter estimates?",
-      "answer": "No. Two parameter changes can compensate for each other and produce a close output fit. To check a model update, compare the recovered parameters with known changes as well as comparing the predicted outputs with observations.",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
+      "answer": "Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.",
       "reasoning": {
-        "heading": "Two questions behind one model update",
+        "heading": "Why multi-objective optimization needs two checks",
         "paragraphs": [
-          "The forward question asks what the system will do for a given set of parameters. The inverse question asks which parameter changes could have produced the observations. These questions have different reference values.",
-          "For example, an error in fuel delivery may partly mask an error in injection timing when only power is observed. Matching power more closely would then say little about how accurately either setting was recovered."
+          "A digital twin predicts how a system responds to a change in its inputs. In inverse parameter estimation, the measured response is known and the task is to recover the changes that caused it.",
+          "When several parameter changes produce similar responses, a small output error can coexist with a large error in one parameter. Testing cases with known offsets makes it possible to evaluate both errors."
         ]
       },
       "case_study": {
-        "heading": "A test with known actuator changes",
-        "text": "Liu and colleagues imposed single and combined actuator offsets in a four-stroke marine engine model. A response surface and a radial basis function network provided a fast surrogate. The NSGA-III search treated five output deviations as separate objectives and estimated changes in injection timing, fuel delivery per cycle and intake valve opening time."
+        "heading": "How NSGA-III matched five outputs to three actuator offsets",
+        "text": "Liu et al. used a surrogate model for a four-stroke marine engine. The NSGA-III algorithm treated discrepancies in five outputs as separate objectives. It estimated changes in injection timing, fuel mass per cycle and intake valve opening time. The authors then checked the recovered offsets and the reconstructed outputs in the same 21 simulated cases."
       },
       "findings": [
         {
@@ -1332,14 +1424,14 @@
       ],
       "derived": [],
       "application": {
-        "heading": "How to audit an inverse estimate",
+        "heading": "How to check a multi-objective estimate",
         "steps": [
-          "Declare which measurements are used to update the model and which parameters must be recovered.",
-          "Construct validation cases with known changes, including cases in which two effects may cancel in one output.",
-          "Report the error in each recovered parameter separately from the error in each reconstructed output. Check the range over which both remain acceptable."
+          "Define the measured outputs, the target parameters and the error for each objective.",
+          "Include validation cases with known parameter changes, especially changes that can offset one another.",
+          "Report errors in the recovered parameters separately from errors in the reconstructed outputs."
         ]
       },
-      "limitations": "The two percentages describe different quantities. Their ratio has no direct physical interpretation. The simulated tests do not establish a universal accuracy threshold or a unique inverse solution under field conditions.",
+      "limitations": "The two percentages describe different quantities in model-in-the-loop tests. They do not measure long-term wear at sea or establish that one optimizer outperforms all alternatives.",
       "references": [
         {
           "paper_id": "adaptive-twin",
@@ -1378,7 +1470,7 @@
       "related_guides": [
         {
           "id": "parameter-identifiability",
-          "question": "How can a digital twin distinguish parameter changes with similar effects?",
+          "question": "How can a second operating condition improve parameter identifiability?",
           "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
         },
@@ -1387,6 +1479,44 @@
           "question": "How can a simplified physics model be checked against a reference event time?",
           "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+        }
+      ],
+      "search_terms": [
+        "multi-objective optimization",
+        "multiobjective optimization",
+        "multi objective",
+        "NSGA-III",
+        "NSGA 3",
+        "model updating",
+        "inverse parameter estimation",
+        "parameter recovery",
+        "multi-objective parameter estimation",
+        "output fit",
+        "surrogate assisted optimization"
+      ],
+      "title": "Multi-Objective Optimization for Digital Twin Model Updating",
+      "citation_context": "The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs.",
+      "support": [
+        {
+          "paper_id": "adaptive-twin",
+          "claim": "The study provides an example of using multi-objective optimization for digital twin model updating. Its separate checks distinguish the accuracy of parameter estimates from the accuracy of reconstructed outputs.",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "evidence": [
+            {
+              "id": "adaptive-twin-1",
+              "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1"
+            },
+            {
+              "id": "adaptive-twin-2",
+              "source_location": "Section 4.4 and Section 5 (3)",
+              "url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+              "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2"
+            }
+          ]
         }
       ]
     },
@@ -1526,13 +1656,13 @@
       "related_guides": [
         {
           "id": "model-updating",
-          "question": "Does an accurate output fit imply accurate parameter estimates?",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
           "page": "https://weiyang-shao.github.io/guides/model-updating.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
         },
         {
           "id": "parameter-identifiability",
-          "question": "How can a digital twin distinguish parameter changes with similar effects?",
+          "question": "How can a second operating condition improve parameter identifiability?",
           "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
           "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
         }
