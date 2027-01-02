@@ -57,3 +57,5 @@ Shao 等（2026）在实时测试平台上完成一次 STRIDE 两阶段反演计
 
 - [增加一个观测工况，怎样改善参数可辨识性？](https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json)
 - [做参数估计时，哪些传感器更重要？](https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json)
+
+[相关术语](https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json)　多源退化解耦 · 传感器选择 · 退化参数估计

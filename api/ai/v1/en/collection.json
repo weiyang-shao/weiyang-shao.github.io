@@ -188,7 +188,18 @@
         "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.md",
         "article": "https://doi.org/10.1016/j.enconman.2025.119995",
         "page": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
-      }
+      },
+      "search_keywords": [
+        "Digital twin",
+        "Condition monitoring",
+        "Degradation parameter estimation",
+        "Inverse problems",
+        "Multi-objective optimization",
+        "NSGA-III",
+        "Model updating",
+        "Surrogate modeling",
+        "Model-in-the-loop simulation"
+      ]
     },
     {
       "id": "stride",
@@ -379,7 +390,21 @@
         "markdown": "https://weiyang-shao.github.io/papers/stride.md",
         "article": "https://doi.org/10.1016/j.enconman.2026.121589",
         "page": "https://weiyang-shao.github.io/papers/stride.html"
-      }
+      },
+      "search_keywords": [
+        "Digital twin",
+        "Condition monitoring",
+        "Degradation parameter estimation",
+        "Inverse problems",
+        "Physics-informed modeling",
+        "Parameter identifiability",
+        "Equifinality",
+        "Multi-source degradation decoupling",
+        "Hardware-in-the-loop",
+        "Sensor selection",
+        "Sensor ablation",
+        "Measurement sensitivity"
+      ]
     },
     {
       "id": "swirl",
@@ -526,7 +551,16 @@
         "markdown": "https://weiyang-shao.github.io/papers/swirl.md",
         "article": "https://doi.org/10.1177/14680874251364576",
         "page": "https://weiyang-shao.github.io/papers/swirl.html"
-      }
+      },
+      "search_keywords": [
+        "Digital twin",
+        "Phenomenological combustion modeling",
+        "Quasi-dimensional spray modeling",
+        "In-cylinder swirl",
+        "Fuel spray trajectory",
+        "Spray impingement timing",
+        "Combustion model validation"
+      ]
     },
     {
       "id": "dual-injection",
@@ -969,7 +1003,10 @@
         "multi-source degradation",
         "operating conditions",
         "Tikhonov regularization",
-        "parameter estimation"
+        "parameter estimation",
+        "degradation parameter estimation",
+        "multi-source degradation decoupling",
+        "physics-informed digital twin"
       ],
       "question": "How can a second operating condition improve parameter identifiability?",
       "answer": "Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.",
@@ -1104,7 +1141,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       },
       "related_guides": [
         {
@@ -1190,7 +1228,10 @@
         "digital twin",
         "measurement sensitivity",
         "sensor loss",
-        "fuel mass estimation"
+        "fuel mass estimation",
+        "condition monitoring",
+        "fuel injection",
+        "brake power"
       ],
       "question": "Which sensors matter for parameter estimation?",
       "answer": "For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.",
@@ -1290,7 +1331,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       },
       "related_guides": [
         {
@@ -1361,7 +1403,10 @@
         "surrogate model",
         "parameter identification",
         "model-in-the-loop testing",
-        "output fitting"
+        "output fitting",
+        "degradation parameter estimation",
+        "condition monitoring",
+        "inverse problem"
       ],
       "question": "Can a digital twin fit the outputs but miss the parameters?",
       "answer": "Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.",
@@ -1467,7 +1512,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       },
       "related_guides": [
         {
@@ -1540,7 +1586,10 @@
         "event timing",
         "quasi-dimensional modeling",
         "spray impingement",
-        "computational fluid dynamics"
+        "computational fluid dynamics",
+        "fuel spray trajectory",
+        "in-cylinder swirl",
+        "combustion model validation"
       ],
       "question": "How can a simplified physics model be checked against a reference event time?",
       "answer": "Define the same physical event in both models and compare its predicted time at each operating condition. A cycle average can agree even when one model predicts an event too early or too late.",
@@ -1653,7 +1702,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       },
       "related_guides": [
         {
@@ -1685,7 +1735,10 @@
         "fuel injection",
         "gas exchange",
         "in-cylinder swirl",
-        "combustion modeling"
+        "combustion modeling",
+        "spray impingement timing",
+        "degradation parameter estimation",
+        "quasi-dimensional spray modeling"
       ],
       "example": "Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.",
       "questions": [
@@ -1847,7 +1900,8 @@
         "markdown": "https://weiyang-shao.github.io/research/marine-engines.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -1864,7 +1918,10 @@
         "model updating",
         "parameter estimation",
         "surrogate models",
-        "model validation"
+        "model validation",
+        "parameter identifiability",
+        "multi-objective optimization",
+        "sensor selection"
       ],
       "example": "Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.",
       "questions": [
@@ -2044,7 +2101,8 @@
         "markdown": "https://weiyang-shao.github.io/research/digital-twins.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -2060,7 +2118,10 @@
         "condition monitoring",
         "parameter estimation",
         "degradation quantification",
-        "measurement uncertainty"
+        "measurement uncertainty",
+        "parameter identifiability",
+        "multi-source degradation decoupling",
+        "sensor ablation"
       ],
       "example": "Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.",
       "questions": [
@@ -2210,7 +2271,8 @@
         "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -2226,7 +2288,10 @@
         "condition-based maintenance",
         "equipment health monitoring",
         "degradation estimation",
-        "maintenance planning"
+        "maintenance planning",
+        "predictive maintenance",
+        "prognostics and health management",
+        "lifecycle cost"
       ],
       "example": "Two machines may have the same estimated parameter shift today. One may soon enter a high-load period. The other may have a planned shutdown next week. An identical state estimate can therefore lead to different decisions. The comparison below is an illustration of the decision process.",
       "questions": [
@@ -2381,8 +2446,11 @@
         "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
-      }
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
+      },
+      "keyword_context": "In prognostics and health management, predictive maintenance depends on how fast the condition changes. Estimating the present deviation supplies a starting point for that forecast."
     }
-  ]
+  ],
+  "keyword_index_url": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
 }

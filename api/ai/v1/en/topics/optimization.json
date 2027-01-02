@@ -30,6 +30,17 @@
       "findings": [
         "adaptive-twin-1",
         "adaptive-twin-2"
+      ],
+      "search_keywords": [
+        "Digital twin",
+        "Condition monitoring",
+        "Degradation parameter estimation",
+        "Inverse problems",
+        "Multi-objective optimization",
+        "NSGA-III",
+        "Model updating",
+        "Surrogate modeling",
+        "Model-in-the-loop simulation"
       ]
     },
     {
@@ -57,6 +68,15 @@
       "findings": [
         "swirl-1",
         "swirl-2"
+      ],
+      "search_keywords": [
+        "Digital twin",
+        "Phenomenological combustion modeling",
+        "Quasi-dimensional spray modeling",
+        "In-cylinder swirl",
+        "Fuel spray trajectory",
+        "Spray impingement timing",
+        "Combustion model validation"
       ]
     },
     {

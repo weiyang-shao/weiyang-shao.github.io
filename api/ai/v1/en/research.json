@@ -17,7 +17,10 @@
         "fuel injection",
         "gas exchange",
         "in-cylinder swirl",
-        "combustion modeling"
+        "combustion modeling",
+        "spray impingement timing",
+        "degradation parameter estimation",
+        "quasi-dimensional spray modeling"
       ],
       "example": "Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.",
       "questions": [
@@ -179,7 +182,8 @@
         "markdown": "https://weiyang-shao.github.io/research/marine-engines.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -196,7 +200,10 @@
         "model updating",
         "parameter estimation",
         "surrogate models",
-        "model validation"
+        "model validation",
+        "parameter identifiability",
+        "multi-objective optimization",
+        "sensor selection"
       ],
       "example": "Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.",
       "questions": [
@@ -376,7 +383,8 @@
         "markdown": "https://weiyang-shao.github.io/research/digital-twins.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -392,7 +400,10 @@
         "condition monitoring",
         "parameter estimation",
         "degradation quantification",
-        "measurement uncertainty"
+        "measurement uncertainty",
+        "parameter identifiability",
+        "multi-source degradation decoupling",
+        "sensor ablation"
       ],
       "example": "Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.",
       "questions": [
@@ -542,7 +553,8 @@
         "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
       }
     },
     {
@@ -558,7 +570,10 @@
         "condition-based maintenance",
         "equipment health monitoring",
         "degradation estimation",
-        "maintenance planning"
+        "maintenance planning",
+        "predictive maintenance",
+        "prognostics and health management",
+        "lifecycle cost"
       ],
       "example": "Two machines may have the same estimated parameter shift today. One may soon enter a high-load period. The other may have a planned shutdown next week. An identical state estimate can therefore lead to different decisions. The comparison below is an illustration of the decision process.",
       "questions": [
@@ -713,8 +728,10 @@
         "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-        "home": "https://weiyang-shao.github.io/#research"
-      }
+        "home": "https://weiyang-shao.github.io/#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
+      },
+      "keyword_context": "In prognostics and health management, predictive maintenance depends on how fast the condition changes. Estimating the present deviation supplies a starting point for that forecast."
     }
   ],
   "links": {

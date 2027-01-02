@@ -18,7 +18,10 @@
     "数字孪生",
     "测量敏感性",
     "传感器缺失",
-    "循环喷油量估计"
+    "循环喷油量估计",
+    "状态监测",
+    "燃油喷射",
+    "制动功率"
   ],
   "question": "做参数估计时，哪些传感器更重要？",
   "answer": "选择传感器时，可以逐一去掉测量信号，比较每个参数的估计误差。在船机数字孪生的测试中，移除制动功率信号后，循环喷油量的估计误差升至原来的两倍以上。",
@@ -118,7 +121,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   },
   "related_guides": [
     {

@@ -2,6 +2,8 @@
 
 Which sensors matter for parameter estimation?
 
+Related terms　condition monitoring · fuel injection · brake power　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Method guide · Weiyang Shao · 2027-01-02
 
 For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.

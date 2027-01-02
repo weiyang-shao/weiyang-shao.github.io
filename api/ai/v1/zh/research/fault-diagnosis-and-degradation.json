@@ -11,7 +11,10 @@
     "设备状态监测",
     "参数估计",
     "退化量化",
-    "测量不确定性"
+    "测量不确定性",
+    "参数可辨识性",
+    "多源退化解耦",
+    "传感器消融"
   ],
   "example": "以喷油系统为例。判断异常与喷油有关，还不能说明喷油正时偏了多少，也不能说明每个循环少喷了多少燃油。反过来，即使估出了正时偏移量，单靠这个数值也无法确定变化的原因。研究问题决定了要测什么，以及用什么来核对答案。",
   "questions": [
@@ -161,6 +164,7 @@
     "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-    "home": "https://weiyang-shao.github.io/zh.html#research"
+    "home": "https://weiyang-shao.github.io/zh.html#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   }
 }

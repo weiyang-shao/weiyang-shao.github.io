@@ -47,3 +47,5 @@ Conclusions, point 3 · DOI 10.1177/14680874251364576
 ## Related methods
 
 - [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)
+
+[Related terms](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)　In-cylinder swirl · Fuel spray trajectory · Spray impingement timing

@@ -11,7 +11,10 @@
     "condition monitoring",
     "parameter estimation",
     "degradation quantification",
-    "measurement uncertainty"
+    "measurement uncertainty",
+    "parameter identifiability",
+    "multi-source degradation decoupling",
+    "sensor ablation"
   ],
   "example": "Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.",
   "questions": [
@@ -161,6 +164,7 @@
     "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-    "home": "https://weiyang-shao.github.io/#research"
+    "home": "https://weiyang-shao.github.io/#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   }
 }

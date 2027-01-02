@@ -12,7 +12,10 @@
     "model updating",
     "parameter estimation",
     "surrogate models",
-    "model validation"
+    "model validation",
+    "parameter identifiability",
+    "multi-objective optimization",
+    "sensor selection"
   ],
   "example": "Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.",
   "questions": [
@@ -192,6 +195,7 @@
     "markdown": "https://weiyang-shao.github.io/research/digital-twins.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-    "home": "https://weiyang-shao.github.io/#research"
+    "home": "https://weiyang-shao.github.io/#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   }
 }

@@ -44,3 +44,5 @@ Section 4.4 and Section 5 (3) · DOI 10.1016/j.enconman.2025.119995
 
 - [How can a second operating condition improve parameter identifiability?](https://weiyang-shao.github.io/guides/parameter-identifiability.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json)
 - [Can a digital twin fit the outputs but miss the parameters?](https://weiyang-shao.github.io/guides/model-updating.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json)
+
+[Related terms](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)　Degradation parameter estimation · Model updating · Model-in-the-loop simulation

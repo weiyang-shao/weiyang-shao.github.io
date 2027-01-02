@@ -31,6 +31,20 @@
         "stride-1",
         "stride-2",
         "stride-3"
+      ],
+      "search_keywords": [
+        "Digital twin",
+        "Condition monitoring",
+        "Degradation parameter estimation",
+        "Inverse problems",
+        "Physics-informed modeling",
+        "Parameter identifiability",
+        "Equifinality",
+        "Multi-source degradation decoupling",
+        "Hardware-in-the-loop",
+        "Sensor selection",
+        "Sensor ablation",
+        "Measurement sensitivity"
       ]
     }
   ],

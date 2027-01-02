@@ -23,10 +23,10 @@
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
 <link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
 <link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html","name":"做参数估计时，哪些传感器更重要？","inLanguage":"zh-Hans","description":"数字孪生的传感器选择如何影响参数估计？船机研究逐项移除测量信号，比较循环喷油量的估计误差。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"传感器选择"},{"@type":"Thing","name":"参数估计"},{"@type":"Thing","name":"传感器消融"}],"citation":["https://doi.org/10.1016/j.enconman.2026.121589"],"hasPart":[{"@type":"WebPageElement","name":"循环喷油量估计","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#stride-2"}]}</script>
-<script defer src="../assets/guides.js?v=da194b9902d6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#webpage","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html","name":"做参数估计时，哪些传感器更重要？","inLanguage":"zh-Hans","description":"数字孪生的传感器选择如何影响参数估计？船机研究逐项移除测量信号，比较循环喷油量的估计误差。","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"},"about":[{"@type":"Thing","name":"传感器选择"},{"@type":"Thing","name":"参数估计"},{"@type":"Thing","name":"传感器消融"}],"citation":["https://doi.org/10.1016/j.enconman.2026.121589"],"hasPart":[{"@type":"WebPageElement","name":"循环喷油量估计","url":"https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html#stride-2"}],"keywords":["传感器选择","参数估计","传感器消融","单信号剔除","数字孪生","测量敏感性","传感器缺失","循环喷油量估计","状态监测","燃油喷射","制动功率"]}</script>
+<script defer src="../assets/guides.js?v=6532e4f074d5"></script>
 <link rel="alternate" type="application/json" title="研究问题" href="../api/ai/v1/zh/research.json">
-<link rel="stylesheet" href="../assets/research.css?v=56cc24fe0c36"><script defer src="../assets/research.js?v=c53c57878224"></script>
+<link rel="stylesheet" href="../assets/research.css?v=b4ecdb7dcca5"><script defer src="../assets/research.js?v=211546d53735"></script>
 </head>
 <body id="top" class="method-page"><a class="skip" href="#main">跳至正文</a>
 <header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
@@ -45,6 +45,7 @@
 <div class="method-quick"><a href="#evidence">查看结果 ↓</a><a href="#claim">按结论查出处</a><a href="#papers">查看原刊</a></div></div>
 <figure class="method-figure" aria-labelledby="diagram-title"><div class="method-figtitle" id="diagram-title">循环喷油量估计的均方根误差</div><div class="method-metric"><span>保留制动功率信号</span><b>1.77 mg/cyc</b></div><div class="method-track" aria-hidden="true"><i style="width:35.4%"></i></div><div class="method-metric second"><span>移除制动功率信号</span><b>4.30 mg/cyc</b></div><div class="method-track second" aria-hidden="true"><i style="width:86%"></i></div><figcaption>两次比较的参数和误差指标相同，条形从零开始。</figcaption></figure></div></div></div>
 <div class="wrap method-body"><div class="method-text">
+<div class="kw-strip kw-local"><strong>相关术语</strong><span>状态监测</span><span>燃油喷射</span><span>制动功率</span><a class="kw-link" href="../api/ai/v1/zh/keywords.json">关键词索引 ↗</a></div>
 <section id="reason"><h2>传感器选择如何利用单信号剔除结果</h2><p>两路信号即使变化趋势接近，对参数估计的作用也可能不同。发动机功率变化可能来自喷油量变化，也可能来自气缸进气量变化。</p><p>传感器消融试验每次只剔除一路测量信号。在相同工况下对比同一参数的估计误差，就能看出这项估计对缺失信号的依赖程度。</p></section>
 <section id="case"><h2>制动功率信号对循环喷油量估计的影响</h2><p>Shao 等设置了六种单信号缺失工况，与测量信号齐全的基准进行对比。对于循环喷油量，研究人员采用均方根误差评价估计精度，单位为 mg/cyc。表 A.6 列出了各项对比。</p></section>
 <section id="evidence"><h2>原刊结果</h2>

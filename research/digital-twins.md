@@ -2,6 +2,8 @@
 
 Start with the decision. A model used to reconstruct a parameter needs a reference value for that parameter. A model used to predict a physical event needs a reference time for that event. Matching a measured output alone cannot settle both questions.
 
+Related terms　parameter identifiability · multi-objective optimization · sensor selection　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.
 
 ## The model fits the observations. Are its parameters right?

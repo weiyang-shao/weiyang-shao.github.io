@@ -18,7 +18,10 @@
     "digital twin",
     "measurement sensitivity",
     "sensor loss",
-    "fuel mass estimation"
+    "fuel mass estimation",
+    "condition monitoring",
+    "fuel injection",
+    "brake power"
   ],
   "question": "Which sensors matter for parameter estimation?",
   "answer": "For sensor selection, compare the error in each parameter estimate with and without one measurement. In a marine engine digital twin, removing the brake power signal more than doubled the error in estimated fuel mass per cycle.",
@@ -118,7 +121,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   },
   "related_guides": [
     {

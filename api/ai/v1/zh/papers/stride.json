@@ -187,5 +187,19 @@
     "markdown": "https://weiyang-shao.github.io/papers/stride.zh.md",
     "article": "https://doi.org/10.1016/j.enconman.2026.121589",
     "page": "https://weiyang-shao.github.io/papers/stride.zh.html"
-  }
+  },
+  "search_keywords": [
+    "数字孪生",
+    "状态监测",
+    "退化参数估计",
+    "逆问题",
+    "物理信息建模",
+    "参数可辨识性",
+    "多解现象",
+    "多源退化解耦",
+    "硬件在环",
+    "传感器选择",
+    "传感器消融",
+    "测量敏感性"
+  ]
 }

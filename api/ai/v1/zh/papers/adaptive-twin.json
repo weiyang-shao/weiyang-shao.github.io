@@ -144,5 +144,16 @@
     "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.md",
     "article": "https://doi.org/10.1016/j.enconman.2025.119995",
     "page": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"
-  }
+  },
+  "search_keywords": [
+    "数字孪生",
+    "状态监测",
+    "退化参数估计",
+    "逆问题",
+    "多目标优化",
+    "NSGA-III",
+    "模型更新",
+    "代理模型",
+    "模型在环仿真"
+  ]
 }

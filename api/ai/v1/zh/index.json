@@ -65,7 +65,8 @@
     "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
     "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-    "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json"
+    "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
+    "keywords": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   },
   "papers": [
     {
@@ -93,6 +94,17 @@
       "findings": [
         "adaptive-twin-1",
         "adaptive-twin-2"
+      ],
+      "search_keywords": [
+        "数字孪生",
+        "状态监测",
+        "退化参数估计",
+        "逆问题",
+        "多目标优化",
+        "NSGA-III",
+        "模型更新",
+        "代理模型",
+        "模型在环仿真"
       ]
     },
     {
@@ -121,6 +133,20 @@
         "stride-1",
         "stride-2",
         "stride-3"
+      ],
+      "search_keywords": [
+        "数字孪生",
+        "状态监测",
+        "退化参数估计",
+        "逆问题",
+        "物理信息建模",
+        "参数可辨识性",
+        "多解现象",
+        "多源退化解耦",
+        "硬件在环",
+        "传感器选择",
+        "传感器消融",
+        "测量敏感性"
       ]
     },
     {
@@ -148,6 +174,15 @@
       "findings": [
         "swirl-1",
         "swirl-2"
+      ],
+      "search_keywords": [
+        "数字孪生",
+        "现象学燃烧建模",
+        "准维喷雾建模",
+        "缸内旋流",
+        "燃油喷雾轨迹",
+        "喷雾碰壁时刻",
+        "燃烧模型验证"
       ]
     },
     {
@@ -336,7 +371,10 @@
         "多源退化",
         "观测工况",
         "吉洪诺夫正则化",
-        "参数估计"
+        "参数估计",
+        "退化参数估计",
+        "多源退化解耦",
+        "物理信息数字孪生"
       ],
       "search_terms": [
         "参数可辨识性",
@@ -412,7 +450,10 @@
         "数字孪生",
         "测量敏感性",
         "传感器缺失",
-        "循环喷油量估计"
+        "循环喷油量估计",
+        "状态监测",
+        "燃油喷射",
+        "制动功率"
       ],
       "search_terms": [
         "传感器选择",
@@ -471,7 +512,10 @@
         "代理模型",
         "参数辨识",
         "模型在环测试",
-        "输出拟合"
+        "输出拟合",
+        "退化参数估计",
+        "状态监测",
+        "逆问题"
       ],
       "search_terms": [
         "多目标优化",
@@ -524,7 +568,18 @@
         "swirl-2"
       ],
       "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
-      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "keywords": [
+        "数字孪生",
+        "模型验证",
+        "事件时刻",
+        "准维建模",
+        "喷雾碰壁",
+        "计算流体力学",
+        "燃油喷雾轨迹",
+        "缸内旋流",
+        "燃烧模型验证"
+      ]
     }
   ],
   "research_questions": [
@@ -538,6 +593,16 @@
         "adaptive-twin",
         "stride",
         "swirl"
+      ],
+      "keywords": [
+        "船用柴油机",
+        "燃油喷射",
+        "换气过程",
+        "缸内旋流",
+        "燃烧建模",
+        "喷雾碰壁时刻",
+        "退化参数估计",
+        "准维喷雾建模"
       ]
     },
     {
@@ -550,6 +615,17 @@
         "adaptive-twin",
         "stride",
         "swirl"
+      ],
+      "keywords": [
+        "数字孪生",
+        "设备状态监测",
+        "模型更新",
+        "参数估计",
+        "代理模型",
+        "模型验证",
+        "参数可辨识性",
+        "多目标优化",
+        "传感器选择"
       ]
     },
     {
@@ -561,6 +637,16 @@
       "paper_ids": [
         "adaptive-twin",
         "stride"
+      ],
+      "keywords": [
+        "故障诊断与退化估计的区别",
+        "设备状态监测",
+        "参数估计",
+        "退化量化",
+        "测量不确定性",
+        "参数可辨识性",
+        "多源退化解耦",
+        "传感器消融"
       ]
     },
     {
@@ -572,6 +658,16 @@
       "paper_ids": [
         "stride",
         "adaptive-twin"
+      ],
+      "keywords": [
+        "全生命周期优化",
+        "视情维护",
+        "设备健康监测",
+        "退化参数估计",
+        "维护计划",
+        "预测性维护",
+        "预测与健康管理",
+        "全生命周期成本"
       ]
     }
   ]

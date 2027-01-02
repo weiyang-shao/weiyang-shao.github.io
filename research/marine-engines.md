@@ -2,6 +2,8 @@
 
 A power change shows that the engine response has changed. To locate its source, a study needs measurements that respond differently to the possible causes. To explain where the fuel spray travels, it also needs a model of the flow inside the cylinder.
 
+Related terms　spray impingement timing · degradation parameter estimation · quasi-dimensional spray modeling　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.
 
 ## Can three settings explain the observed response?

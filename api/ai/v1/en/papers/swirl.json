@@ -143,5 +143,14 @@
     "markdown": "https://weiyang-shao.github.io/papers/swirl.md",
     "article": "https://doi.org/10.1177/14680874251364576",
     "page": "https://weiyang-shao.github.io/papers/swirl.html"
-  }
+  },
+  "search_keywords": [
+    "Digital twin",
+    "Phenomenological combustion modeling",
+    "Quasi-dimensional spray modeling",
+    "In-cylinder swirl",
+    "Fuel spray trajectory",
+    "Spray impingement timing",
+    "Combustion model validation"
+  ]
 }

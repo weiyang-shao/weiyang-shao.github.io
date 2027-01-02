@@ -2,6 +2,8 @@
 
 Can a digital twin fit the outputs but miss the parameters?
 
+Related terms　degradation parameter estimation · condition monitoring · inverse problem　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Method guide · Weiyang Shao · 2027-01-02
 
 Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.

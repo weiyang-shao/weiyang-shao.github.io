@@ -2,6 +2,8 @@
 
 Method guide · Weiyang Shao · 2027-01-02
 
+Related terms　fuel spray trajectory · in-cylinder swirl · combustion model validation　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Define the same physical event in both models and compare its predicted time at each operating condition. A cycle average can agree even when one model predicts an event too early or too late.
 
 ## Why event timing deserves a separate test

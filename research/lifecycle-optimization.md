@@ -2,6 +2,10 @@
 
 A digital twin can estimate the present condition of equipment. A decision about when to maintain or replace it also needs a forecast, evidence about the effect of each action and a cost comparison over a common period.
 
+Related terms　predictive maintenance · prognostics and health management · lifecycle cost　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
+In prognostics and health management, predictive maintenance depends on how fast the condition changes. Estimating the present deviation supplies a starting point for that forecast.
+
 Two machines may have the same estimated parameter shift today. One may soon enter a high-load period. The other may have a planned shutdown next week. An identical state estimate can therefore lead to different decisions. The comparison below is an illustration of the decision process.
 
 ## What is known at the decision date?

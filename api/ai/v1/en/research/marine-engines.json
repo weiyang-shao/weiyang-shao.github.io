@@ -11,7 +11,10 @@
     "fuel injection",
     "gas exchange",
     "in-cylinder swirl",
-    "combustion modeling"
+    "combustion modeling",
+    "spray impingement timing",
+    "degradation parameter estimation",
+    "quasi-dimensional spray modeling"
   ],
   "example": "Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.",
   "questions": [
@@ -173,6 +176,7 @@
     "markdown": "https://weiyang-shao.github.io/research/marine-engines.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
-    "home": "https://weiyang-shao.github.io/#research"
+    "home": "https://weiyang-shao.github.io/#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   }
 }

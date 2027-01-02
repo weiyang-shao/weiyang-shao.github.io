@@ -2,6 +2,8 @@
 
 A class label identifies which category best fits an observation. A parameter estimate gives the size and direction of a change in physical units. A diagnostic investigation may need both, but one result cannot be scored as the other.
 
+Related terms　parameter identifiability · multi-source degradation decoupling · sensor ablation　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.
 
 ## Can the system distinguish types of abnormal behavior?

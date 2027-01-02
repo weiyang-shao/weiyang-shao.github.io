@@ -18,7 +18,10 @@
     "代理模型",
     "参数辨识",
     "模型在环测试",
-    "输出拟合"
+    "输出拟合",
+    "退化参数估计",
+    "状态监测",
+    "逆问题"
   ],
   "question": "数字孪生的输出拟合准确，参数就一定估得准吗？",
   "answer": "不一定。不同参数对同一输出的影响可能相互抵消。一项船机研究用多目标优化估计三个执行器参数的偏移，再与预先设定的偏移量逐项核对。",
@@ -124,7 +127,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/model-updating.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   },
   "related_guides": [
     {

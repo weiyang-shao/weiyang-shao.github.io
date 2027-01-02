@@ -187,5 +187,19 @@
     "markdown": "https://weiyang-shao.github.io/papers/stride.md",
     "article": "https://doi.org/10.1016/j.enconman.2026.121589",
     "page": "https://weiyang-shao.github.io/papers/stride.html"
-  }
+  },
+  "search_keywords": [
+    "Digital twin",
+    "Condition monitoring",
+    "Degradation parameter estimation",
+    "Inverse problems",
+    "Physics-informed modeling",
+    "Parameter identifiability",
+    "Equifinality",
+    "Multi-source degradation decoupling",
+    "Hardware-in-the-loop",
+    "Sensor selection",
+    "Sensor ablation",
+    "Measurement sensitivity"
+  ]
 }

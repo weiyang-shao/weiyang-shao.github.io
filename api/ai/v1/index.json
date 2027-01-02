@@ -27,7 +27,8 @@
       "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
       "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
       "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-      "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json"
+      "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
+      "keywords": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
     },
     "en": {
       "index": "https://weiyang-shao.github.io/api/ai/v1/en/index.json",
@@ -44,7 +45,8 @@
       "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
       "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json",
       "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-      "research": "https://weiyang-shao.github.io/api/ai/v1/en/research.json"
+      "research": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+      "keywords": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
     }
   },
   "openapi": "https://weiyang-shao.github.io/api/ai/v1/openapi.json",
@@ -72,7 +74,31 @@
       "findings": [
         "adaptive-twin-1",
         "adaptive-twin-2"
-      ]
+      ],
+      "search_keywords": {
+        "en": [
+          "Digital twin",
+          "Condition monitoring",
+          "Degradation parameter estimation",
+          "Inverse problems",
+          "Multi-objective optimization",
+          "NSGA-III",
+          "Model updating",
+          "Surrogate modeling",
+          "Model-in-the-loop simulation"
+        ],
+        "zh": [
+          "数字孪生",
+          "状态监测",
+          "退化参数估计",
+          "逆问题",
+          "多目标优化",
+          "NSGA-III",
+          "模型更新",
+          "代理模型",
+          "模型在环仿真"
+        ]
+      }
     },
     {
       "id": "stride",
@@ -90,7 +116,37 @@
         "stride-1",
         "stride-2",
         "stride-3"
-      ]
+      ],
+      "search_keywords": {
+        "en": [
+          "Digital twin",
+          "Condition monitoring",
+          "Degradation parameter estimation",
+          "Inverse problems",
+          "Physics-informed modeling",
+          "Parameter identifiability",
+          "Equifinality",
+          "Multi-source degradation decoupling",
+          "Hardware-in-the-loop",
+          "Sensor selection",
+          "Sensor ablation",
+          "Measurement sensitivity"
+        ],
+        "zh": [
+          "数字孪生",
+          "状态监测",
+          "退化参数估计",
+          "逆问题",
+          "物理信息建模",
+          "参数可辨识性",
+          "多解现象",
+          "多源退化解耦",
+          "硬件在环",
+          "传感器选择",
+          "传感器消融",
+          "测量敏感性"
+        ]
+      }
     },
     {
       "id": "swirl",
@@ -107,7 +163,27 @@
       "findings": [
         "swirl-1",
         "swirl-2"
-      ]
+      ],
+      "search_keywords": {
+        "en": [
+          "Digital twin",
+          "Phenomenological combustion modeling",
+          "Quasi-dimensional spray modeling",
+          "In-cylinder swirl",
+          "Fuel spray trajectory",
+          "Spray impingement timing",
+          "Combustion model validation"
+        ],
+        "zh": [
+          "数字孪生",
+          "现象学燃烧建模",
+          "准维喷雾建模",
+          "缸内旋流",
+          "燃油喷雾轨迹",
+          "喷雾碰壁时刻",
+          "燃烧模型验证"
+        ]
+      }
     },
     {
       "id": "dual-injection",
@@ -167,7 +243,35 @@
       "paper_ids": [
         "stride",
         "adaptive-twin"
-      ]
+      ],
+      "keywords": {
+        "en": [
+          "parameter identifiability",
+          "equifinality",
+          "inverse problems",
+          "digital twin",
+          "multi-source degradation",
+          "operating conditions",
+          "Tikhonov regularization",
+          "parameter estimation",
+          "degradation parameter estimation",
+          "multi-source degradation decoupling",
+          "physics-informed digital twin"
+        ],
+        "zh": [
+          "参数可辨识性",
+          "多解现象",
+          "逆问题",
+          "数字孪生",
+          "多源退化",
+          "观测工况",
+          "吉洪诺夫正则化",
+          "参数估计",
+          "退化参数估计",
+          "多源退化解耦",
+          "物理信息数字孪生"
+        ]
+      }
     },
     {
       "id": "sensor-sensitivity",
@@ -216,7 +320,35 @@
       },
       "paper_ids": [
         "stride"
-      ]
+      ],
+      "keywords": {
+        "en": [
+          "sensor selection",
+          "parameter estimation",
+          "sensor ablation",
+          "sensor removal",
+          "digital twin",
+          "measurement sensitivity",
+          "sensor loss",
+          "fuel mass estimation",
+          "condition monitoring",
+          "fuel injection",
+          "brake power"
+        ],
+        "zh": [
+          "传感器选择",
+          "参数估计",
+          "传感器消融",
+          "单信号剔除",
+          "数字孪生",
+          "测量敏感性",
+          "传感器缺失",
+          "循环喷油量估计",
+          "状态监测",
+          "燃油喷射",
+          "制动功率"
+        ]
+      }
     },
     {
       "id": "model-updating",
@@ -261,7 +393,35 @@
       },
       "paper_ids": [
         "adaptive-twin"
-      ]
+      ],
+      "keywords": {
+        "en": [
+          "multi-objective optimization",
+          "digital twin model updating",
+          "NSGA-III",
+          "inverse parameter estimation",
+          "surrogate model",
+          "parameter identification",
+          "model-in-the-loop testing",
+          "output fitting",
+          "degradation parameter estimation",
+          "condition monitoring",
+          "inverse problem"
+        ],
+        "zh": [
+          "多目标优化",
+          "数字孪生模型更新",
+          "NSGA-III",
+          "参数反演",
+          "代理模型",
+          "参数辨识",
+          "模型在环测试",
+          "输出拟合",
+          "退化参数估计",
+          "状态监测",
+          "逆问题"
+        ]
+      }
     },
     {
       "id": "event-time-validation",
@@ -272,6 +432,30 @@
       "pages": {
         "en": "https://weiyang-shao.github.io/guides/event-time-validation.html",
         "zh": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html"
+      },
+      "keywords": {
+        "en": [
+          "digital twins",
+          "model validation",
+          "event timing",
+          "quasi-dimensional modeling",
+          "spray impingement",
+          "computational fluid dynamics",
+          "fuel spray trajectory",
+          "in-cylinder swirl",
+          "combustion model validation"
+        ],
+        "zh": [
+          "数字孪生",
+          "模型验证",
+          "事件时刻",
+          "准维建模",
+          "喷雾碰壁",
+          "计算流体力学",
+          "燃油喷雾轨迹",
+          "缸内旋流",
+          "燃烧模型验证"
+        ]
       }
     }
   ],
@@ -285,6 +469,28 @@
       "records": {
         "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
         "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json"
+      },
+      "keywords": {
+        "en": [
+          "marine diesel engines",
+          "fuel injection",
+          "gas exchange",
+          "in-cylinder swirl",
+          "combustion modeling",
+          "spray impingement timing",
+          "degradation parameter estimation",
+          "quasi-dimensional spray modeling"
+        ],
+        "zh": [
+          "船用柴油机",
+          "燃油喷射",
+          "换气过程",
+          "缸内旋流",
+          "燃烧建模",
+          "喷雾碰壁时刻",
+          "退化参数估计",
+          "准维喷雾建模"
+        ]
       }
     },
     {
@@ -296,6 +502,30 @@
       "records": {
         "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
         "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json"
+      },
+      "keywords": {
+        "en": [
+          "digital twins",
+          "condition monitoring",
+          "model updating",
+          "parameter estimation",
+          "surrogate models",
+          "model validation",
+          "parameter identifiability",
+          "multi-objective optimization",
+          "sensor selection"
+        ],
+        "zh": [
+          "数字孪生",
+          "设备状态监测",
+          "模型更新",
+          "参数估计",
+          "代理模型",
+          "模型验证",
+          "参数可辨识性",
+          "多目标优化",
+          "传感器选择"
+        ]
       }
     },
     {
@@ -307,6 +537,28 @@
       "records": {
         "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json",
         "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json"
+      },
+      "keywords": {
+        "en": [
+          "fault diagnosis versus degradation estimation",
+          "condition monitoring",
+          "parameter estimation",
+          "degradation quantification",
+          "measurement uncertainty",
+          "parameter identifiability",
+          "multi-source degradation decoupling",
+          "sensor ablation"
+        ],
+        "zh": [
+          "故障诊断与退化估计的区别",
+          "设备状态监测",
+          "参数估计",
+          "退化量化",
+          "测量不确定性",
+          "参数可辨识性",
+          "多源退化解耦",
+          "传感器消融"
+        ]
       }
     },
     {
@@ -318,6 +570,28 @@
       "records": {
         "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json",
         "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json"
+      },
+      "keywords": {
+        "en": [
+          "lifecycle optimization",
+          "condition-based maintenance",
+          "equipment health monitoring",
+          "degradation estimation",
+          "maintenance planning",
+          "predictive maintenance",
+          "prognostics and health management",
+          "lifecycle cost"
+        ],
+        "zh": [
+          "全生命周期优化",
+          "视情维护",
+          "设备健康监测",
+          "退化参数估计",
+          "维护计划",
+          "预测性维护",
+          "预测与健康管理",
+          "全生命周期成本"
+        ]
       }
     }
   ]

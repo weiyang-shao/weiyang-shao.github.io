@@ -65,3 +65,18 @@ html[lang=zh-CN] .research-page .case-step h3{font-size:1.32rem;line-height:1.51
 @media(min-width:701px) and (max-width:900px){:root[lang=zh-CN] body.home-questions .hero .hero-copy h1{font-size:3.68vw}}
 @media(max-width:700px){:root[lang=zh-CN] body.home-questions .hero .hero-copy h1{font-size:clamp(1.35rem,7.0vw,2.75rem);letter-spacing:0}}
 @media(max-width:355px){.home-questions .hero-copy h1{font-size:7.6vw}.paths-top h2{font-size:1.44rem}}
+
+/* Compact, bilingual topic navigation. All links work without JavaScript. */
+.kw-strip{display:flex;align-items:baseline;flex-wrap:wrap;gap:.38rem .86rem;line-height:1.55;font:500 .94rem/1.55 var(--sans);color:var(--muted);overflow-wrap:anywhere}
+.kw-strip a{color:#075c68;border-bottom:1px solid #a7cece;text-decoration:none}
+.kw-strip a:hover,.kw-strip a:focus-visible{color:#003d4a;border-color:currentColor}
+.kw-strip .kw-link{font-size:.84rem;color:#285978;margin-inline-start:auto}
+.kw-strip strong{font-size:.88rem;line-height:1.5;color:#355b68;font-weight:650}
+.kw-links{padding-block:1rem;border-block:1px solid var(--edge);margin:0 auto .55rem;column-gap:.78rem;font-size:.90rem}
+.kw-local{padding:1.1rem 0;margin:0 0 1.65rem;border-bottom:1px solid var(--edge)}
+.kw-local span{color:#1d5156}
+.kw-local span+span{position:relative}
+.kw-local span+span:before{position:absolute;content:"·";left:-.56rem;color:#629397}
+@media(min-width:651px) and (max-width:1199px){html[lang^="en"] .kw-links{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));column-gap:.8rem}html[lang^="en"] .kw-links strong{grid-row:1/3;align-self:center}html[lang^="en"] .kw-links .kw-link{grid-column:1/-1}html[lang^="en"] .kw-links a{width:fit-content}}
+.kw-paper{border-top:1px solid var(--edge);margin-top:1.5rem;padding-top:1rem}
+@media(max-width:650px){.kw-strip{font-size:.9rem;gap:.42rem .75rem}.kw-strip .kw-link{margin-inline-start:0}.kw-links{padding-block:.85rem}.kw-strip strong{width:100%}.kw-local{margin-bottom:1.2rem}.kw-local span+span:before{content:none}}

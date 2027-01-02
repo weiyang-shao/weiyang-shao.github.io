@@ -11,7 +11,10 @@
     "视情维护",
     "设备健康监测",
     "退化参数估计",
-    "维护计划"
+    "维护计划",
+    "预测性维护",
+    "预测与健康管理",
+    "全生命周期成本"
   ],
   "example": "假设两台设备今天的参数偏移量相同。一台即将进入持续高负荷运行期，另一台下周已有计划停机窗口。相同的状态估计，可能对应不同的维护选择。下面用这个假设情景说明做决策需要哪些证据。",
   "questions": [
@@ -166,6 +169,8 @@
     "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-    "home": "https://weiyang-shao.github.io/zh.html#research"
-  }
+    "home": "https://weiyang-shao.github.io/zh.html#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
+  },
+  "keyword_context": "在预测与健康管理中，预测性维护需要了解设备状态随时间变化的速度。当前偏移量的估计值可以作为后续预测的起点。"
 }

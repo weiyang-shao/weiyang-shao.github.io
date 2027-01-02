@@ -202,3 +202,9 @@ Liu 等（2026）在 ECU 与 HIL 联合测试中测得，周期为 10 毫秒的�
 - [数字孪生能为设备全生命周期优化提供什么？](https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json)
 
 - [四个研究问题的合集](https://weiyang-shao.github.io/api/ai/v1/zh/research.json)
+
+## 按关键词查证据
+
+[中英文研究术语](https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json)
+
+这些中英文术语用于查找本站研究。研究方法关联原刊证据。概念对照和潜在应用只链接到相关解读，不能用作已经验证的结果。

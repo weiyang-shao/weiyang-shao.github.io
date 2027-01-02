@@ -16,7 +16,10 @@
     "event timing",
     "quasi-dimensional modeling",
     "spray impingement",
-    "computational fluid dynamics"
+    "computational fluid dynamics",
+    "fuel spray trajectory",
+    "in-cylinder swirl",
+    "combustion model validation"
   ],
   "question": "How can a simplified physics model be checked against a reference event time?",
   "answer": "Define the same physical event in both models and compare its predicted time at each operating condition. A cycle average can agree even when one model predicts an event too early or too late.",
@@ -129,7 +132,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   },
   "related_guides": [
     {

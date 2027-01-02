@@ -188,7 +188,18 @@
         "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.md",
         "article": "https://doi.org/10.1016/j.enconman.2025.119995",
         "page": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html"
-      }
+      },
+      "search_keywords": [
+        "数字孪生",
+        "状态监测",
+        "退化参数估计",
+        "逆问题",
+        "多目标优化",
+        "NSGA-III",
+        "模型更新",
+        "代理模型",
+        "模型在环仿真"
+      ]
     },
     {
       "id": "stride",
@@ -379,7 +390,21 @@
         "markdown": "https://weiyang-shao.github.io/papers/stride.zh.md",
         "article": "https://doi.org/10.1016/j.enconman.2026.121589",
         "page": "https://weiyang-shao.github.io/papers/stride.zh.html"
-      }
+      },
+      "search_keywords": [
+        "数字孪生",
+        "状态监测",
+        "退化参数估计",
+        "逆问题",
+        "物理信息建模",
+        "参数可辨识性",
+        "多解现象",
+        "多源退化解耦",
+        "硬件在环",
+        "传感器选择",
+        "传感器消融",
+        "测量敏感性"
+      ]
     },
     {
       "id": "swirl",
@@ -526,7 +551,16 @@
         "markdown": "https://weiyang-shao.github.io/papers/swirl.zh.md",
         "article": "https://doi.org/10.1177/14680874251364576",
         "page": "https://weiyang-shao.github.io/papers/swirl.zh.html"
-      }
+      },
+      "search_keywords": [
+        "数字孪生",
+        "现象学燃烧建模",
+        "准维喷雾建模",
+        "缸内旋流",
+        "燃油喷雾轨迹",
+        "喷雾碰壁时刻",
+        "燃烧模型验证"
+      ]
     },
     {
       "id": "dual-injection",
@@ -969,7 +1003,10 @@
         "多源退化",
         "观测工况",
         "吉洪诺夫正则化",
-        "参数估计"
+        "参数估计",
+        "退化参数估计",
+        "多源退化解耦",
+        "物理信息数字孪生"
       ],
       "question": "增加一个观测工况，怎样改善参数可辨识性？",
       "answer": "选择一个能减弱其中一种影响的工况。船机研究人员据此先估计换气参数的变化，再用这组结果约束喷油参数的反演。",
@@ -1104,7 +1141,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       },
       "related_guides": [
         {
@@ -1192,7 +1230,10 @@
         "数字孪生",
         "测量敏感性",
         "传感器缺失",
-        "循环喷油量估计"
+        "循环喷油量估计",
+        "状态监测",
+        "燃油喷射",
+        "制动功率"
       ],
       "question": "做参数估计时，哪些传感器更重要？",
       "answer": "选择传感器时，可以逐一去掉测量信号，比较每个参数的估计误差。在船机数字孪生的测试中，移除制动功率信号后，循环喷油量的估计误差升至原来的两倍以上。",
@@ -1292,7 +1333,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       },
       "related_guides": [
         {
@@ -1362,7 +1404,10 @@
         "代理模型",
         "参数辨识",
         "模型在环测试",
-        "输出拟合"
+        "输出拟合",
+        "退化参数估计",
+        "状态监测",
+        "逆问题"
       ],
       "question": "数字孪生的输出拟合准确，参数就一定估得准吗？",
       "answer": "不一定。不同参数对同一输出的影响可能相互抵消。一项船机研究用多目标优化估计三个执行器参数的偏移，再与预先设定的偏移量逐项核对。",
@@ -1468,7 +1513,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/model-updating.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       },
       "related_guides": [
         {
@@ -1540,7 +1586,10 @@
         "事件时刻",
         "准维建模",
         "喷雾碰壁",
-        "计算流体力学"
+        "计算流体力学",
+        "燃油喷雾轨迹",
+        "缸内旋流",
+        "燃烧模型验证"
       ],
       "question": "如何验证简化物理模型对关键事件时刻的预测？",
       "answer": "先让两个模型采用相同的物理事件定义，再逐个工况比较事件发生的时刻。即使循环平均值一致，一个模型仍可能把关键事件算早或算晚。",
@@ -1653,7 +1702,8 @@
         "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json",
         "other_language_page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
         "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       },
       "related_guides": [
         {
@@ -1685,7 +1735,10 @@
         "燃油喷射",
         "换气过程",
         "缸内旋流",
-        "燃烧建模"
+        "燃烧建模",
+        "喷雾碰壁时刻",
+        "退化参数估计",
+        "准维喷雾建模"
       ],
       "example": "设想同一负荷下有两条观察。轴系测量显示功率低于预期，气缸模型又预测喷雾会比预期更晚到达缸套。两条观察对应不同的物理尺度。若要建立二者之间的联系，就需要分别核对整机和缸内过程的证据。",
       "questions": [
@@ -1847,7 +1900,8 @@
         "markdown": "https://weiyang-shao.github.io/research/marine-engines.zh.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-        "home": "https://weiyang-shao.github.io/zh.html#research"
+        "home": "https://weiyang-shao.github.io/zh.html#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       }
     },
     {
@@ -1864,7 +1918,10 @@
         "模型更新",
         "参数估计",
         "代理模型",
-        "模型验证"
+        "模型验证",
+        "参数可辨识性",
+        "多目标优化",
+        "传感器选择"
       ],
       "example": "假设数字孪生经过一次更新，已能重现昨天的测量数据。研究人员可能希望用它跟踪磨损，估计传感器无法直接测量的输入，或者预测下一个物理事件。这三种用途需要不同的核验方法。",
       "questions": [
@@ -2044,7 +2101,8 @@
         "markdown": "https://weiyang-shao.github.io/research/digital-twins.zh.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-        "home": "https://weiyang-shao.github.io/zh.html#research"
+        "home": "https://weiyang-shao.github.io/zh.html#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       }
     },
     {
@@ -2060,7 +2118,10 @@
         "设备状态监测",
         "参数估计",
         "退化量化",
-        "测量不确定性"
+        "测量不确定性",
+        "参数可辨识性",
+        "多源退化解耦",
+        "传感器消融"
       ],
       "example": "以喷油系统为例。判断异常与喷油有关，还不能说明喷油正时偏了多少，也不能说明每个循环少喷了多少燃油。反过来，即使估出了正时偏移量，单靠这个数值也无法确定变化的原因。研究问题决定了要测什么，以及用什么来核对答案。",
       "questions": [
@@ -2210,7 +2271,8 @@
         "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-        "home": "https://weiyang-shao.github.io/zh.html#research"
+        "home": "https://weiyang-shao.github.io/zh.html#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
       }
     },
     {
@@ -2226,7 +2288,10 @@
         "视情维护",
         "设备健康监测",
         "退化参数估计",
-        "维护计划"
+        "维护计划",
+        "预测性维护",
+        "预测与健康管理",
+        "全生命周期成本"
       ],
       "example": "假设两台设备今天的参数偏移量相同。一台即将进入持续高负荷运行期，另一台下周已有计划停机窗口。相同的状态估计，可能对应不同的维护选择。下面用这个假设情景说明做决策需要哪些证据。",
       "questions": [
@@ -2381,8 +2446,11 @@
         "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.md",
         "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
         "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-        "home": "https://weiyang-shao.github.io/zh.html#research"
-      }
+        "home": "https://weiyang-shao.github.io/zh.html#research",
+        "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
+      },
+      "keyword_context": "在预测与健康管理中，预测性维护需要了解设备状态随时间变化的速度。当前偏移量的估计值可以作为后续预测的起点。"
     }
-  ]
+  ],
+  "keyword_index_url": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
 }

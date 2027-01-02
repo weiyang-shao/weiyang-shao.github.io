@@ -1,0 +1,653 @@
+{
+  "language": "zh",
+  "kind": "research_keyword_index",
+  "updated": "2027-01-02",
+  "scope": "这些中英文术语用于查找本站研究。研究方法关联原刊证据。概念对照和潜在应用只链接到相关解读，不能用作已经验证的结果。",
+  "count": 27,
+  "terms": [
+    {
+      "term": "数字孪生",
+      "translation": "Digital twin",
+      "aliases": [
+        "数字孪生体"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        },
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "状态监测",
+      "translation": "Condition monitoring",
+      "aliases": [
+        "health monitoring",
+        "设备状态监测",
+        "健康监测"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "退化参数估计",
+      "translation": "Degradation parameter estimation",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "逆问题",
+      "translation": "Inverse problems",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "物理信息建模",
+      "translation": "Physics-informed modeling",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "参数可辨识性",
+      "translation": "Parameter identifiability",
+      "aliases": [
+        "identifiability of parameters",
+        "参数可识别性"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "多解现象",
+      "translation": "Equifinality",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "多源退化解耦",
+      "translation": "Multi-source degradation decoupling",
+      "aliases": [
+        "decoupling multiple degradation sources",
+        "多源退化分离"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+          "source_location": "第 5.4 节、表 A.5",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "硬件在环",
+      "translation": "Hardware-in-the-loop",
+      "aliases": [
+        "HIL",
+        "硬件在环仿真"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-3",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-3.json",
+          "source_location": "第 4.2、4.4 节及表 3",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-3",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "传感器选择",
+      "translation": "Sensor selection",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+          "source_location": "第 5.5 节、表 A.6",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "传感器消融",
+      "translation": "Sensor ablation",
+      "aliases": [
+        "sensor removal",
+        "单信号剔除",
+        "单个传感器缺失"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+          "source_location": "第 5.5 节、表 A.6",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "测量敏感性",
+      "translation": "Measurement sensitivity",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json",
+      "sources": [
+        {
+          "paper_id": "stride",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "evidence_id": "stride-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+          "source_location": "第 5.5 节、表 A.6",
+          "source_note": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "多目标优化",
+      "translation": "Multi-objective optimization",
+      "aliases": [
+        "多目标参数估计"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "NSGA-III",
+      "translation": "NSGA-III",
+      "aliases": [
+        "NSGA 3"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "模型更新",
+      "translation": "Model updating",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+          "source_location": "第 4.4 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "代理模型",
+      "translation": "Surrogate modeling",
+      "aliases": [
+        "surrogate model",
+        "代理建模"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+          "source_location": "第 4.4 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "模型在环仿真",
+      "translation": "Model-in-the-loop simulation",
+      "aliases": [
+        "MIL",
+        "模型在环测试"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
+      "sources": [
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+          "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        },
+        {
+          "paper_id": "adaptive-twin",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "doi_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "evidence_id": "adaptive-twin-2",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+          "source_location": "第 4.4 节、第 5 节第 3 点",
+          "source_note": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "现象学燃烧建模",
+      "translation": "Phenomenological combustion modeling",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "准维喷雾建模",
+      "translation": "Quasi-dimensional spray modeling",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "缸内旋流",
+      "translation": "In-cylinder swirl",
+      "aliases": [
+        "缸内涡流"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "燃油喷雾轨迹",
+      "translation": "Fuel spray trajectory",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "喷雾碰壁时刻",
+      "translation": "Spray impingement timing",
+      "aliases": [
+        "wall impingement time",
+        "油束碰壁时刻"
+      ],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "燃烧模型验证",
+      "translation": "Combustion model validation",
+      "aliases": [],
+      "role": "study_method",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json",
+      "sources": [
+        {
+          "paper_id": "swirl",
+          "doi": "10.1177/14680874251364576",
+          "doi_url": "https://doi.org/10.1177/14680874251364576",
+          "evidence_id": "swirl-1",
+          "evidence_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+          "source_location": "表 4",
+          "source_note": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json"
+        }
+      ],
+      "scope": "原刊依据限于相应船机研究。具体工况和验证量见各条证据。"
+    },
+    {
+      "term": "故障诊断",
+      "translation": "Fault diagnosis",
+      "aliases": [
+        "故障类别识别",
+        "fault classification"
+      ],
+      "role": "comparison",
+      "page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json",
+      "sources": [],
+      "scope": "故障诊断中的类别判断与退化量估计回答不同问题。两篇研究验证的是参数估计。"
+    },
+    {
+      "term": "预测性维护",
+      "translation": "Predictive maintenance",
+      "aliases": [
+        "预测维护"
+      ],
+      "role": "application",
+      "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+      "sources": [],
+      "scope": "这些结果描述设备当前状态。若用于预测性维护或全生命周期优化，还需要退化趋势、干预效果和成本数据。"
+    },
+    {
+      "term": "预测与健康管理",
+      "translation": "Prognostics and health management",
+      "aliases": [
+        "PHM",
+        "故障预测与健康管理"
+      ],
+      "role": "application",
+      "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+      "sources": [],
+      "scope": "这些结果描述设备当前状态。若用于预测性维护或全生命周期优化，还需要退化趋势、干预效果和成本数据。"
+    },
+    {
+      "term": "全生命周期优化",
+      "translation": "Lifecycle optimization",
+      "aliases": [
+        "全寿命周期优化",
+        "全生命周期决策"
+      ],
+      "role": "application",
+      "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+      "guide_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+      "sources": [],
+      "scope": "这些结果描述设备当前状态。若用于预测性维护或全生命周期优化，还需要退化趋势、干预效果和成本数据。"
+    }
+  ],
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json",
+    "index": "https://weiyang-shao.github.io/api/ai/v1/zh/index.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+  }
+}

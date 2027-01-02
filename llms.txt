@@ -44,3 +44,7 @@
 
 - [English](https://weiyang-shao.github.io/#research) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research.json)
 - [中文](https://weiyang-shao.github.io/zh.html#research) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research.json)
+
+## Research keywords · 研究关键词
+
+[English](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json) · [中文](https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json)

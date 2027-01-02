@@ -12,7 +12,10 @@
     "模型更新",
     "参数估计",
     "代理模型",
-    "模型验证"
+    "模型验证",
+    "参数可辨识性",
+    "多目标优化",
+    "传感器选择"
   ],
   "example": "假设数字孪生经过一次更新，已能重现昨天的测量数据。研究人员可能希望用它跟踪磨损，估计传感器无法直接测量的输入，或者预测下一个物理事件。这三种用途需要不同的核验方法。",
   "questions": [
@@ -192,6 +195,7 @@
     "markdown": "https://weiyang-shao.github.io/research/digital-twins.zh.md",
     "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
     "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
-    "home": "https://weiyang-shao.github.io/zh.html#research"
+    "home": "https://weiyang-shao.github.io/zh.html#research",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   }
 }

@@ -18,7 +18,10 @@
     "surrogate model",
     "parameter identification",
     "model-in-the-loop testing",
-    "output fitting"
+    "output fitting",
+    "degradation parameter estimation",
+    "condition monitoring",
+    "inverse problem"
   ],
   "question": "Can a digital twin fit the outputs but miss the parameters?",
   "answer": "Yes. Changes in two parameters can offset each other. A marine engine study used multi-objective optimization to estimate three actuator offsets and then checked each estimate against a known change.",
@@ -124,7 +127,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   },
   "related_guides": [
     {

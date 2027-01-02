@@ -2,6 +2,8 @@
 
 How can a second operating condition improve parameter identifiability?
 
+Related terms　degradation parameter estimation · multi-source degradation decoupling · physics-informed digital twin　[Keyword index](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
 Method guide · Weiyang Shao · 2027-01-02
 
 Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.

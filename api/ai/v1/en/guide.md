@@ -77,3 +77,11 @@ For a method term, match search_terms in the index, follow api_url, then use sup
 - [What can a digital twin contribute to lifecycle optimization?](https://weiyang-shao.github.io/research/lifecycle-optimization.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json)
 
 - [All four questions](https://weiyang-shao.github.io/api/ai/v1/en/research.json)
+
+## Find evidence by keyword
+
+[Bilingual research terms](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
+These are bilingual terms for finding research on this site. A study method links to published evidence. Comparisons and possible applications point to explanatory pages and do not represent validated outcomes.
+
+The browser tool get_research_keywords accepts an English or Chinese term in query. Static clients should fetch keywords.json and match term, translation or aliases locally.

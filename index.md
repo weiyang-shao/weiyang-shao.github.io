@@ -190,3 +190,9 @@ Author proof, Section 5 and Figure 10
 - [What can a digital twin contribute to lifecycle optimization?](https://weiyang-shao.github.io/research/lifecycle-optimization.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json)
 
 - [All four questions](https://weiyang-shao.github.io/api/ai/v1/en/research.json)
+
+## Find evidence by keyword
+
+[Bilingual research terms](https://weiyang-shao.github.io/api/ai/v1/en/keywords.json)
+
+These are bilingual terms for finding research on this site. A study method links to published evidence. Comparisons and possible applications point to explanatory pages and do not represent validated outcomes.

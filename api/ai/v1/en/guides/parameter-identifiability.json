@@ -18,7 +18,10 @@
     "multi-source degradation",
     "operating conditions",
     "Tikhonov regularization",
-    "parameter estimation"
+    "parameter estimation",
+    "degradation parameter estimation",
+    "multi-source degradation decoupling",
+    "physics-informed digital twin"
   ],
   "question": "How can a second operating condition improve parameter identifiability?",
   "answer": "Choose a condition that weakens one of the competing effects. In a marine engine study, this let the researchers estimate gas exchange changes first and then use those estimates to distinguish changes in fuel injection.",
@@ -153,7 +156,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/en/keywords.json"
   },
   "related_guides": [
     {

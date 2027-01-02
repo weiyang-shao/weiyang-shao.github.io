@@ -16,7 +16,10 @@
     "事件时刻",
     "准维建模",
     "喷雾碰壁",
-    "计算流体力学"
+    "计算流体力学",
+    "燃油喷雾轨迹",
+    "缸内旋流",
+    "燃烧模型验证"
   ],
   "question": "如何验证简化物理模型对关键事件时刻的预测？",
   "answer": "先让两个模型采用相同的物理事件定义，再逐个工况比较事件发生的时刻。即使循环平均值一致，一个模型仍可能把关键事件算早或算晚。",
@@ -129,7 +132,8 @@
     "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json",
     "other_language_page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
     "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
-    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json"
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+    "keyword_index": "https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json"
   },
   "related_guides": [
     {

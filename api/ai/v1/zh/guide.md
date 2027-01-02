@@ -85,3 +85,11 @@ DOI 为空表示注册尚未核实。柴油与甲醇研究保留校样核验标�
 - [数字孪生能为设备全生命周期优化提供什么？](https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json)
 
 - [四个研究问题的合集](https://weiyang-shao.github.io/api/ai/v1/zh/research.json)
+
+## 按关键词查证据
+
+[中英文研究术语](https://weiyang-shao.github.io/api/ai/v1/zh/keywords.json)
+
+这些中英文术语用于查找本站研究。研究方法关联原刊证据。概念对照和潜在应用只链接到相关解读，不能用作已经验证的结果。
+
+浏览器工具 get_research_keywords 的 query 可以填写中文或英文术语。读取静态接口时，先获取 keywords.json，再在本地匹配 term、translation 或 aliases。

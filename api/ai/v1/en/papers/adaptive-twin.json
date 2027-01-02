@@ -144,5 +144,16 @@
     "markdown": "https://weiyang-shao.github.io/papers/adaptive-twin.md",
     "article": "https://doi.org/10.1016/j.enconman.2025.119995",
     "page": "https://weiyang-shao.github.io/papers/adaptive-twin.html"
-  }
+  },
+  "search_keywords": [
+    "Digital twin",
+    "Condition monitoring",
+    "Degradation parameter estimation",
+    "Inverse problems",
+    "Multi-objective optimization",
+    "NSGA-III",
+    "Model updating",
+    "Surrogate modeling",
+    "Model-in-the-loop simulation"
+  ]
 }
