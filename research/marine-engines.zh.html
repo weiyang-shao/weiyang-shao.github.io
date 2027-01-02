@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>船用柴油机的功率变化、喷油与燃烧建模 | 邵伟洋</title>
+<link rel="canonical" href="https://weiyang-shao.github.io/research/marine-engines.zh.html">
+<link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/marine-engines.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/marine-engines.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/marine-engines.html">
+<meta name="description" content="船用柴油机功率下降，如何区分喷油和换气的影响？三项研究分别讨论执行器参数偏移、气阀与喷油耦合及旋流作用下的喷雾碰壁。">
+<meta name="author" content="邵伟洋">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5faff">
+<meta property="og:title" content="船用发动机功率下降，能说明什么？">
+<meta property="og:url" content="https://weiyang-shao.github.io/research/marine-engines.zh.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:description" content="船用柴油机功率下降，如何区分喷油和换气的影响？三项研究分别讨论执行器参数偏移、气阀与喷油耦合及旋流作用下的喷雾碰壁。">
+<link rel="alternate" type="application/json" title="船用发动机" href="https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json">
+<link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/research/marine-engines.zh.md">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">
+<link rel="describedby" type="text/plain" href="../llms.zh.txt">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
+<link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
+<script defer src="../assets/guides.js?v=da194b9902d6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/research/marine-engines.zh.html#webpage","name":"船用发动机功率下降，能说明什么？","url":"https://weiyang-shao.github.io/research/marine-engines.zh.html","description":"船用柴油机功率下降，如何区分喷油和换气的影响？三项研究分别讨论执行器参数偏移、气阀与喷油耦合及旋流作用下的喷雾碰壁。","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"zh-Hans","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"citation":["https://doi.org/10.1016/j.enconman.2025.119995","https://doi.org/10.1016/j.enconman.2026.121589","https://doi.org/10.1177/14680874251364576"],"about":{"@type":"Thing","name":"船用发动机"},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"}}</script>
+<link rel="alternate" type="application/json" title="研究问题" href="../api/ai/v1/zh/research.json">
+<link rel="stylesheet" href="../assets/research.css?v=56cc24fe0c36"><script defer src="../assets/research.js?v=c53c57878224"></script>
+</head><body id="top" class="method-page research-page"><a class="skip" href="#main">跳至正文</a>
+<header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
+<path fill="#12375b" d="M2 28L13 12L21 22L35 3L51 26L43 27L34 15L23 31L13 21L9 27Z"/>
+<path fill="#166db5" d="M0 33C15 18 26 43 56 25C37 48 18 25 0 38Z"/>
+<path fill="#238caa" d="M3 42C22 31 27 51 49 36Q40 49 25 45Q11 40 3 45Z"/></svg><span>邵伟洋</span><span class="alt-name" lang="en">Weiyang Shao</span></a><div class="navset">
+<a class="nav-pub" href="../zh.html#papers">论文</a>
+<a class="guide-nav" href="../zh.html#research" aria-current="location">研究问题</a>
+<a class="method-home-link" href="#data" aria-label="AI 数据与接口">AI &amp; API</a>
+<a class="language" href="marine-engines.html" lang="en">English</a></div></nav></header>
+<main id="main"><div class="method-hero"><div class="wrap">
+<div class="method-path"><a href="../zh.html">邵伟洋</a><span aria-hidden="true">/</span><a href="../zh.html#research">研究问题</a></div>
+<div class="method-top"><div><div class="method-label">船用发动机</div><h1>船用发动机功率下降，能说明什么？</h1><p class="method-answer">功率下降表明发动机的输出发生了变化。要区分变化来源，还需要对不同成因反应不同的测量值。要解释油束在缸内如何运动，则需要描述缸内流动的模型。</p>
+<div class="method-quick"><a href="#results">查看证据 ↓</a><a href="#papers">原刊论文</a></div></div>
+<div class="method-figure"><div class="method-figtitle">需要估计的物理量</div><a class="path-row" href="#step-1"><span>整机</span><b>执行器参数偏移量</b></a><a class="path-row" href="#step-2"><span>气缸</span><b>换气和喷油的影响</b></a><a class="path-row" href="#step-3"><span>油束</span><b>接触缸壁的时刻</b></a></div></div></div></div>
+<div class="wrap method-body"><div class="method-text">
+<section id="questions"><h2>三个物理尺度，三个研究问题</h2><p>设想同一负荷下有两条观察。轴系测量显示功率低于预期，气缸模型又预测喷雾会比预期更晚到达缸套。两条观察对应不同的物理尺度。若要建立二者之间的联系，就需要分别核对整机和缸内过程的证据。</p><section class="case-step" id="step-1"><span class="path-eyebrow">01 · 整机输出</span><h3>三个参数的变化能解释观测到的输出吗？</h3><p>Liu 等在四冲程发动机模型中，把喷油正时、循环喷油量和进气阀开启时刻作为待估参数，同时比较五项输出偏差。模拟中设定的已知变化量可用来独立核验反演结果。</p></section><section class="case-step" id="step-2"><span class="path-eyebrow">02 · 单缸响应</span><h3>换气和喷油的影响会相互掩盖吗？</h3><p>STRIDE 研究利用两种喷油状态下的观测差异。第一阶段先估计换气参数，第二阶段再用这些估计值约束喷油正时与循环喷油量的反演。</p></section><section class="case-step" id="step-3"><span class="path-eyebrow">03 · 油束轨迹</span><h3>喷雾什么时候接触缸套？</h3><p>二冲程发动机研究跟踪旋转气流如何改变油束不同区域的运动方向，并用三维流动仿真结果对比碰壁时刻。单凭轴功率无法确定这一缸内事件发生的时刻。</p></section></section>
+<section id="results"><h2>船用发动机研究提供的证据</h2>
+<p>先明确要解释的物理量。研究功率偏差，需要可比的参考工况。研究喷雾碰壁时刻，需要统一接触定义和计时起点。</p><div class="method-limit"><h3>证据适用范围</h3><p>三篇论文采用的模型与试验不同。不能将各自的结果拼成同一条实测因果链，也无法仅凭一次功率下降确定应采取哪种维护措施。</p></div><div class="method-result" id="adaptive-twin-1"><h3>模型更新</h3><p>Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。</p>
+<p class="method-sub">21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1">表 5、第 4.3 节、第 5 节第 3 点</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json">证据 JSON</a></p></div><div class="method-result" id="stride-1"><h3>参数估计</h3><p>Shao 等（2026）在 100 个验证工况下得到的喷油正时均方根误差为 0.011 °CA，循环喷油量均方根误差为 1.771 mg/cyc。</p>
+<p class="method-sub">该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-1">第 5.4 节、表 A.5</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json">证据 JSON</a></p></div><div class="method-result" id="swirl-1"><h3>喷雾碰壁</h3><p>Shao 等（2026）报告，准维模型与三维 CFD 对喷雾碰壁时刻的预测在 75% 和 100% 负荷下的相对差异绝对值分别为 0.49% 和 0.14%。</p>
+<p class="method-sub">碰壁时刻的对比以 75% 和 100% 负荷下的三维流动仿真为参考。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1">表 4</a> · <a href="https://doi.org/10.1177/14680874251364576" rel="noreferrer">DOI 10.1177/14680874251364576</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json">证据 JSON</a></p></div></section>
+<section id="papers"><h2>原刊论文</h2><p class="method-sub">本页为原创问题解读。引用定量结果时请核对原刊论文。举例和决策问题用于说明方法。</p>
+<div id="ref-adaptive-twin" class="method-cite"><h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Intelligent self-adaption of marine engine degradation based on a digital-twin model</a></h3>
+<p class="method-meta" lang="en">Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang<br>Energy Conversion and Management 341, 119995 (2025)</p><p class="method-meta">DOI 10.1016/j.enconman.2025.119995</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">原刊 ↗</a><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html">论文导读</a><a download href="https://weiyang-shao.github.io/bib/adaptive-twin.bib">BibTeX</a><a download href="https://weiyang-shao.github.io/bib/adaptive-twin.ris">RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json">引文 JSON</a></div></div><div id="ref-stride" class="method-cite"><h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems</a></h3>
+<p class="method-meta" lang="en">Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu<br>Energy Conversion and Management 363, 121589 (2026)</p><p class="method-meta">DOI 10.1016/j.enconman.2026.121589</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">原刊 ↗</a><a href="https://weiyang-shao.github.io/papers/stride.zh.html">论文导读</a><a download href="https://weiyang-shao.github.io/bib/stride.bib">BibTeX</a><a download href="https://weiyang-shao.github.io/bib/stride.ris">RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json">引文 JSON</a></div></div><div id="ref-swirl" class="method-cite"><h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1177/14680874251364576">Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins</a></h3>
+<p class="method-meta" lang="en">Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu<br>International Journal of Engine Research 27(3), 323–336 (2026)</p><p class="method-meta">DOI 10.1177/14680874251364576 · 在线首发 2025-10-18</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1177/14680874251364576">原刊 ↗</a><a href="https://weiyang-shao.github.io/papers/swirl.zh.html">论文导读</a><a download href="https://weiyang-shao.github.io/bib/swirl.bib">BibTeX</a><a download href="https://weiyang-shao.github.io/bib/swirl.ris">RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json">引文 JSON</a></div></div></section>
+
+<section class="method-api" id="data"><h2>AI 与读者可用的研究数据</h2>
+<p>公开记录把研究结果与原刊、单位和适用范围相连，外部参考单列。无需密钥。</p>
+<div class="method-get"><span>GET</span><code id="research-endpoint">https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json</code></div>
+<div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json">打开 JSON</a><button id="copy-research" hidden type="button">复制地址</button><a href="https://weiyang-shao.github.io/research/marine-engines.zh.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/research.json">全部问题</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">OpenAPI</a></div>
+<div id="research-notice" role="status" aria-live="polite"></div></section></div>
+<aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#questions">问题对照</a><a href="#results">研究证据</a><a href="#papers">原刊论文</a><a href="#data">数据与接口</a><a href="#methods">相关方法</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
+<section id="methods" class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="related-list"><a href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html">增加一个观测工况，怎样改善参数可辨识性？<span aria-hidden="true">↗</span></a><a href="https://weiyang-shao.github.io/guides/event-time-validation.zh.html">如何验证简化物理模型对关键事件时刻的预测？<span aria-hidden="true">↗</span></a></div><div class="paths-near"><b>相关研究问题</b><a href="../research/digital-twins.zh.html">数字孪生 <span aria-hidden="true">↗</span></a><a href="../research/fault-diagnosis-and-degradation.zh.html">故障诊断与退化评估 <span aria-hidden="true">↗</span></a><a href="../research/lifecycle-optimization.zh.html">全生命周期优化 <span aria-hidden="true">↗</span></a></div></div></section>
+</main><footer><div class="wrap"><span>邵伟洋 <i></i> 哈尔滨工程大学</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
+</body></html>

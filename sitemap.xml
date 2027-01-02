@@ -124,4 +124,60 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/guides/event-time-validation.zh.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/guides/event-time-validation.html"/>
   </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/marine-engines.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/marine-engines.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/marine-engines.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/marine-engines.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/marine-engines.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/marine-engines.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/marine-engines.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/marine-engines.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/digital-twins.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/digital-twins.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/digital-twins.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/digital-twins.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/digital-twins.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/digital-twins.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/lifecycle-optimization.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/lifecycle-optimization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/lifecycle-optimization.html"/>
+  </url>
+  <url>
+    <loc>https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/lifecycle-optimization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/lifecycle-optimization.html"/>
+  </url>
 </urlset>

@@ -5,7 +5,7 @@
   "name_zh": "邵伟洋",
   "affiliation": "Harbin Engineering University",
   "orcid": "https://orcid.org/0009-0004-2660-0124",
-  "biography": "I use digital twins to estimate how valve timing and fuel injection change in marine engines. I also model fuel sprays and combustion for real-time simulation.",
+  "biography": "When equipment performance declines, which parameters have changed, and by how much? I use digital twins and multi-objective optimization to estimate these changes. I study marine engines and model fuel sprays and combustion.",
   "profiles": {
     "orcid": "https://orcid.org/0009-0004-2660-0124",
     "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
@@ -18,7 +18,9 @@
     "Physics-informed modeling",
     "Condition monitoring",
     "Intelligent optimization",
-    "Combustion modeling"
+    "Combustion modeling",
+    "Degradation parameter estimation",
+    "Inverse problems"
   ],
   "paper_ids": [
     "adaptive-twin",

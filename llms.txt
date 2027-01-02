@@ -39,3 +39,8 @@
 
 - [English](https://weiyang-shao.github.io/#guides) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)
 - [中文](https://weiyang-shao.github.io/zh.html#guides) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)
+
+## Research questions · 研究问题
+
+- [English](https://weiyang-shao.github.io/#research) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research.json)
+- [中文](https://weiyang-shao.github.io/zh.html#research) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research.json)

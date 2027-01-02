@@ -1,4 +1,6 @@
-# Weiyang Shao | Marine engine research
+# Weiyang Shao | Digital twins and condition monitoring
+
+When equipment performance declines, which parameters have changed, and by how much? I use digital twins and multi-objective optimization to estimate these changes. I study marine engines and model fuel sprays and combustion.
 
 Four studies by Weiyang Shao and coauthors. Three have registered DOIs. One record is based on an author proof. Method notes are linked separately.
 
@@ -179,3 +181,12 @@ Author proof, Section 5 and Figure 10
 - [How can a simplified physics model be checked against a reference event time?](https://weiyang-shao.github.io/guides/event-time-validation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json)
 
 - [Read all method guides](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)
+
+## Research questions
+
+- [What can a drop in marine engine power tell us?](https://weiyang-shao.github.io/research/marine-engines.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json)
+- [What should a digital twin get right before it can inform a decision?](https://weiyang-shao.github.io/research/digital-twins.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json)
+- [How does fault classification differ from estimating degradation?](https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json)
+- [What can a digital twin contribute to lifecycle optimization?](https://weiyang-shao.github.io/research/lifecycle-optimization.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json)
+
+- [All four questions](https://weiyang-shao.github.io/api/ai/v1/en/research.json)

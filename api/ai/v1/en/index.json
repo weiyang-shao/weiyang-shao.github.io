@@ -9,7 +9,7 @@
     "name_zh": "邵伟洋",
     "affiliation": "Harbin Engineering University",
     "orcid": "https://orcid.org/0009-0004-2660-0124",
-    "biography": "I use digital twins to estimate how valve timing and fuel injection change in marine engines. I also model fuel sprays and combustion for real-time simulation.",
+    "biography": "When equipment performance declines, which parameters have changed, and by how much? I use digital twins and multi-objective optimization to estimate these changes. I study marine engines and model fuel sprays and combustion.",
     "profiles": {
       "orcid": "https://orcid.org/0009-0004-2660-0124",
       "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
@@ -22,7 +22,9 @@
       "Physics-informed modeling",
       "Condition monitoring",
       "Intelligent optimization",
-      "Combustion modeling"
+      "Combustion modeling",
+      "Degradation parameter estimation",
+      "Inverse problems"
     ],
     "paper_ids": [
       "adaptive-twin",
@@ -38,13 +40,14 @@
     "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/en/verified.json",
     "scope": "Original journal articles and author statements are separate. Four research guides are available. Three papers have verified DOIs. The fourth is described from an author proof and has no verified citation here."
   },
-  "scope": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers.",
+  "scope": "Four paper records, four method guides and four research questions. Three verified journal articles support the guides and questions. The paper record based on an author proof has no verified citation.",
   "counts": {
     "papers": 4,
     "verified_dois": 3,
     "findings": 9,
     "topics": 14,
-    "method_guides": 4
+    "method_guides": 4,
+    "research_questions": 4
   },
   "method": "GET",
   "authentication": "none",
@@ -61,7 +64,8 @@
     "collection": "https://weiyang-shao.github.io/api/ai/v1/en/collection.json",
     "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
     "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json",
-    "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json"
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
+    "research": "https://weiyang-shao.github.io/api/ai/v1/en/research.json"
   },
   "papers": [
     {
@@ -521,6 +525,54 @@
       ],
       "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "marine-engines",
+      "topic": "Marine engines",
+      "question": "What can a drop in marine engine power tell us?",
+      "page": "https://weiyang-shao.github.io/research/marine-engines.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "id": "digital-twins",
+      "topic": "Digital twins",
+      "question": "What should a digital twin get right before it can inform a decision?",
+      "page": "https://weiyang-shao.github.io/research/digital-twins.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "id": "fault-diagnosis-and-degradation",
+      "topic": "Fault diagnosis and degradation",
+      "question": "How does fault classification differ from estimating degradation?",
+      "page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "id": "lifecycle-optimization",
+      "topic": "Lifecycle optimization",
+      "question": "What can a digital twin contribute to lifecycle optimization?",
+      "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json",
+      "paper_ids": [
+        "stride",
+        "adaptive-twin"
+      ]
     }
   ]
 }

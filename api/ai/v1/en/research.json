@@ -1,0 +1,726 @@
+{
+  "kind": "research_question_collection",
+  "language": "en",
+  "count": 4,
+  "updated": "2027-01-02",
+  "questions": [
+    {
+      "id": "marine-engines",
+      "kind": "research_question",
+      "language": "en",
+      "updated": "2027-01-02",
+      "label": "Marine engines",
+      "heading": "What can a drop in marine engine power tell us?",
+      "answer": "A power change shows that the engine response has changed. To locate its source, a study needs measurements that respond differently to the possible causes. To explain where the fuel spray travels, it also needs a model of the flow inside the cylinder.",
+      "keywords": [
+        "marine diesel engines",
+        "fuel injection",
+        "gas exchange",
+        "in-cylinder swirl",
+        "combustion modeling"
+      ],
+      "example": "Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.",
+      "questions": [
+        {
+          "label": "Engine output",
+          "question": "Can three settings explain the observed response?",
+          "explanation": "The four-stroke model studied by Liu and colleagues treats injection timing, fuel mass per cycle and intake valve opening as unknowns. It compares five output deviations simultaneously. Known simulated changes provide an independent reference for the recovered settings."
+        },
+        {
+          "label": "Cylinder response",
+          "question": "Could air and fuel changes mask each other?",
+          "explanation": "In the STRIDE study, observations from two injection states provide different information. The first stage estimates gas exchange parameters. The second stage uses these estimates when recovering injection timing and fuel delivery."
+        },
+        {
+          "label": "Spray trajectory",
+          "question": "When will the spray reach the liner?",
+          "explanation": "The two-stroke study follows how swirling air deflects different parts of the spray. It compares predicted contact times with a three-dimensional flow simulation. This addresses a physical event that shaft power alone cannot resolve."
+        }
+      ],
+      "interpretation": "Start from the quantity that needs to be explained. A study of power deviations needs a reference operating condition. A study of spray timing needs a definition of contact and a common time origin.",
+      "limits": "The three papers address different models and tests. Their results cannot be combined into a single measurement chain or used to infer a specific maintenance action from a power decrease alone.",
+      "evidence": [
+        {
+          "id": "adaptive-twin-1",
+          "label": "Model updating",
+          "paper_id": "adaptive-twin",
+          "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+          "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+          "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+          "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+        },
+        {
+          "id": "stride-1",
+          "label": "Parameter estimation",
+          "paper_id": "stride",
+          "finding": "Across 100 validation cases, Shao et al. (2026) reported root mean square errors of 0.011° of crank angle for injection timing and 1.771 mg per cycle for injected fuel mass.",
+          "scope": "The root mean square errors refer to fuel injection parameters across 100 validation cases in a 16-cylinder engine model.",
+          "source_location": "Section 5.4 and Table A.5",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        },
+        {
+          "id": "swirl-1",
+          "label": "Spray impingement",
+          "paper_id": "swirl",
+          "finding": "Shao et al. (2026) reported absolute relative differences of 0.49% at 75% load and 0.14% at full load between quasi-dimensional and CFD estimates of spray-wall impingement timing.",
+          "scope": "The wall-impingement comparison uses a three-dimensional flow simulation as the reference at 75% and 100% load.",
+          "source_location": "Table 4",
+          "source_url": "https://weiyang-shao.github.io/papers/swirl.html#swirl-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+          "doi": "10.1177/14680874251364576",
+          "publisher_url": "https://doi.org/10.1177/14680874251364576"
+        }
+      ],
+      "papers": [
+        {
+          "id": "adaptive-twin",
+          "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2025,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Long Liu",
+            "Weiyang Shao",
+            "Yusheng Yan",
+            "Dai Liu",
+            "Jian Zhang"
+          ],
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "volume": "341",
+          "issue": null,
+          "page_or_article": "119995"
+        },
+        {
+          "id": "stride",
+          "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2026,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Xiaodong Qu",
+            "Gang Shen",
+            "Yangqian Meng",
+            "Dai Liu"
+          ],
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "volume": "363",
+          "issue": null,
+          "page_or_article": "121589"
+        },
+        {
+          "id": "swirl",
+          "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+          "journal": "International Journal of Engine Research",
+          "publication_year": 2026,
+          "first_online": "2025-10-18",
+          "issue_date": "2026-03",
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Qian Xia",
+            "Yuchao Li",
+            "Dai Liu"
+          ],
+          "doi": "10.1177/14680874251364576",
+          "publisher_url": "https://doi.org/10.1177/14680874251364576",
+          "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+          "volume": "27",
+          "issue": "3",
+          "page_or_article": "323-336"
+        }
+      ],
+      "further_reading": [],
+      "methods": [
+        {
+          "id": "parameter-identifiability",
+          "question": "How can a second operating condition improve parameter identifiability?",
+          "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+        },
+        {
+          "id": "event-time-validation",
+          "question": "How can a simplified physics model be checked against a reference event time?",
+          "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+        }
+      ],
+      "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
+        "page": "https://weiyang-shao.github.io/research/marine-engines.html",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json",
+        "other_language_page": "https://weiyang-shao.github.io/research/marine-engines.zh.html",
+        "markdown": "https://weiyang-shao.github.io/research/marine-engines.md",
+        "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "home": "https://weiyang-shao.github.io/#research"
+      }
+    },
+    {
+      "id": "digital-twins",
+      "kind": "research_question",
+      "language": "en",
+      "updated": "2027-01-02",
+      "label": "Digital twins",
+      "heading": "What should a digital twin get right before it can inform a decision?",
+      "answer": "Start with the decision. A model used to reconstruct a parameter needs a reference value for that parameter. A model used to predict a physical event needs a reference time for that event. Matching a measured output alone cannot settle both questions.",
+      "keywords": [
+        "digital twins",
+        "condition monitoring",
+        "model updating",
+        "parameter estimation",
+        "surrogate models",
+        "model validation"
+      ],
+      "example": "Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.",
+      "questions": [
+        {
+          "label": "Parameter recovery",
+          "question": "The model fits the observations. Are its parameters right?",
+          "explanation": "Introduce known parameter changes in a simulation and estimate them from the resulting measurements. Compare estimates with imposed changes. Also compare outputs with their own reference. The two error measures can differ even when the same cases are used."
+        },
+        {
+          "label": "Measurement quality",
+          "question": "Would the estimate survive a missing measurement?",
+          "explanation": "Remove one signal from a fixed validation set and calculate the error again. Keep the target quantity, units and test cases unchanged. An input with little effect on one estimate may still be important to another."
+        },
+        {
+          "label": "Prediction time",
+          "question": "Can the model predict the right event within the time available?",
+          "explanation": "Report the difference in event time against a named reference and report computing time separately. Meeting a runtime budget says little about timing accuracy. For an online application, acquisition and settling time also matter."
+        }
+      ],
+      "interpretation": "A useful validation statement names the target, reference and operating range. It should also state which measurements will actually be available at the moment of use.",
+      "limits": "These are choices for designing a validation study. The numerical evidence comes from marine engines. A different asset needs new reference data, tests and acceptance limits.",
+      "evidence": [
+        {
+          "id": "adaptive-twin-2",
+          "label": "Output reconstruction",
+          "paper_id": "adaptive-twin",
+          "finding": "In the same 21 simulated cases, Liu et al. (2025) reported prediction errors below 0.9% for the deviations in engine outputs.",
+          "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+          "source_location": "Section 4.4 and Section 5 (3)",
+          "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+        },
+        {
+          "id": "stride-2",
+          "label": "Sensor availability",
+          "paper_id": "stride",
+          "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+          "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+          "source_location": "Section 5.5 and Table A.6",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        },
+        {
+          "id": "swirl-2",
+          "label": "Simulation cost",
+          "paper_id": "swirl",
+          "finding": "Shao et al. (2026) reported a computation time of 0.2 seconds per simulated engine cycle for their two-stroke combustion model on an Intel Core i5-13400 processor.",
+          "scope": "The 0.2 seconds corresponds to one simulated engine cycle on the reported processor.",
+          "source_location": "Conclusions, point 3",
+          "source_url": "https://weiyang-shao.github.io/papers/swirl.html#swirl-2",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-2.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+          "doi": "10.1177/14680874251364576",
+          "publisher_url": "https://doi.org/10.1177/14680874251364576"
+        }
+      ],
+      "papers": [
+        {
+          "id": "adaptive-twin",
+          "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2025,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Long Liu",
+            "Weiyang Shao",
+            "Yusheng Yan",
+            "Dai Liu",
+            "Jian Zhang"
+          ],
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "volume": "341",
+          "issue": null,
+          "page_or_article": "119995"
+        },
+        {
+          "id": "stride",
+          "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2026,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Xiaodong Qu",
+            "Gang Shen",
+            "Yangqian Meng",
+            "Dai Liu"
+          ],
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "volume": "363",
+          "issue": null,
+          "page_or_article": "121589"
+        },
+        {
+          "id": "swirl",
+          "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+          "journal": "International Journal of Engine Research",
+          "publication_year": 2026,
+          "first_online": "2025-10-18",
+          "issue_date": "2026-03",
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Qian Xia",
+            "Yuchao Li",
+            "Dai Liu"
+          ],
+          "doi": "10.1177/14680874251364576",
+          "publisher_url": "https://doi.org/10.1177/14680874251364576",
+          "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+          "volume": "27",
+          "issue": "3",
+          "page_or_article": "323-336"
+        }
+      ],
+      "further_reading": [
+        {
+          "name": "NIST · Digital twins",
+          "url": "https://www.nist.gov/digital-twins",
+          "note": "Background on digital twins and their uses in manufacturing."
+        }
+      ],
+      "methods": [
+        {
+          "id": "model-updating",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
+          "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+        },
+        {
+          "id": "sensor-sensitivity",
+          "question": "Which sensors matter for parameter estimation?",
+          "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+        },
+        {
+          "id": "parameter-identifiability",
+          "question": "How can a second operating condition improve parameter identifiability?",
+          "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+        },
+        {
+          "id": "event-time-validation",
+          "question": "How can a simplified physics model be checked against a reference event time?",
+          "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+        }
+      ],
+      "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
+        "page": "https://weiyang-shao.github.io/research/digital-twins.html",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+        "other_language_page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+        "markdown": "https://weiyang-shao.github.io/research/digital-twins.md",
+        "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "home": "https://weiyang-shao.github.io/#research"
+      }
+    },
+    {
+      "id": "fault-diagnosis-and-degradation",
+      "kind": "research_question",
+      "language": "en",
+      "updated": "2027-01-02",
+      "label": "Fault diagnosis and degradation",
+      "heading": "How does fault classification differ from estimating degradation?",
+      "answer": "A class label identifies which category best fits an observation. A parameter estimate gives the size and direction of a change in physical units. A diagnostic investigation may need both, but one result cannot be scored as the other.",
+      "keywords": [
+        "fault diagnosis versus degradation estimation",
+        "condition monitoring",
+        "parameter estimation",
+        "degradation quantification",
+        "measurement uncertainty"
+      ],
+      "example": "Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.",
+      "questions": [
+        {
+          "label": "Which category?",
+          "question": "Can the system distinguish types of abnormal behavior?",
+          "explanation": "This question needs independent labels for the categories being tested. A confusion matrix can show which categories the model confuses. The estimation errors from the two engine papers cannot fill this matrix."
+        },
+        {
+          "label": "How much?",
+          "question": "How far did a physical parameter move?",
+          "explanation": "Define the reference state and the units first. An injection timing shift is measured in crank angle, while a fuel mass change is measured per cycle. Compare each recovered change with its own reference, including cases with small shifts."
+        },
+        {
+          "label": "Which source?",
+          "question": "Could two changes explain the same symptom?",
+          "explanation": "A single measurement can respond to more than one cause. The STRIDE study used two operating states to separate gas exchange and injection effects. The test addresses the estimation of coupled changes. A claim about the cause still needs independent evidence."
+        }
+      ],
+      "interpretation": "Use the two ECM papers for claims about estimating parameter shifts and separating influences. A claim about classification accuracy requires evidence from a classification test.",
+      "limits": "The engine studies below report errors in physical quantities or their deviations. Those figures do not establish a detection rate, a false alarm rate or a percentage of correctly classified cases.",
+      "evidence": [
+        {
+          "id": "adaptive-twin-1",
+          "label": "Model updating",
+          "paper_id": "adaptive-twin",
+          "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+          "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+          "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+          "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+        },
+        {
+          "id": "stride-1",
+          "label": "Parameter estimation",
+          "paper_id": "stride",
+          "finding": "Across 100 validation cases, Shao et al. (2026) reported root mean square errors of 0.011° of crank angle for injection timing and 1.771 mg per cycle for injected fuel mass.",
+          "scope": "The root mean square errors refer to fuel injection parameters across 100 validation cases in a 16-cylinder engine model.",
+          "source_location": "Section 5.4 and Table A.5",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        },
+        {
+          "id": "stride-2",
+          "label": "Sensor availability",
+          "paper_id": "stride",
+          "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+          "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+          "source_location": "Section 5.5 and Table A.6",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        }
+      ],
+      "papers": [
+        {
+          "id": "adaptive-twin",
+          "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2025,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Long Liu",
+            "Weiyang Shao",
+            "Yusheng Yan",
+            "Dai Liu",
+            "Jian Zhang"
+          ],
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "volume": "341",
+          "issue": null,
+          "page_or_article": "119995"
+        },
+        {
+          "id": "stride",
+          "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2026,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Xiaodong Qu",
+            "Gang Shen",
+            "Yangqian Meng",
+            "Dai Liu"
+          ],
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "volume": "363",
+          "issue": null,
+          "page_or_article": "121589"
+        }
+      ],
+      "further_reading": [
+        {
+          "name": "ISO 13379-1:2025",
+          "url": "https://www.iso.org/standard/88027.html",
+          "note": "General guidance for interpreting measurements and diagnosing machine conditions. The engine papers below concern quantitative estimation."
+        }
+      ],
+      "methods": [
+        {
+          "id": "parameter-identifiability",
+          "question": "How can a second operating condition improve parameter identifiability?",
+          "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+        },
+        {
+          "id": "sensor-sensitivity",
+          "question": "Which sensors matter for parameter estimation?",
+          "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+        },
+        {
+          "id": "model-updating",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
+          "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+        }
+      ],
+      "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json",
+        "page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json",
+        "other_language_page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html",
+        "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.md",
+        "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "home": "https://weiyang-shao.github.io/#research"
+      }
+    },
+    {
+      "id": "lifecycle-optimization",
+      "kind": "research_question",
+      "language": "en",
+      "updated": "2027-01-02",
+      "label": "Lifecycle optimization",
+      "heading": "What can a digital twin contribute to lifecycle optimization?",
+      "answer": "A digital twin can estimate the present condition of equipment. A decision about when to maintain or replace it also needs a forecast, evidence about the effect of each action and a cost comparison over a common period.",
+      "keywords": [
+        "lifecycle optimization",
+        "condition-based maintenance",
+        "equipment health monitoring",
+        "degradation estimation",
+        "maintenance planning"
+      ],
+      "example": "Two machines may have the same estimated parameter shift today. One may soon enter a high-load period. The other may have a planned shutdown next week. An identical state estimate can therefore lead to different decisions. The comparison below is an illustration of the decision process.",
+      "questions": [
+        {
+          "label": "Present condition",
+          "question": "What is known at the decision date?",
+          "explanation": "State the estimated change, its units, the reference condition and the measurement set. Sensor sensitivity matters because a missing signal can change the uncertainty of an estimate. The two engine studies contribute evidence at this step."
+        },
+        {
+          "label": "Future condition",
+          "question": "How will the condition change under different actions?",
+          "explanation": "Compare future operating scenarios over a common horizon. A forecast needs evidence about how degradation evolves and how maintenance changes that trajectory. A single measurement or a fast calculation cannot establish the rate of change."
+        },
+        {
+          "label": "Choice of action",
+          "question": "When would an intervention be preferable?",
+          "explanation": "Specify the alternatives and constraints, then compare maintenance, downtime and operating costs on the same basis. Test whether the preferred action changes when future loads, costs or the current estimate vary. An independent lifecycle study is linked below."
+        }
+      ],
+      "interpretation": "Identify the first missing piece of evidence before optimizing a schedule. If only the present state has been validated, report that state and its uncertainty separately from a proposed maintenance decision.",
+      "limits": "These two ECM studies supply examples of condition estimation. Neither establishes a remaining useful life forecast, an optimal replacement interval, lifecycle cost savings or an environmental life cycle assessment.",
+      "evidence": [
+        {
+          "id": "stride-2",
+          "label": "Sensor availability",
+          "paper_id": "stride",
+          "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+          "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+          "source_location": "Section 5.5 and Table A.6",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        },
+        {
+          "id": "stride-3",
+          "label": "Computation time",
+          "paper_id": "stride",
+          "finding": "Shao et al. (2026) measured about 15 ms for one two-stage STRIDE calculation on the real-time test platform. This timing covers computation, excluding the time needed to establish the operating conditions.",
+          "scope": "The 15 ms value measures computation on the test platform. Establishing a steady operating point and switching injection take additional time.",
+          "source_location": "Sections 4.2 and 4.4, Table 3",
+          "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-3",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-3.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+        },
+        {
+          "id": "adaptive-twin-1",
+          "label": "Model updating",
+          "paper_id": "adaptive-twin",
+          "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+          "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+          "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+          "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+        }
+      ],
+      "papers": [
+        {
+          "id": "stride",
+          "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2026,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Weiyang Shao",
+            "Long Liu",
+            "Xiaodong Qu",
+            "Gang Shen",
+            "Yangqian Meng",
+            "Dai Liu"
+          ],
+          "doi": "10.1016/j.enconman.2026.121589",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+          "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+          "volume": "363",
+          "issue": null,
+          "page_or_article": "121589"
+        },
+        {
+          "id": "adaptive-twin",
+          "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+          "journal": "Energy Conversion and Management",
+          "publication_year": 2025,
+          "first_online": null,
+          "issue_date": null,
+          "author_order": [
+            "Long Liu",
+            "Weiyang Shao",
+            "Yusheng Yan",
+            "Dai Liu",
+            "Jian Zhang"
+          ],
+          "doi": "10.1016/j.enconman.2025.119995",
+          "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+          "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+          "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+          "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+          "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+          "volume": "341",
+          "issue": null,
+          "page_or_article": "119995"
+        }
+      ],
+      "further_reading": [
+        {
+          "name": "NIST · Economics of Digital Twins",
+          "url": "https://www.nist.gov/publications/economics-digital-twins-costs-benefits-and-economic-decision-making",
+          "note": "A separate treatment of the costs and benefits of investing in a digital twin."
+        },
+        {
+          "name": "Reliability Engineering & System Safety · 112957",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0951832026007672",
+          "note": "An independent example of jointly selecting components, grouping maintenance and optimizing economic life."
+        }
+      ],
+      "methods": [
+        {
+          "id": "sensor-sensitivity",
+          "question": "Which sensors matter for parameter estimation?",
+          "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+        },
+        {
+          "id": "model-updating",
+          "question": "Can a digital twin fit the outputs but miss the parameters?",
+          "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+        },
+        {
+          "id": "parameter-identifiability",
+          "question": "How can a second operating condition improve parameter identifiability?",
+          "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+          "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+        }
+      ],
+      "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+      "links": {
+        "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json",
+        "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.html",
+        "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+        "other_language_page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+        "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.md",
+        "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+        "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+        "home": "https://weiyang-shao.github.io/#research"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
+    "home": "https://weiyang-shao.github.io/#research",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json"
+  }
+}

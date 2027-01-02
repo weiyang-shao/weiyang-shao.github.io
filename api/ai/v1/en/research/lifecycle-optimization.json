@@ -1,0 +1,171 @@
+{
+  "id": "lifecycle-optimization",
+  "kind": "research_question",
+  "language": "en",
+  "updated": "2027-01-02",
+  "label": "Lifecycle optimization",
+  "heading": "What can a digital twin contribute to lifecycle optimization?",
+  "answer": "A digital twin can estimate the present condition of equipment. A decision about when to maintain or replace it also needs a forecast, evidence about the effect of each action and a cost comparison over a common period.",
+  "keywords": [
+    "lifecycle optimization",
+    "condition-based maintenance",
+    "equipment health monitoring",
+    "degradation estimation",
+    "maintenance planning"
+  ],
+  "example": "Two machines may have the same estimated parameter shift today. One may soon enter a high-load period. The other may have a planned shutdown next week. An identical state estimate can therefore lead to different decisions. The comparison below is an illustration of the decision process.",
+  "questions": [
+    {
+      "label": "Present condition",
+      "question": "What is known at the decision date?",
+      "explanation": "State the estimated change, its units, the reference condition and the measurement set. Sensor sensitivity matters because a missing signal can change the uncertainty of an estimate. The two engine studies contribute evidence at this step."
+    },
+    {
+      "label": "Future condition",
+      "question": "How will the condition change under different actions?",
+      "explanation": "Compare future operating scenarios over a common horizon. A forecast needs evidence about how degradation evolves and how maintenance changes that trajectory. A single measurement or a fast calculation cannot establish the rate of change."
+    },
+    {
+      "label": "Choice of action",
+      "question": "When would an intervention be preferable?",
+      "explanation": "Specify the alternatives and constraints, then compare maintenance, downtime and operating costs on the same basis. Test whether the preferred action changes when future loads, costs or the current estimate vary. An independent lifecycle study is linked below."
+    }
+  ],
+  "interpretation": "Identify the first missing piece of evidence before optimizing a schedule. If only the present state has been validated, report that state and its uncertainty separately from a proposed maintenance decision.",
+  "limits": "These two ECM studies supply examples of condition estimation. Neither establishes a remaining useful life forecast, an optimal replacement interval, lifecycle cost savings or an environmental life cycle assessment.",
+  "evidence": [
+    {
+      "id": "stride-2",
+      "label": "Sensor availability",
+      "paper_id": "stride",
+      "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+      "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+      "source_location": "Section 5.5 and Table A.6",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "stride-3",
+      "label": "Computation time",
+      "paper_id": "stride",
+      "finding": "Shao et al. (2026) measured about 15 ms for one two-stage STRIDE calculation on the real-time test platform. This timing covers computation, excluding the time needed to establish the operating conditions.",
+      "scope": "The 15 ms value measures computation on the test platform. Establishing a steady operating point and switching injection take additional time.",
+      "source_location": "Sections 4.2 and 4.4, Table 3",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-3",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-3.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "adaptive-twin-1",
+      "label": "Model updating",
+      "paper_id": "adaptive-twin",
+      "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    }
+  ],
+  "papers": [
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    },
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    }
+  ],
+  "further_reading": [
+    {
+      "name": "NIST · Economics of Digital Twins",
+      "url": "https://www.nist.gov/publications/economics-digital-twins-costs-benefits-and-economic-decision-making",
+      "note": "A separate treatment of the costs and benefits of investing in a digital twin."
+    },
+    {
+      "name": "Reliability Engineering & System Safety · 112957",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0951832026007672",
+      "note": "An independent example of jointly selecting components, grouping maintenance and optimizing economic life."
+    }
+  ],
+  "methods": [
+    {
+      "id": "sensor-sensitivity",
+      "question": "Which sensors matter for parameter estimation?",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "model-updating",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    },
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    }
+  ],
+  "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json",
+    "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+    "markdown": "https://weiyang-shao.github.io/research/lifecycle-optimization.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "home": "https://weiyang-shao.github.io/#research"
+  }
+}

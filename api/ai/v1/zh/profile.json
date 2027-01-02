@@ -5,7 +5,7 @@
   "name_zh": "邵伟洋",
   "affiliation": "哈尔滨工程大学",
   "orcid": "https://orcid.org/0009-0004-2660-0124",
-  "biography": "我用数字孪生辨识船用发动机喷油与配气参数的变化，也研究如何在实时仿真中描述燃油喷雾和缸内燃烧。",
+  "biography": "设备性能下降时，哪些参数变了，变了多少？我用数字孪生和多目标优化从运行数据中估计参数变化，以船用发动机为主要验证对象，同时研究喷雾与燃烧建模。",
   "profiles": {
     "orcid": "https://orcid.org/0009-0004-2660-0124",
     "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
@@ -18,7 +18,9 @@
     "物理信息建模",
     "状态监测",
     "智能优化",
-    "燃烧建模"
+    "燃烧建模",
+    "退化参数估计",
+    "逆问题"
   ],
   "paper_ids": [
     "adaptive-twin",

@@ -23,10 +23,11 @@
       "topics": "https://weiyang-shao.github.io/api/ai/v1/zh/topics.json",
       "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
       "guide": "https://weiyang-shao.github.io/api/ai/v1/zh/guide.md",
-      "scope": "本站收录四篇论文记录和四个原创方法专题。三篇论文已核实原刊 DOI，另一篇依据作者校样整理，暂不提供正式引文。方法专题只引用三篇已核实的论文。",
+      "scope": "四篇论文记录、四个方法专题和四个研究问题。方法专题与问题解读所用的研究结果来自三篇已核实的期刊论文。依据作者校样整理的论文记录暂不提供正式引文。",
       "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
       "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
-      "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json"
+      "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
+      "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json"
     },
     "en": {
       "index": "https://weiyang-shao.github.io/api/ai/v1/en/index.json",
@@ -39,10 +40,11 @@
       "topics": "https://weiyang-shao.github.io/api/ai/v1/en/topics.json",
       "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
       "guide": "https://weiyang-shao.github.io/api/ai/v1/en/guide.md",
-      "scope": "Four paper records and four original method guides. Three papers have verified journal DOIs. The record based on an author proof has no verified citation. Guides refer only to the three verified papers.",
+      "scope": "Four paper records, four method guides and four research questions. Three verified journal articles support the guides and questions. The paper record based on an author proof has no verified citation.",
       "channels": "https://weiyang-shao.github.io/api/ai/v1/en/channels.json",
       "briefs": "https://weiyang-shao.github.io/api/ai/v1/en/briefs.json",
-      "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json"
+      "guides": "https://weiyang-shao.github.io/api/ai/v1/en/guides.json",
+      "research": "https://weiyang-shao.github.io/api/ai/v1/en/research.json"
     }
   },
   "openapi": "https://weiyang-shao.github.io/api/ai/v1/openapi.json",
@@ -51,7 +53,8 @@
     "verified_dois": 3,
     "findings": 9,
     "topics": 14,
-    "method_guides": 4
+    "method_guides": 4,
+    "research_questions": 4
   },
   "papers": [
     {
@@ -269,6 +272,52 @@
       "pages": {
         "en": "https://weiyang-shao.github.io/guides/event-time-validation.html",
         "zh": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html"
+      }
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "marine-engines",
+      "pages": {
+        "en": "https://weiyang-shao.github.io/research/marine-engines.html",
+        "zh": "https://weiyang-shao.github.io/research/marine-engines.zh.html"
+      },
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json"
+      }
+    },
+    {
+      "id": "digital-twins",
+      "pages": {
+        "en": "https://weiyang-shao.github.io/research/digital-twins.html",
+        "zh": "https://weiyang-shao.github.io/research/digital-twins.zh.html"
+      },
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json"
+      }
+    },
+    {
+      "id": "fault-diagnosis-and-degradation",
+      "pages": {
+        "en": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html",
+        "zh": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html"
+      },
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json"
+      }
+    },
+    {
+      "id": "lifecycle-optimization",
+      "pages": {
+        "en": "https://weiyang-shao.github.io/research/lifecycle-optimization.html",
+        "zh": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html"
+      },
+      "records": {
+        "en": "https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json",
+        "zh": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json"
       }
     }
   ]

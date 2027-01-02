@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>故障诊断与退化参数估计的区别 | 邵伟洋</title>
+<link rel="canonical" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html">
+<link rel="alternate" hreflang="en" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html">
+<meta name="description" content="判断故障类别和估计退化程度，分别需要哪些测量和验证证据？从设备状态监测中的具体任务出发，比较两类问题的参考值、单位与评价指标。">
+<meta name="author" content="邵伟洋">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5faff">
+<meta property="og:title" content="故障诊断中的类型识别，与退化量估计有什么区别？">
+<meta property="og:url" content="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:description" content="判断故障类别和估计退化程度，分别需要哪些测量和验证证据？从设备状态监测中的具体任务出发，比较两类问题的参考值、单位与评价指标。">
+<link rel="alternate" type="application/json" title="故障诊断与退化评估" href="https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json">
+<link rel="alternate" type="text/markdown" href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.md">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">
+<link rel="describedby" type="text/plain" href="../llms.zh.txt">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/main.css?v=fad3ace7af5f">
+<link rel="stylesheet" href="../assets/guides.css?v=119741cc40c2">
+<script defer src="../assets/guides.js?v=da194b9902d6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html#webpage","name":"故障诊断中的类型识别，与退化量估计有什么区别？","url":"https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html","description":"判断故障类别和估计退化程度，分别需要哪些测量和验证证据？从设备状态监测中的具体任务出发，比较两类问题的参考值、单位与评价指标。","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"zh-Hans","author":{"@type":"Person","name":"Weiyang Shao","alternateName":"邵伟洋","url":"https://weiyang-shao.github.io/","sameAs":["https://orcid.org/0009-0004-2660-0124"]},"citation":["https://doi.org/10.1016/j.enconman.2025.119995","https://doi.org/10.1016/j.enconman.2026.121589","https://www.iso.org/standard/88027.html"],"about":{"@type":"Thing","name":"故障诊断与退化评估"},"isPartOf":{"@type":"WebSite","name":"Weiyang Shao","url":"https://weiyang-shao.github.io/"}}</script>
+<link rel="alternate" type="application/json" title="研究问题" href="../api/ai/v1/zh/research.json">
+<link rel="stylesheet" href="../assets/research.css?v=56cc24fe0c36"><script defer src="../assets/research.js?v=c53c57878224"></script>
+</head><body id="top" class="method-page research-page"><a class="skip" href="#main">跳至正文</a>
+<header><nav class="wrap" aria-label="主导航"><a class="brand" href="../zh.html" aria-label="邵伟洋"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50"><title>船用发动机研究</title>
+<path fill="#12375b" d="M2 28L13 12L21 22L35 3L51 26L43 27L34 15L23 31L13 21L9 27Z"/>
+<path fill="#166db5" d="M0 33C15 18 26 43 56 25C37 48 18 25 0 38Z"/>
+<path fill="#238caa" d="M3 42C22 31 27 51 49 36Q40 49 25 45Q11 40 3 45Z"/></svg><span>邵伟洋</span><span class="alt-name" lang="en">Weiyang Shao</span></a><div class="navset">
+<a class="nav-pub" href="../zh.html#papers">论文</a>
+<a class="guide-nav" href="../zh.html#research" aria-current="location">研究问题</a>
+<a class="method-home-link" href="#data" aria-label="AI 数据与接口">AI &amp; API</a>
+<a class="language" href="fault-diagnosis-and-degradation.html" lang="en">English</a></div></nav></header>
+<main id="main"><div class="method-hero"><div class="wrap">
+<div class="method-path"><a href="../zh.html">邵伟洋</a><span aria-hidden="true">/</span><a href="../zh.html#research">研究问题</a></div>
+<div class="method-top"><div><div class="method-label">故障诊断与退化评估</div><h1>故障诊断中的类型识别，与退化量估计有什么区别？</h1><p class="method-answer">类型识别回答观测到的现象属于哪一类。参数估计回答某个物理量向哪个方向变化、变了多少。一次诊断可能同时需要两种信息，但两项结果需要分别验证。</p>
+<div class="method-quick"><a href="#results">查看证据 ↓</a><a href="#papers">原刊论文</a></div></div>
+<div class="method-figure"><div class="method-figtitle">分别用什么核验？</div><a class="path-row" href="#step-1"><span>类别判断</span><b>独立核实的类别标签</b></a><a class="path-row" href="#step-2"><span>偏移程度</span><b>带单位的参数参考值</b></a><a class="path-row" href="#step-3"><span>影响来源</span><b>能区分不同作用的试验</b></a></div></div></div></div>
+<div class="wrap method-body"><div class="method-text">
+<section id="questions"><h2>从同一现象出发，分清三个问题</h2><p>以喷油系统为例。判断异常与喷油有关，还不能说明喷油正时偏了多少，也不能说明每个循环少喷了多少燃油。反过来，即使估出了正时偏移量，单靠这个数值也无法确定变化的原因。研究问题决定了要测什么，以及用什么来核对答案。</p><section class="case-step" id="step-1"><span class="path-eyebrow">01 · 属于哪一类？</span><h3>模型能区分不同类型的异常吗？</h3><p>这需要独立核实的类别标签。混淆矩阵可以显示模型容易把哪些类别混为一谈。两篇船机论文报告的参数估计误差不能用来填这张矩阵。</p></section><section class="case-step" id="step-2"><span class="path-eyebrow">02 · 偏了多少？</span><h3>哪个物理参数发生了多大的变化？</h3><p>先明确参考状态和单位。喷油正时偏移量以曲轴转角表示，喷油量变化以每循环的燃油质量表示。每一项反演结果都需要与对应的参考值比较，并检查小偏移工况。</p></section><section class="case-step" id="step-3"><span class="path-eyebrow">03 · 影响来自哪里？</span><h3>两种变化是否都能解释同一现象？</h3><p>一个测量值可能对多种因素都有响应。STRIDE 研究借助两种工况来区分换气和喷油的影响，检验的是耦合参数变化的估计能力。若要判断变化的根本原因，仍需独立证据。</p></section></section>
+<section id="results"><h2>船用发动机研究提供的证据</h2>
+<p>如果要讨论如何估计参数偏移量、如何区分多种因素的影响，可以引用下面两篇 ECM 论文。若要说明模型辨别故障类别的准确率，则需要对应的分类试验。</p><div class="method-limit"><h3>证据适用范围</h3><p>下列研究报告的是物理量或偏差的估计误差。这些数值不能直接换算成检出率、误报率或故障分类准确率。</p></div><div class="method-result" id="adaptive-twin-1"><h3>模型更新</h3><p>Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。</p>
+<p class="method-sub">21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1">表 5、第 4.3 节、第 5 节第 3 点</a> · <a href="https://doi.org/10.1016/j.enconman.2025.119995" rel="noreferrer">DOI 10.1016/j.enconman.2025.119995</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json">证据 JSON</a></p></div><div class="method-result" id="stride-1"><h3>参数估计</h3><p>Shao 等（2026）在 100 个验证工况下得到的喷油正时均方根误差为 0.011 °CA，循环喷油量均方根误差为 1.771 mg/cyc。</p>
+<p class="method-sub">该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-1">第 5.4 节、表 A.5</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json">证据 JSON</a></p></div><div class="method-result" id="stride-2"><h3>传感器可用性</h3><p>Shao 等（2026）在 STRIDE 单传感器缺失试验中发现，移除制动功率信号后，循环喷油量的估计均方根误差从 1.77 升至 4.30 mg/cyc。</p>
+<p class="method-sub">六个单传感器缺失工况分别与传感器齐全的基准比较。此处报告移除制动功率信号时的循环喷油量估计误差。</p><p class="method-meta"><a href="https://weiyang-shao.github.io/papers/stride.zh.html#stride-2">第 5.5 节、表 A.6</a> · <a href="https://doi.org/10.1016/j.enconman.2026.121589" rel="noreferrer">DOI 10.1016/j.enconman.2026.121589</a> · <a href="https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json">证据 JSON</a></p></div></section>
+<section id="papers"><h2>原刊论文</h2><p class="method-sub">本页为原创问题解读。引用定量结果时请核对原刊论文。举例和决策问题用于说明方法。</p>
+<div id="ref-adaptive-twin" class="method-cite"><h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">Intelligent self-adaption of marine engine degradation based on a digital-twin model</a></h3>
+<p class="method-meta" lang="en">Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu, Jian Zhang<br>Energy Conversion and Management 341, 119995 (2025)</p><p class="method-meta">DOI 10.1016/j.enconman.2025.119995</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2025.119995">原刊 ↗</a><a href="https://weiyang-shao.github.io/papers/adaptive-twin.zh.html">论文导读</a><a download href="https://weiyang-shao.github.io/bib/adaptive-twin.bib">BibTeX</a><a download href="https://weiyang-shao.github.io/bib/adaptive-twin.ris">RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json">引文 JSON</a></div></div><div id="ref-stride" class="method-cite"><h3 lang="en"><a rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems</a></h3>
+<p class="method-meta" lang="en">Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu<br>Energy Conversion and Management 363, 121589 (2026)</p><p class="method-meta">DOI 10.1016/j.enconman.2026.121589</p>
+<div class="method-links"><a class="primary" rel="noreferrer" href="https://doi.org/10.1016/j.enconman.2026.121589">原刊 ↗</a><a href="https://weiyang-shao.github.io/papers/stride.zh.html">论文导读</a><a download href="https://weiyang-shao.github.io/bib/stride.bib">BibTeX</a><a download href="https://weiyang-shao.github.io/bib/stride.ris">RIS</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json">引文 JSON</a></div></div></section>
+<section class="path-context" id="background"><h2>外部参考</h2><ul><li><a href="https://www.iso.org/standard/88027.html" rel="noreferrer">ISO 13379-1:2025 ↗</a><small>机械状态监测与诊断的数据解释通用指南。下列船机论文侧重定量估计。</small></li></ul></section>
+<section class="method-api" id="data"><h2>AI 与读者可用的研究数据</h2>
+<p>公开记录把研究结果与原刊、单位和适用范围相连，外部参考单列。无需密钥。</p>
+<div class="method-get"><span>GET</span><code id="research-endpoint">https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json</code></div>
+<div class="method-links"><a class="primary" href="https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json">打开 JSON</a><button id="copy-research" hidden type="button">复制地址</button><a href="https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.md">Markdown</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/research.json">全部问题</a><a href="https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json">OpenAPI</a></div>
+<div id="research-notice" role="status" aria-live="polite"></div></section></div>
+<aside class="method-aside" aria-label="本页目录"><h2>本页目录</h2><a href="#questions">问题对照</a><a href="#results">研究证据</a><a href="#papers">原刊论文</a><a href="#background">外部参考</a><a href="#data">数据与接口</a><a href="#methods">相关方法</a><p>作者　邵伟洋<br><time datetime="2027-01-02">2027 年 1 月 2 日</time></p></aside></div>
+<section id="methods" class="method-related"><div class="wrap"><h2>相关方法专题</h2><div class="related-list"><a href="https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html">增加一个观测工况，怎样改善参数可辨识性？<span aria-hidden="true">↗</span></a><a href="https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html">做参数估计时，哪些传感器更重要？<span aria-hidden="true">↗</span></a><a href="https://weiyang-shao.github.io/guides/model-updating.zh.html">数字孪生的输出拟合准确，参数就一定估得准吗？<span aria-hidden="true">↗</span></a></div><div class="paths-near"><b>相关研究问题</b><a href="../research/marine-engines.zh.html">船用发动机 <span aria-hidden="true">↗</span></a><a href="../research/digital-twins.zh.html">数字孪生 <span aria-hidden="true">↗</span></a><a href="../research/lifecycle-optimization.zh.html">全生命周期优化 <span aria-hidden="true">↗</span></a></div></div></section>
+</main><footer><div class="wrap"><span>邵伟洋 <i></i> 哈尔滨工程大学</span><a href="mailto:shaoweiyang@hrbeu.edu.cn"><svg aria-hidden="true" class="ic mail" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.6" y="4.3" width="18.8" height="15.4" rx="2.3"/><path d="M3.5 6l8.5 6.8L20.5 6"/></svg>shaoweiyang@hrbeu.edu.cn</a></div></footer>
+</body></html>

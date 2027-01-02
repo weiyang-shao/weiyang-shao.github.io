@@ -68,3 +68,12 @@ A null DOI means that registration is unverified. This includes the diesel and m
 - [Read all method guides](https://weiyang-shao.github.io/api/ai/v1/en/guides.json)
 
 For a method term, match search_terms in the index, follow api_url, then use support to find the DOI and source location for each claim. Read limitations before citing. The browser tool get_method_guide accepts a query in English or Chinese. Static GET paths do not accept search queries.
+
+## Research questions
+
+- [What can a drop in marine engine power tell us?](https://weiyang-shao.github.io/research/marine-engines.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json)
+- [What should a digital twin get right before it can inform a decision?](https://weiyang-shao.github.io/research/digital-twins.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json)
+- [How does fault classification differ from estimating degradation?](https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json)
+- [What can a digital twin contribute to lifecycle optimization?](https://weiyang-shao.github.io/research/lifecycle-optimization.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/en/research/lifecycle-optimization.json)
+
+- [All four questions](https://weiyang-shao.github.io/api/ai/v1/en/research.json)

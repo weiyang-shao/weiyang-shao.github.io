@@ -9,7 +9,7 @@
     "name_zh": "邵伟洋",
     "affiliation": "哈尔滨工程大学",
     "orcid": "https://orcid.org/0009-0004-2660-0124",
-    "biography": "我用数字孪生辨识船用发动机喷油与配气参数的变化，也研究如何在实时仿真中描述燃油喷雾和缸内燃烧。",
+    "biography": "设备性能下降时，哪些参数变了，变了多少？我用数字孪生和多目标优化从运行数据中估计参数变化，以船用发动机为主要验证对象，同时研究喷雾与燃烧建模。",
     "profiles": {
       "orcid": "https://orcid.org/0009-0004-2660-0124",
       "google_scholar": "https://scholar.google.com/citations?user=_oUiad0AAAAJ",
@@ -22,7 +22,9 @@
       "物理信息建模",
       "状态监测",
       "智能优化",
-      "燃烧建模"
+      "燃烧建模",
+      "退化参数估计",
+      "逆问题"
     ],
     "paper_ids": [
       "adaptive-twin",
@@ -38,13 +40,14 @@
     "verified_catalog": "https://weiyang-shao.github.io/api/ai/v1/zh/verified.json",
     "scope": "四篇研究导读中，三篇已核实原刊 DOI，另一篇依据作者校样整理。原刊与补充简报分开列示，待核验记录不提供正式引文。"
   },
-  "scope": "本站收录四篇论文记录和四个原创方法专题。三篇论文已核实原刊 DOI，另一篇依据作者校样整理，暂不提供正式引文。方法专题只引用三篇已核实的论文。",
+  "scope": "四篇论文记录、四个方法专题和四个研究问题。方法专题与问题解读所用的研究结果来自三篇已核实的期刊论文。依据作者校样整理的论文记录暂不提供正式引文。",
   "counts": {
     "papers": 4,
     "verified_dois": 3,
     "findings": 9,
     "topics": 14,
-    "method_guides": 4
+    "method_guides": 4,
+    "research_questions": 4
   },
   "method": "GET",
   "authentication": "none",
@@ -61,7 +64,8 @@
     "collection": "https://weiyang-shao.github.io/api/ai/v1/zh/collection.json",
     "channels": "https://weiyang-shao.github.io/api/ai/v1/zh/channels.json",
     "briefs": "https://weiyang-shao.github.io/api/ai/v1/zh/briefs.json",
-    "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json"
+    "guides": "https://weiyang-shao.github.io/api/ai/v1/zh/guides.json",
+    "research": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json"
   },
   "papers": [
     {
@@ -521,6 +525,54 @@
       ],
       "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
       "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "marine-engines",
+      "topic": "船用发动机",
+      "question": "船用发动机功率下降，能说明什么？",
+      "page": "https://weiyang-shao.github.io/research/marine-engines.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "id": "digital-twins",
+      "topic": "数字孪生",
+      "question": "数字孪生用于决策之前，应该先验证什么？",
+      "page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride",
+        "swirl"
+      ]
+    },
+    {
+      "id": "fault-diagnosis-and-degradation",
+      "topic": "故障诊断与退化评估",
+      "question": "故障诊断中的类型识别，与退化量估计有什么区别？",
+      "page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json",
+      "paper_ids": [
+        "adaptive-twin",
+        "stride"
+      ]
+    },
+    {
+      "id": "lifecycle-optimization",
+      "topic": "全生命周期优化",
+      "question": "数字孪生能为设备全生命周期优化提供什么？",
+      "page": "https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json",
+      "paper_ids": [
+        "stride",
+        "adaptive-twin"
+      ]
     }
   ]
 }

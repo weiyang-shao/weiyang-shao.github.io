@@ -1,0 +1,178 @@
+{
+  "id": "marine-engines",
+  "kind": "research_question",
+  "language": "en",
+  "updated": "2027-01-02",
+  "label": "Marine engines",
+  "heading": "What can a drop in marine engine power tell us?",
+  "answer": "A power change shows that the engine response has changed. To locate its source, a study needs measurements that respond differently to the possible causes. To explain where the fuel spray travels, it also needs a model of the flow inside the cylinder.",
+  "keywords": [
+    "marine diesel engines",
+    "fuel injection",
+    "gas exchange",
+    "in-cylinder swirl",
+    "combustion modeling"
+  ],
+  "example": "Imagine two observations at the same load. A shaft measurement shows less power than expected. A cylinder model also predicts that a spray reaches the liner later than expected. These observations describe different scales. Establishing a connection between them requires evidence at both scales.",
+  "questions": [
+    {
+      "label": "Engine output",
+      "question": "Can three settings explain the observed response?",
+      "explanation": "The four-stroke model studied by Liu and colleagues treats injection timing, fuel mass per cycle and intake valve opening as unknowns. It compares five output deviations simultaneously. Known simulated changes provide an independent reference for the recovered settings."
+    },
+    {
+      "label": "Cylinder response",
+      "question": "Could air and fuel changes mask each other?",
+      "explanation": "In the STRIDE study, observations from two injection states provide different information. The first stage estimates gas exchange parameters. The second stage uses these estimates when recovering injection timing and fuel delivery."
+    },
+    {
+      "label": "Spray trajectory",
+      "question": "When will the spray reach the liner?",
+      "explanation": "The two-stroke study follows how swirling air deflects different parts of the spray. It compares predicted contact times with a three-dimensional flow simulation. This addresses a physical event that shaft power alone cannot resolve."
+    }
+  ],
+  "interpretation": "Start from the quantity that needs to be explained. A study of power deviations needs a reference operating condition. A study of spray timing needs a definition of contact and a common time origin.",
+  "limits": "The three papers address different models and tests. Their results cannot be combined into a single measurement chain or used to infer a specific maintenance action from a power decrease alone.",
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "label": "Model updating",
+      "paper_id": "adaptive-twin",
+      "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    },
+    {
+      "id": "stride-1",
+      "label": "Parameter estimation",
+      "paper_id": "stride",
+      "finding": "Across 100 validation cases, Shao et al. (2026) reported root mean square errors of 0.011° of crank angle for injection timing and 1.771 mg per cycle for injected fuel mass.",
+      "scope": "The root mean square errors refer to fuel injection parameters across 100 validation cases in a 16-cylinder engine model.",
+      "source_location": "Section 5.4 and Table A.5",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "swirl-1",
+      "label": "Spray impingement",
+      "paper_id": "swirl",
+      "finding": "Shao et al. (2026) reported absolute relative differences of 0.49% at 75% load and 0.14% at full load between quasi-dimensional and CFD estimates of spray-wall impingement timing.",
+      "scope": "The wall-impingement comparison uses a three-dimensional flow simulation as the reference at 75% and 100% load.",
+      "source_location": "Table 4",
+      "source_url": "https://weiyang-shao.github.io/papers/swirl.html#swirl-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576"
+    }
+  ],
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    },
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    },
+    {
+      "id": "swirl",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "publication_year": 2026,
+      "first_online": "2025-10-18",
+      "issue_date": "2026-03",
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Qian Xia",
+        "Yuchao Li",
+        "Dai Liu"
+      ],
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576",
+      "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+      "volume": "27",
+      "issue": "3",
+      "page_or_article": "323-336"
+    }
+  ],
+  "further_reading": [],
+  "methods": [
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "event-time-validation",
+      "question": "How can a simplified physics model be checked against a reference event time?",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+    }
+  ],
+  "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
+    "page": "https://weiyang-shao.github.io/research/marine-engines.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/marine-engines.zh.html",
+    "markdown": "https://weiyang-shao.github.io/research/marine-engines.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "home": "https://weiyang-shao.github.io/#research"
+  }
+}

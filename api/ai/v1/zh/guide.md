@@ -76,3 +76,12 @@ DOI 为空表示注册尚未核实。柴油与甲醇研究保留校样核验标�
 - [一次读取全部方法专题](https://weiyang-shao.github.io/api/ai/v1/zh/guides.json)
 
 按方法查找时，在目录中匹配 search_terms，打开 api_url，通过 support 核对每项结论的 DOI 和原文位置，并阅读 limitations。浏览器工具 get_method_guide 接受中英文 query。静态 GET 文件不处理检索参数。
+
+## 研究问题
+
+- [船用发动机功率下降，能说明什么？](https://weiyang-shao.github.io/research/marine-engines.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json)
+- [数字孪生用于决策之前，应该先验证什么？](https://weiyang-shao.github.io/research/digital-twins.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json)
+- [故障诊断中的类型识别，与退化量估计有什么区别？](https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json)
+- [数字孪生能为设备全生命周期优化提供什么？](https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html) · [JSON](https://weiyang-shao.github.io/api/ai/v1/zh/research/lifecycle-optimization.json)
+
+- [四个研究问题的合集](https://weiyang-shao.github.io/api/ai/v1/zh/research.json)

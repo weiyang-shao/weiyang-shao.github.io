@@ -1,0 +1,166 @@
+{
+  "id": "fault-diagnosis-and-degradation",
+  "kind": "research_question",
+  "language": "en",
+  "updated": "2027-01-02",
+  "label": "Fault diagnosis and degradation",
+  "heading": "How does fault classification differ from estimating degradation?",
+  "answer": "A class label identifies which category best fits an observation. A parameter estimate gives the size and direction of a change in physical units. A diagnostic investigation may need both, but one result cannot be scored as the other.",
+  "keywords": [
+    "fault diagnosis versus degradation estimation",
+    "condition monitoring",
+    "parameter estimation",
+    "degradation quantification",
+    "measurement uncertainty"
+  ],
+  "example": "Consider a change in an injection system. A class label might identify an injection-related problem. It does not give the change in timing or the change in fuel delivery. Conversely, a timing estimate alone cannot establish the cause of the change. The question determines what must be measured and how to validate the answer.",
+  "questions": [
+    {
+      "label": "Which category?",
+      "question": "Can the system distinguish types of abnormal behavior?",
+      "explanation": "This question needs independent labels for the categories being tested. A confusion matrix can show which categories the model confuses. The estimation errors from the two engine papers cannot fill this matrix."
+    },
+    {
+      "label": "How much?",
+      "question": "How far did a physical parameter move?",
+      "explanation": "Define the reference state and the units first. An injection timing shift is measured in crank angle, while a fuel mass change is measured per cycle. Compare each recovered change with its own reference, including cases with small shifts."
+    },
+    {
+      "label": "Which source?",
+      "question": "Could two changes explain the same symptom?",
+      "explanation": "A single measurement can respond to more than one cause. The STRIDE study used two operating states to separate gas exchange and injection effects. The test addresses the estimation of coupled changes. A claim about the cause still needs independent evidence."
+    }
+  ],
+  "interpretation": "Use the two ECM papers for claims about estimating parameter shifts and separating influences. A claim about classification accuracy requires evidence from a classification test.",
+  "limits": "The engine studies below report errors in physical quantities or their deviations. Those figures do not establish a detection rate, a false alarm rate or a percentage of correctly classified cases.",
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "label": "Model updating",
+      "paper_id": "adaptive-twin",
+      "finding": "Liu et al. (2025) estimated actuator offsets with errors below 4% across 21 simulated cases of single and combined degradation in a four-stroke marine engine.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Table 5, Section 4.3 and Section 5 (3)",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    },
+    {
+      "id": "stride-1",
+      "label": "Parameter estimation",
+      "paper_id": "stride",
+      "finding": "Across 100 validation cases, Shao et al. (2026) reported root mean square errors of 0.011° of crank angle for injection timing and 1.771 mg per cycle for injected fuel mass.",
+      "scope": "The root mean square errors refer to fuel injection parameters across 100 validation cases in a 16-cylinder engine model.",
+      "source_location": "Section 5.4 and Table A.5",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "stride-2",
+      "label": "Sensor availability",
+      "paper_id": "stride",
+      "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+      "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+      "source_location": "Section 5.5 and Table A.6",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    }
+  ],
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    },
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    }
+  ],
+  "further_reading": [
+    {
+      "name": "ISO 13379-1:2025",
+      "url": "https://www.iso.org/standard/88027.html",
+      "note": "General guidance for interpreting measurements and diagnosing machine conditions. The engine papers below concern quantitative estimation."
+    }
+  ],
+  "methods": [
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "question": "Which sensors matter for parameter estimation?",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "model-updating",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    }
+  ],
+  "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/fault-diagnosis-and-degradation.json",
+    "page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/fault-diagnosis-and-degradation.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html",
+    "markdown": "https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "home": "https://weiyang-shao.github.io/#research"
+  }
+}

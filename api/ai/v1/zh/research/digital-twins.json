@@ -1,0 +1,197 @@
+{
+  "id": "digital-twins",
+  "kind": "research_question",
+  "language": "zh",
+  "updated": "2027-01-02",
+  "label": "数字孪生",
+  "heading": "数字孪生用于决策之前，应该先验证什么？",
+  "answer": "先看决策需要什么。用模型反推参数，就需要该参数的参考值。用模型预测某个物理事件，就需要事件发生的参考时刻。仅检查测量输出是否拟合，两项问题都难以回答。",
+  "keywords": [
+    "数字孪生",
+    "设备状态监测",
+    "模型更新",
+    "参数估计",
+    "代理模型",
+    "模型验证"
+  ],
+  "example": "假设数字孪生经过一次更新，已能重现昨天的测量数据。研究人员可能希望用它跟踪磨损，估计传感器无法直接测量的输入，或者预测下一个物理事件。这三种用途需要不同的核验方法。",
+  "questions": [
+    {
+      "label": "参数反演",
+      "question": "输出拟合得好，参数也估得准吗？",
+      "explanation": "在仿真中设置已知的参数变化，再从相应的测量值反推参数。用设定值检验反演结果，另外用各项输出的参考值检验输出。即使采用同一批工况，这两种误差也可能不同。"
+    },
+    {
+      "label": "测量条件",
+      "question": "缺少一路测量信号，估计还能用吗？",
+      "explanation": "在固定的验证工况中，每次去掉一路信号并重新计算误差。待估物理量、单位和验证样本保持一致。对某个参数影响较小的测量，可能仍是估计另一个参数的关键信息。"
+    },
+    {
+      "label": "事件预测",
+      "question": "模型能否及时算出正确的事件时刻？",
+      "explanation": "分别报告相对于参考时刻的差异和计算耗时。计算速度满足要求，并不能说明事件时刻预测准确。在线应用还要考虑测量采集和工况稳定所需的时间。"
+    }
+  ],
+  "interpretation": "一句有用的验证结论，应当交代估计对象、参考值、适用工况，以及实际决策时能取得哪些测量值。",
+  "limits": "这些例子说明怎样设计验证。定量证据来自船用发动机研究。若要用于另一种设备，需要重新确定参考数据、验证方法和验收要求。",
+  "evidence": [
+    {
+      "id": "adaptive-twin-2",
+      "label": "输出偏差重构",
+      "paper_id": "adaptive-twin",
+      "finding": "在 21 个模拟退化工况中，Liu 等（2025）报告的发动机输出偏差预测误差低于 0.9%。",
+      "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+      "source_location": "第 4.4 节、第 5 节第 3 点",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    },
+    {
+      "id": "stride-2",
+      "label": "传感器可用性",
+      "paper_id": "stride",
+      "finding": "Shao 等（2026）在 STRIDE 单传感器缺失试验中发现，移除制动功率信号后，循环喷油量的估计均方根误差从 1.77 升至 4.30 mg/cyc。",
+      "scope": "六个单传感器缺失工况分别与传感器齐全的基准比较。此处报告移除制动功率信号时的循环喷油量估计误差。",
+      "source_location": "第 5.5 节、表 A.6",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "swirl-2",
+      "label": "仿真耗时",
+      "paper_id": "swirl",
+      "finding": "Shao 等（2026）的二冲程燃烧模型在 Intel Core i5-13400 处理器上模拟一个发动机循环耗时 0.2 秒。",
+      "scope": "0.2 秒指在文中指定的处理器上模拟一个发动机循环的计算耗时。",
+      "source_location": "结论第 3 点",
+      "source_url": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576"
+    }
+  ],
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    },
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    },
+    {
+      "id": "swirl",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "publication_year": 2026,
+      "first_online": "2025-10-18",
+      "issue_date": "2026-03",
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Qian Xia",
+        "Yuchao Li",
+        "Dai Liu"
+      ],
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576",
+      "article_url": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "volume": "27",
+      "issue": "3",
+      "page_or_article": "323-336"
+    }
+  ],
+  "further_reading": [
+    {
+      "name": "NIST · Digital twins",
+      "url": "https://www.nist.gov/digital-twins",
+      "note": "数字孪生及其在制造业中的应用背景。"
+    }
+  ],
+  "methods": [
+    {
+      "id": "model-updating",
+      "question": "数字孪生的输出拟合准确，参数就一定估得准吗？",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/model-updating.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "question": "做参数估计时，哪些传感器更重要？",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "parameter-identifiability",
+      "question": "增加一个观测工况，怎样改善参数可辨识性？",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "event-time-validation",
+      "question": "如何验证简化物理模型对关键事件时刻的预测？",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
+    }
+  ],
+  "citation_note": "本页为原创问题解读。引用定量结果时请核对原刊论文。举例和决策问题用于说明方法。",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+    "page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/digital-twins.html",
+    "markdown": "https://weiyang-shao.github.io/research/digital-twins.zh.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+    "home": "https://weiyang-shao.github.io/zh.html#research"
+  }
+}

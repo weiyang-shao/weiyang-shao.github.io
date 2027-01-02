@@ -1,0 +1,197 @@
+{
+  "id": "digital-twins",
+  "kind": "research_question",
+  "language": "en",
+  "updated": "2027-01-02",
+  "label": "Digital twins",
+  "heading": "What should a digital twin get right before it can inform a decision?",
+  "answer": "Start with the decision. A model used to reconstruct a parameter needs a reference value for that parameter. A model used to predict a physical event needs a reference time for that event. Matching a measured output alone cannot settle both questions.",
+  "keywords": [
+    "digital twins",
+    "condition monitoring",
+    "model updating",
+    "parameter estimation",
+    "surrogate models",
+    "model validation"
+  ],
+  "example": "Suppose a digital twin reproduces yesterday’s measurements after an update. The same update might be used to track wear, estimate an unmeasured input or predict the next physical event. Each use calls for a different check. The examples below show how to choose one.",
+  "questions": [
+    {
+      "label": "Parameter recovery",
+      "question": "The model fits the observations. Are its parameters right?",
+      "explanation": "Introduce known parameter changes in a simulation and estimate them from the resulting measurements. Compare estimates with imposed changes. Also compare outputs with their own reference. The two error measures can differ even when the same cases are used."
+    },
+    {
+      "label": "Measurement quality",
+      "question": "Would the estimate survive a missing measurement?",
+      "explanation": "Remove one signal from a fixed validation set and calculate the error again. Keep the target quantity, units and test cases unchanged. An input with little effect on one estimate may still be important to another."
+    },
+    {
+      "label": "Prediction time",
+      "question": "Can the model predict the right event within the time available?",
+      "explanation": "Report the difference in event time against a named reference and report computing time separately. Meeting a runtime budget says little about timing accuracy. For an online application, acquisition and settling time also matter."
+    }
+  ],
+  "interpretation": "A useful validation statement names the target, reference and operating range. It should also state which measurements will actually be available at the moment of use.",
+  "limits": "These are choices for designing a validation study. The numerical evidence comes from marine engines. A different asset needs new reference data, tests and acceptance limits.",
+  "evidence": [
+    {
+      "id": "adaptive-twin-2",
+      "label": "Output reconstruction",
+      "paper_id": "adaptive-twin",
+      "finding": "In the same 21 simulated cases, Liu et al. (2025) reported prediction errors below 0.9% for the deviations in engine outputs.",
+      "scope": "The 21 actuator offsets were introduced into an engine model. The reported errors describe model-in-the-loop tests.",
+      "source_location": "Section 4.4 and Section 5 (3)",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html#adaptive-twin-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/adaptive-twin-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    },
+    {
+      "id": "stride-2",
+      "label": "Sensor availability",
+      "paper_id": "stride",
+      "finding": "Removing the brake power signal increased the fuel mass estimation error from 1.77 to 4.30 mg per cycle in the STRIDE sensor sensitivity test of Shao et al. (2026). Both values are root mean square errors.",
+      "scope": "Six single-sensor removal scenarios were compared with an intact baseline. The fuel mass error reported here is for the case without brake power.",
+      "source_location": "Section 5.5 and Table A.6",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.html#stride-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/stride-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "swirl-2",
+      "label": "Simulation cost",
+      "paper_id": "swirl",
+      "finding": "Shao et al. (2026) reported a computation time of 0.2 seconds per simulated engine cycle for their two-stroke combustion model on an Intel Core i5-13400 processor.",
+      "scope": "The 0.2 seconds corresponds to one simulated engine cycle on the reported processor.",
+      "source_location": "Conclusions, point 3",
+      "source_url": "https://weiyang-shao.github.io/papers/swirl.html#swirl-2",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/evidence/swirl-2.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576"
+    }
+  ],
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    },
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    },
+    {
+      "id": "swirl",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "publication_year": 2026,
+      "first_online": "2025-10-18",
+      "issue_date": "2026-03",
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Qian Xia",
+        "Yuchao Li",
+        "Dai Liu"
+      ],
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576",
+      "article_url": "https://weiyang-shao.github.io/papers/swirl.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/en/citations/swirl.json",
+      "volume": "27",
+      "issue": "3",
+      "page_or_article": "323-336"
+    }
+  ],
+  "further_reading": [
+    {
+      "name": "NIST · Digital twins",
+      "url": "https://www.nist.gov/digital-twins",
+      "note": "Background on digital twins and their uses in manufacturing."
+    }
+  ],
+  "methods": [
+    {
+      "id": "model-updating",
+      "question": "Can a digital twin fit the outputs but miss the parameters?",
+      "page": "https://weiyang-shao.github.io/guides/model-updating.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/model-updating.json"
+    },
+    {
+      "id": "sensor-sensitivity",
+      "question": "Which sensors matter for parameter estimation?",
+      "page": "https://weiyang-shao.github.io/guides/sensor-sensitivity.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/sensor-sensitivity.json"
+    },
+    {
+      "id": "parameter-identifiability",
+      "question": "How can a second operating condition improve parameter identifiability?",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "event-time-validation",
+      "question": "How can a simplified physics model be checked against a reference event time?",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/en/guides/event-time-validation.json"
+    }
+  ],
+  "citation_note": "This page explains research questions. Cite the journal articles for the reported results. The examples and decision questions are explanatory.",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/en/research/digital-twins.json",
+    "page": "https://weiyang-shao.github.io/research/digital-twins.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/zh/research/digital-twins.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/digital-twins.zh.html",
+    "markdown": "https://weiyang-shao.github.io/research/digital-twins.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/en/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/en/openapi.json",
+    "home": "https://weiyang-shao.github.io/#research"
+  }
+}

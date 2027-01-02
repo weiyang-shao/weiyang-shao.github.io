@@ -16,3 +16,11 @@ https://weiyang-shao.github.io/guides/model-updating.html
 https://weiyang-shao.github.io/guides/model-updating.zh.html
 https://weiyang-shao.github.io/guides/event-time-validation.html
 https://weiyang-shao.github.io/guides/event-time-validation.zh.html
+https://weiyang-shao.github.io/research/marine-engines.html
+https://weiyang-shao.github.io/research/marine-engines.zh.html
+https://weiyang-shao.github.io/research/digital-twins.html
+https://weiyang-shao.github.io/research/digital-twins.zh.html
+https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.html
+https://weiyang-shao.github.io/research/fault-diagnosis-and-degradation.zh.html
+https://weiyang-shao.github.io/research/lifecycle-optimization.html
+https://weiyang-shao.github.io/research/lifecycle-optimization.zh.html

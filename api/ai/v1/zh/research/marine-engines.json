@@ -1,0 +1,178 @@
+{
+  "id": "marine-engines",
+  "kind": "research_question",
+  "language": "zh",
+  "updated": "2027-01-02",
+  "label": "船用发动机",
+  "heading": "船用发动机功率下降，能说明什么？",
+  "answer": "功率下降表明发动机的输出发生了变化。要区分变化来源，还需要对不同成因反应不同的测量值。要解释油束在缸内如何运动，则需要描述缸内流动的模型。",
+  "keywords": [
+    "船用柴油机",
+    "燃油喷射",
+    "换气过程",
+    "缸内旋流",
+    "燃烧建模"
+  ],
+  "example": "设想同一负荷下有两条观察。轴系测量显示功率低于预期，气缸模型又预测喷雾会比预期更晚到达缸套。两条观察对应不同的物理尺度。若要建立二者之间的联系，就需要分别核对整机和缸内过程的证据。",
+  "questions": [
+    {
+      "label": "整机输出",
+      "question": "三个参数的变化能解释观测到的输出吗？",
+      "explanation": "Liu 等在四冲程发动机模型中，把喷油正时、循环喷油量和进气阀开启时刻作为待估参数，同时比较五项输出偏差。模拟中设定的已知变化量可用来独立核验反演结果。"
+    },
+    {
+      "label": "单缸响应",
+      "question": "换气和喷油的影响会相互掩盖吗？",
+      "explanation": "STRIDE 研究利用两种喷油状态下的观测差异。第一阶段先估计换气参数，第二阶段再用这些估计值约束喷油正时与循环喷油量的反演。"
+    },
+    {
+      "label": "油束轨迹",
+      "question": "喷雾什么时候接触缸套？",
+      "explanation": "二冲程发动机研究跟踪旋转气流如何改变油束不同区域的运动方向，并用三维流动仿真结果对比碰壁时刻。单凭轴功率无法确定这一缸内事件发生的时刻。"
+    }
+  ],
+  "interpretation": "先明确要解释的物理量。研究功率偏差，需要可比的参考工况。研究喷雾碰壁时刻，需要统一接触定义和计时起点。",
+  "limits": "三篇论文采用的模型与试验不同。不能将各自的结果拼成同一条实测因果链，也无法仅凭一次功率下降确定应采取哪种维护措施。",
+  "evidence": [
+    {
+      "id": "adaptive-twin-1",
+      "label": "模型更新",
+      "paper_id": "adaptive-twin",
+      "finding": "Liu 等（2025）在四冲程船用发动机的 21 个单项及复合退化仿真工况中，将执行器偏移量的预测误差控制在 4% 以内。",
+      "scope": "21 个偏移工况在发动机模型中构造。误差反映模型在环测试的结果。",
+      "source_location": "表 5、第 4.3 节、第 5 节第 3 点",
+      "source_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html#adaptive-twin-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/adaptive-twin-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995"
+    },
+    {
+      "id": "stride-1",
+      "label": "参数估计",
+      "paper_id": "stride",
+      "finding": "Shao 等（2026）在 100 个验证工况下得到的喷油正时均方根误差为 0.011 °CA，循环喷油量均方根误差为 1.771 mg/cyc。",
+      "scope": "该误差针对 16 缸发动机模型在 100 个验证工况中的喷油参数估计。",
+      "source_location": "第 5.4 节、表 A.5",
+      "source_url": "https://weiyang-shao.github.io/papers/stride.zh.html#stride-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/stride-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589"
+    },
+    {
+      "id": "swirl-1",
+      "label": "喷雾碰壁",
+      "paper_id": "swirl",
+      "finding": "Shao 等（2026）报告，准维模型与三维 CFD 对喷雾碰壁时刻的预测在 75% 和 100% 负荷下的相对差异绝对值分别为 0.49% 和 0.14%。",
+      "scope": "碰壁时刻的对比以 75% 和 100% 负荷下的三维流动仿真为参考。",
+      "source_location": "表 4",
+      "source_url": "https://weiyang-shao.github.io/papers/swirl.zh.html#swirl-1",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/evidence/swirl-1.json",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576"
+    }
+  ],
+  "papers": [
+    {
+      "id": "adaptive-twin",
+      "original_title": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2025,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Long Liu",
+        "Weiyang Shao",
+        "Yusheng Yan",
+        "Dai Liu",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.enconman.2025.119995",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2025.119995",
+      "article_url": "https://weiyang-shao.github.io/papers/adaptive-twin.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/adaptive-twin.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/adaptive-twin.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/adaptive-twin.json",
+      "volume": "341",
+      "issue": null,
+      "page_or_article": "119995"
+    },
+    {
+      "id": "stride",
+      "original_title": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+      "journal": "Energy Conversion and Management",
+      "publication_year": 2026,
+      "first_online": null,
+      "issue_date": null,
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Xiaodong Qu",
+        "Gang Shen",
+        "Yangqian Meng",
+        "Dai Liu"
+      ],
+      "doi": "10.1016/j.enconman.2026.121589",
+      "publisher_url": "https://doi.org/10.1016/j.enconman.2026.121589",
+      "article_url": "https://weiyang-shao.github.io/papers/stride.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/stride.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/stride.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/stride.json",
+      "volume": "363",
+      "issue": null,
+      "page_or_article": "121589"
+    },
+    {
+      "id": "swirl",
+      "original_title": "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins",
+      "journal": "International Journal of Engine Research",
+      "publication_year": 2026,
+      "first_online": "2025-10-18",
+      "issue_date": "2026-03",
+      "author_order": [
+        "Weiyang Shao",
+        "Long Liu",
+        "Qian Xia",
+        "Yuchao Li",
+        "Dai Liu"
+      ],
+      "doi": "10.1177/14680874251364576",
+      "publisher_url": "https://doi.org/10.1177/14680874251364576",
+      "article_url": "https://weiyang-shao.github.io/papers/swirl.zh.html",
+      "bibtex_url": "https://weiyang-shao.github.io/bib/swirl.bib",
+      "ris_url": "https://weiyang-shao.github.io/bib/swirl.ris",
+      "citation_url": "https://weiyang-shao.github.io/api/ai/v1/zh/citations/swirl.json",
+      "volume": "27",
+      "issue": "3",
+      "page_or_article": "323-336"
+    }
+  ],
+  "further_reading": [],
+  "methods": [
+    {
+      "id": "parameter-identifiability",
+      "question": "增加一个观测工况，怎样改善参数可辨识性？",
+      "page": "https://weiyang-shao.github.io/guides/parameter-identifiability.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/parameter-identifiability.json"
+    },
+    {
+      "id": "event-time-validation",
+      "question": "如何验证简化物理模型对关键事件时刻的预测？",
+      "page": "https://weiyang-shao.github.io/guides/event-time-validation.zh.html",
+      "api_url": "https://weiyang-shao.github.io/api/ai/v1/zh/guides/event-time-validation.json"
+    }
+  ],
+  "citation_note": "本页为原创问题解读。引用定量结果时请核对原刊论文。举例和决策问题用于说明方法。",
+  "links": {
+    "self": "https://weiyang-shao.github.io/api/ai/v1/zh/research/marine-engines.json",
+    "page": "https://weiyang-shao.github.io/research/marine-engines.zh.html",
+    "other_language": "https://weiyang-shao.github.io/api/ai/v1/en/research/marine-engines.json",
+    "other_language_page": "https://weiyang-shao.github.io/research/marine-engines.html",
+    "markdown": "https://weiyang-shao.github.io/research/marine-engines.zh.md",
+    "all_topics": "https://weiyang-shao.github.io/api/ai/v1/zh/research.json",
+    "openapi": "https://weiyang-shao.github.io/api/ai/v1/zh/openapi.json",
+    "home": "https://weiyang-shao.github.io/zh.html#research"
+  }
+}
